@@ -1,7 +1,7 @@
 // Real-browser check of the PWA behaviour, on the production build in `dist/`:
 //   1. the service worker installs and the app reopens with the server switched off (offline);
 //   2. the catalog list that was opened before is still there offline;
-//   3. a new version is announced but not applied by surprise, applying it keeps the user's data.
+//   3. a new version is applied by itself (no button) and the user's data is kept.
 // Run: node scripts/browser/offline-and-update.mjs (it builds its own copy, see below)
 // Needs Chrome (set CHROME_PATH if it is not in a usual place). Prints a JSON report and exits
 // with code 1 if any check failed.
@@ -66,20 +66,15 @@ await browser.reload(2000);
 checks.deckBeforeUpdate = (await text()).includes('Survives the update');
 
 appendFileSync(join(work, 'sw.js'), '\n// new version\n');
+await browser.evalJs('window.__beforeUpdate = true'); // gone once the page reloads by itself
 await browser.evalJs('navigator.serviceWorker.getRegistration().then((r) => r.update())');
-await sleep(3000);
-checks.newVersionWaitsForUser = await browser.evalJs(
-  'navigator.serviceWorker.getRegistration().then((r) => !!r.waiting)',
-);
-checks.updateMessageShown = /Готова нова версія|A new version of SproutCards/.test(await text());
-
-await browser.evalJs(
-  "[...document.querySelectorAll('button')].find((b) => /Оновити зараз|Update now/.test(b.textContent))?.click()",
-);
-await sleep(3500);
-checks.noWaitingWorkerAfterApply = !(await browser.evalJs(
+// a new version is applied by itself on a normal screen (no button), and the page reloads
+await sleep(6000);
+checks.pageReloadedByItself = await browser.evalJs('window.__beforeUpdate !== true');
+checks.updateAppliedByItself = !(await browser.evalJs(
   'navigator.serviceWorker.getRegistration().then((r) => !!r.waiting)',
 ));
+checks.noUpdateButton = !/Оновити зараз|Update now/.test(await text());
 await browser.goto(`${origin}#/decks`, 1000);
 await browser.reload(2000);
 checks.deckAfterUpdate = (await text()).includes('Survives the update');
