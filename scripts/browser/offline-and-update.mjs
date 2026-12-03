@@ -2,18 +2,28 @@
 //   1. the service worker installs and the app reopens with the server switched off (offline);
 //   2. the catalog list that was opened before is still there offline;
 //   3. a new version is announced but not applied by surprise, applying it keeps the user's data.
-// Run: npm run build, then node scripts/browser/offline-and-update.mjs
+// Run: node scripts/browser/offline-and-update.mjs (it builds its own copy, see below)
 // Needs Chrome (set CHROME_PATH if it is not in a usual place). Prints a JSON report and exits
 // with code 1 if any check failed.
-import { appendFileSync, cpSync, rmSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { appendFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { launchChrome, serveDir, sleep } from './lib.mjs';
 
-const dist = resolve('dist');
+// A production build of its own, with accounts switched off: the real site asks to sign in first,
+// and this check is about the service worker, offline start and updates (the sign-in gate has its
+// own tests). Variables set here win over `.env`. The copy is changed below to fake a new version.
 const work = join(tmpdir(), 'sproutcards-dist-copy');
 rmSync(work, { recursive: true, force: true });
-cpSync(dist, work, { recursive: true }); // the copy is changed below to fake a new version
+execFileSync(
+  process.execPath,
+  [resolve('node_modules/vite/bin/vite.js'), 'build', '--outDir', work, '--emptyOutDir'],
+  {
+    stdio: 'ignore',
+    env: { ...process.env, VITE_SUPABASE_URL: '', VITE_SUPABASE_PUBLISHABLE_KEY: '' },
+  },
+);
 
 const server = await serveDir(work, 4798);
 const browser = await launchChrome();

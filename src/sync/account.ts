@@ -10,6 +10,10 @@ export interface AccountUser {
   email: string;
 }
 
+/** Sign-in with another service; shown only when it is switched on in the account service. */
+export const OAUTH_PROVIDERS = ['google', 'github'] as const;
+export type OAuthProvider = (typeof OAUTH_PROVIDERS)[number];
+
 /** `recovery`: the user came back from a "reset your password" email and may now set a new one. */
 export type AccountEvent = 'signedIn' | 'signedOut' | 'recovery' | 'updated';
 
@@ -29,6 +33,10 @@ export interface AccountClient {
   /** `needsConfirmation`: a confirmation email was sent; the account works after the link is opened. */
   signUp(email: string, password: string): Promise<{ needsConfirmation: boolean }>;
   signIn(email: string, password: string): Promise<void>;
+  /** Which of OAUTH_PROVIDERS are switched on (an empty list when it cannot be read). */
+  providers(): Promise<OAuthProvider[]>;
+  /** Leaves the page for the provider's sign-in; the user comes back signed in (`?code=…`). */
+  signInWith(provider: OAuthProvider): Promise<void>;
   signOut(): Promise<void>;
   sendPasswordReset(email: string): Promise<void>;
   /** A new password for the signed-in user (after a reset email, or from the account screen). */

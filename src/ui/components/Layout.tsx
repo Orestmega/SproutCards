@@ -141,7 +141,7 @@ export function AppLayout() {
         </div>
         {/* big screens only: the account and the profile at the bottom of the side panel */}
         <div className="nav__foot">
-          {account.available && (
+          {account.user && (
             <NavLink to="/account" className="nav__link nav__account">
               <span className="nav__pill nav__pill--account">
                 <Icon name="cloud" />

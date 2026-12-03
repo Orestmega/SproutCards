@@ -6,7 +6,14 @@ import { createClient } from '@supabase/supabase-js';
 import type { AuthError, Session, User } from '@supabase/supabase-js';
 import type { SyncRow } from '../core/sync';
 import { AccountError } from './account';
-import type { AccountClient, AccountErrorCode, AccountEvent, AccountUser } from './account';
+import { OAUTH_PROVIDERS } from './account';
+import type {
+  AccountClient,
+  AccountErrorCode,
+  AccountEvent,
+  AccountUser,
+  OAuthProvider,
+} from './account';
 
 /** Where the session is kept in localStorage (also read by `hasSavedSession`). */
 export const AUTH_STORAGE_KEY = 'sproutcards.auth';
@@ -105,6 +112,26 @@ export function createSupabaseAccount(url: string, key: string): AccountClient {
 
     async signIn(email, password) {
       const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+      fail(error);
+    },
+
+    async providers() {
+      try {
+        // the public settings of the project say which sign-in services are switched on
+        const response = await fetch(`${url}/auth/v1/settings`, { headers: { apikey: key } });
+        if (!response.ok) return [];
+        const settings = (await response.json()) as { external?: Record<string, boolean> };
+        return OAUTH_PROVIDERS.filter((p): p is OAuthProvider => settings.external?.[p] === true);
+      } catch {
+        return []; // offline: only email and password
+      }
+    },
+
+    async signInWith(provider) {
+      const { error } = await supabase.auth.signInWithOAuth({
+        provider,
+        options: { redirectTo: appUrl() },
+      });
       fail(error);
     },
 

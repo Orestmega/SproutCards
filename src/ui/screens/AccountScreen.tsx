@@ -1,22 +1,17 @@
 import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { useI18n } from '../../i18n';
-import type { MessageKey } from '../../i18n';
-import { accountErrorCode, looksLikeEmail, MIN_PASSWORD } from '../../sync/account';
+import { MIN_PASSWORD } from '../../sync/account';
 import { useAccount } from '../account';
 import { Button } from '../components/Button';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { TextField } from '../components/Fields';
 import { PageHeader } from '../components/Layout';
+import { accountErrorKey, SignInForm } from '../components/SignInForm';
 import { Notice } from '../components/Notice';
 
-type Mode = 'signIn' | 'signUp' | 'reset';
-
-/** A message for any failure of the account service. */
-function errorKey(error: unknown): MessageKey {
-  return `account.error.${accountErrorCode(error)}` as MessageKey;
-}
+const errorKey = accountErrorKey;
 
 /**
  * The account: sign in, create an account, reset the password; once signed in, the sync status, sign
@@ -46,124 +41,15 @@ export function AccountScreen() {
       ) : account.loading ? (
         <p className="muted">{t('account.loading')}</p>
       ) : (
-        <SignedOut />
+        <section className="section">
+          <p>{t('account.intro')}</p>
+          <SignInForm />
+        </section>
       )}
       <p className="muted">
         <Link to="/privacy">{t('account.privacy')}</Link>
       </p>
     </>
-  );
-}
-
-function SignedOut() {
-  const { t } = useI18n();
-  const account = useAccount();
-  // `/account?mode=signUp` (from "Create an account") opens the sign-up form
-  const [params] = useSearchParams();
-  const [mode, setMode] = useState<Mode>(params.get('mode') === 'signUp' ? 'signUp' : 'signIn');
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const [done, setDone] = useState<string | null>(null);
-
-  const switchTo = (next: Mode) => {
-    setMode(next);
-    setError(null);
-    setDone(null);
-  };
-
-  async function submit(event: FormEvent) {
-    event.preventDefault();
-    setError(null);
-    setDone(null);
-    if (!looksLikeEmail(email)) return setError(t('account.error.invalidEmail'));
-    if (mode === 'signUp' && password.length < MIN_PASSWORD) {
-      return setError(t('account.error.shortPassword', { min: MIN_PASSWORD }));
-    }
-    if (mode === 'signIn' && password === '')
-      return setError(t('account.error.invalidCredentials'));
-    setBusy(true);
-    try {
-      if (mode === 'signIn') {
-        await account.signIn(email, password);
-      } else if (mode === 'signUp') {
-        const { needsConfirmation } = await account.signUp(email, password);
-        if (needsConfirmation) {
-          setDone(t('account.confirmSent', { email: email.trim() }));
-          setMode('signIn');
-          setPassword('');
-        }
-      } else {
-        await account.sendPasswordReset(email);
-        setDone(t('account.resetSent', { email: email.trim() }));
-      }
-    } catch (failure) {
-      setError(t(errorKey(failure)));
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  const title =
-    mode === 'signIn'
-      ? t('account.signIn')
-      : mode === 'signUp'
-        ? t('account.signUp')
-        : t('account.resetTitle');
-
-  return (
-    <section className="section" aria-labelledby="account-form-title">
-      <p>{t('account.intro')}</p>
-      <h2 className="section__title" id="account-form-title">
-        {title}
-      </h2>
-      {done && <Notice kind="success">{done}</Notice>}
-      {error && <Notice kind="error">{error}</Notice>}
-      <form className="form" onSubmit={(event) => void submit(event)} noValidate>
-        {mode === 'reset' && <p className="muted">{t('account.resetText')}</p>}
-        <TextField
-          label={t('account.email')}
-          type="email"
-          autoComplete="email"
-          inputMode="email"
-          value={email}
-          onChange={(event) => setEmail(event.target.value)}
-          required
-        />
-        {mode !== 'reset' && (
-          <TextField
-            label={t('account.password')}
-            type="password"
-            autoComplete={mode === 'signUp' ? 'new-password' : 'current-password'}
-            hint={mode === 'signUp' ? t('account.passwordHint', { min: MIN_PASSWORD }) : undefined}
-            value={password}
-            onChange={(event) => setPassword(event.target.value)}
-            required
-          />
-        )}
-        <Button type="submit" block disabled={busy}>
-          {mode === 'reset' ? t('account.sendReset') : title}
-        </Button>
-      </form>
-      <div className="account__links">
-        {mode === 'signIn' && (
-          <>
-            <button type="button" className="link-btn" onClick={() => switchTo('signUp')}>
-              {t('account.noAccount')}
-            </button>
-            <button type="button" className="link-btn" onClick={() => switchTo('reset')}>
-              {t('account.forgot')}
-            </button>
-          </>
-        )}
-        {mode !== 'signIn' && (
-          <button type="button" className="link-btn" onClick={() => switchTo('signIn')}>
-            {mode === 'signUp' ? t('account.haveAccount') : t('account.backToSignIn')}
-          </button>
-        )}
-      </div>
-    </section>
   );
 }
 

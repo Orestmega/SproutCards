@@ -68,3 +68,37 @@ Supabase — це готовий сервіс із базою PostgreSQL і вх
   пет-проєкту цього досить; для багатьох користувачів підключають свою пошту (SMTP).
 - Дані користувачів зберігаються в Supabase (Франкфурт). Застосунок покаже сторінку «Приватність» і
   кнопку «Видалити акаунт і всі дані».
+
+## 5. Вхід через Google і GitHub (кнопки з'являться самі)
+
+Застосунок сам питає Supabase, які способи входу ввімкнені, і показує для них кнопки «Продовжити з
+Google» / «Продовжити з GitHub». Ключі для них створюєш ти: це твої акаунти Google і GitHub, а «Client
+secret» — секрет, його не надсилай у чат, вставляй одразу в Supabase.
+
+Адреса повернення для обох (однакова): `https://rueyzasjykvknhmzfkko.supabase.co/auth/v1/callback`
+
+### Google
+
+1. <https://console.cloud.google.com> → угорі вибір проєкту → **New Project** → назва `SproutCards` → Create.
+2. **APIs & Services → OAuth consent screen** (або **Google Auth Platform → Branding**): тип **External**,
+   назва застосунку `SproutCards`, пошта підтримки — твоя, пошта розробника — твоя → Save.
+   У **Audience** натисни **Publish app** (інакше ввійти зможуть лише додані тестові користувачі).
+3. **APIs & Services → Credentials → Create credentials → OAuth client ID**:
+   - Application type: **Web application**, назва `SproutCards web`;
+   - **Authorized JavaScript origins:** `https://orestmega.github.io`;
+   - **Authorized redirect URIs:** адреса повернення вище → **Create**.
+4. Скопіюй **Client ID** і **Client secret**.
+5. Supabase → **Authentication → Sign In / Providers → Google** → увімкни, встав Client ID і Client
+   secret → **Save**.
+
+### GitHub
+
+1. GitHub → аватар → **Settings → Developer settings → OAuth Apps → New OAuth App**:
+   - Application name: `SproutCards`;
+   - Homepage URL: `https://orestmega.github.io/SproutCards/`;
+   - Authorization callback URL: адреса повернення вище → **Register application**.
+2. **Generate a new client secret**, скопіюй **Client ID** і секрет.
+3. Supabase → **Authentication → Sign In / Providers → GitHub** → увімкни, встав обидва → **Save**.
+
+Після **Save** онови сторінку входу — кнопка з'явиться. У телефонному Android-додатку цих кнопок немає
+(сторінка Google/GitHub відкрилася б у браузері телефона й не повернулася б у додаток): там вхід поштою.

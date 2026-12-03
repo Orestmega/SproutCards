@@ -8,7 +8,7 @@
  */
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
-import type { AccountClient, AccountErrorCode, AccountUser } from '../sync/account';
+import type { AccountClient, AccountErrorCode, AccountUser, OAuthProvider } from '../sync/account';
 import { accountErrorCode } from '../sync/account';
 import {
   accountsConfigured,
@@ -18,6 +18,7 @@ import {
 } from '../sync/config';
 import { META, syncOnce } from '../sync/engine';
 import { useRepo } from './AppProviders';
+import { isNativeApp } from './native';
 
 /** How often a signed-in, visible app syncs on its own. */
 const SYNC_EVERY_MS = 2 * 60_000;
@@ -29,7 +30,16 @@ export interface AccountValue {
   available: boolean;
   /** The service is being loaded or the saved session read. */
   loading: boolean;
+  /** Whether it is known by now if someone is signed in (false while a saved session is read). */
+  checked: boolean;
   user: AccountUser | null;
+  /**
+   * A session is saved on this device but could not be checked (no network): the app opens anyway,
+   * with the device's own data, and syncs once it can.
+   */
+  offline: boolean;
+  /** Sign-in services switched on in the account service (not in the phone app, see below). */
+  providers: OAuthProvider[];
   /** Came back from a "reset your password" email: the screen asks for a new password. */
   recovery: boolean;
   sync: { state: SyncState; lastAt: number | null; error: AccountErrorCode | null };
@@ -37,6 +47,7 @@ export interface AccountValue {
   start(): Promise<AccountClient | null>;
   signUp(email: string, password: string): Promise<{ needsConfirmation: boolean }>;
   signIn(email: string, password: string): Promise<void>;
+  signInWith(provider: OAuthProvider): Promise<void>;
   signOut(): Promise<void>;
   sendPasswordReset(email: string): Promise<void>;
   setPassword(password: string): Promise<void>;
@@ -53,12 +64,16 @@ const unavailable = () => Promise.reject(new Error('Accounts are not available')
 const NO_ACCOUNTS: AccountValue = {
   available: false,
   loading: false,
+  checked: true,
   user: null,
+  offline: false,
+  providers: [],
   recovery: false,
   sync: { state: 'idle', lastAt: null, error: null },
   start: () => Promise.resolve(null),
   signUp: unavailable,
   signIn: unavailable,
+  signInWith: unavailable,
   signOut: unavailable,
   sendPasswordReset: unavailable,
   setPassword: unavailable,
@@ -86,6 +101,13 @@ export function AccountProvider({
   const available = given !== null && (given !== undefined || accountsConfigured);
   const [client, setClient] = useState<AccountClient | null>(null);
   const [loading, setLoading] = useState(false);
+  // something to check at start: a saved session or an email link (otherwise nobody is signed in)
+  const [needsCheck] = useState(
+    () => available && (given !== undefined || hasSavedSession() || openedFromEmailLink()),
+  );
+  const [checked, setChecked] = useState(!needsCheck);
+  const [offline, setOffline] = useState(false);
+  const [providers, setProviders] = useState<OAuthProvider[]>([]);
   const [user, setUser] = useState<AccountUser | null>(null);
   const [recovery, setRecovery] = useState(false);
   const [sync, setSync] = useState<AccountValue['sync']>({
@@ -110,17 +132,25 @@ export function AccountProvider({
           }
         });
         setUser(await ready.current());
+        setOffline(false);
+        // sign-in with Google or GitHub goes through a web page: only on the website, not in the
+        // phone app (its pages would open in the phone's browser, not come back to the app)
+        if (!isNativeApp()) void ready.providers().then(setProviders);
         // the code of an email link has been used: take it out of the address
         if (openedFromEmailLink()) {
           history.replaceState(null, '', `${location.pathname}${location.hash}`);
         }
         setClient(ready);
         return ready;
-      } catch {
+      } catch (error) {
         loadingClient.current = null; // try again next time (offline at start, for example)
+        // signed in before, but the network is down: let the user in with this device's data
+        if (hasSavedSession() && accountErrorCode(error) === 'network') setOffline(true);
+        if (hasSavedSession() && !navigator.onLine) setOffline(true);
         return null;
       } finally {
         setLoading(false);
+        setChecked(true);
       }
     })();
     return loadingClient.current;
@@ -128,8 +158,16 @@ export function AccountProvider({
 
   // at start only when there is something to pick up: a saved session or an email link
   useEffect(() => {
-    if (available && (given || hasSavedSession() || openedFromEmailLink())) void start();
-  }, [available, given, start]);
+    if (needsCheck) void start();
+  }, [needsCheck, start]);
+
+  // back online with a saved session that could not be checked: check it now
+  useEffect(() => {
+    if (!offline) return;
+    const retry = () => void start();
+    window.addEventListener('online', retry);
+    return () => window.removeEventListener('online', retry);
+  }, [offline, start]);
 
   useEffect(() => {
     void repo.getMeta(META.lastSync).then((at) => {
@@ -192,7 +230,10 @@ export function AccountProvider({
   const value: AccountValue = {
     available,
     loading,
+    checked,
     user,
+    offline,
+    providers,
     recovery,
     sync,
     start,
@@ -204,9 +245,13 @@ export function AccountProvider({
       await ready.signIn(email, password);
       setUser(await ready.current());
     },
+    async signInWith(provider) {
+      await (await need()).signInWith(provider);
+    },
     async signOut() {
       await (await need()).signOut();
       setUser(null);
+      setOffline(false);
     },
     async sendPasswordReset(email) {
       await (await need()).sendPasswordReset(email);
