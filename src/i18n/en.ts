@@ -744,4 +744,13 @@ export const en = {
   'privacy.delete':
     'You can delete the account at any time on the account screen: the account and everything stored with it on the server are deleted. Your decks stay on your device.',
   'privacy.project': 'SproutCards is a non-commercial personal project.',
+  'account.prompt.title': 'Keep your progress on every device',
+  'account.prompt.text':
+    'Create an account: your decks, progress and garden will be the same on your phone and computer.',
+  'account.prompt.later': 'Not now',
+  'account.nav.synced': 'Synced',
+  'account.nav.syncing': 'Syncing…',
+  'account.nav.failed': 'Not synced yet',
+  'account.profileSignedOut': 'You are not signed in: everything is kept on this device only.',
+  'account.open': 'Open the account',
 } as const;

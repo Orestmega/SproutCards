@@ -2,9 +2,11 @@ import type { ReactNode } from 'react';
 import { Link, NavLink, Outlet } from 'react-router-dom';
 import { useI18n } from '../../i18n';
 import type { MessageKey } from '../../i18n';
+import { useAccount } from '../account';
 import { useSettings } from '../AppProviders';
 import { useCatalogNames } from '../catalogNames';
 import { Avatar } from './Avatar';
+import { Icon } from './Icons';
 import { Mascot } from './Mascot';
 import { PwaBanner } from './PwaBanner';
 
@@ -116,6 +118,7 @@ export function AppLayout() {
   const { t } = useI18n();
   useCatalogNames();
   const settings = useSettings();
+  const account = useAccount();
   return (
     <div className="app app--shell">
       <main className="app__main" id="main">
@@ -136,11 +139,34 @@ export function AppLayout() {
             </NavLink>
           ))}
         </div>
-        {/* big screens only: the profile at the bottom of the side panel */}
-        <NavLink to="/profile" className="nav__link nav__profile">
-          <Avatar avatar={settings.avatar} size={32} />
-          <span>{settings.profileName || t('nav.profile')}</span>
-        </NavLink>
+        {/* big screens only: the account and the profile at the bottom of the side panel */}
+        <div className="nav__foot">
+          {account.available && (
+            <NavLink to="/account" className="nav__link nav__account">
+              <span className="nav__pill nav__pill--account">
+                <Icon name="cloud" />
+              </span>
+              {account.user ? (
+                <span className="nav__account-text">
+                  <span className="nav__account-email">{account.user.email}</span>
+                  <span className="muted">
+                    {account.sync.state === 'syncing'
+                      ? t('account.nav.syncing')
+                      : account.sync.state === 'failed' || account.sync.lastAt === null
+                        ? t('account.nav.failed')
+                        : t('account.nav.synced')}
+                  </span>
+                </span>
+              ) : (
+                <span>{t('account.signIn')}</span>
+              )}
+            </NavLink>
+          )}
+          <NavLink to="/profile" className="nav__link nav__profile">
+            <Avatar avatar={settings.avatar} size={32} />
+            <span>{settings.profileName || t('nav.profile')}</span>
+          </NavLink>
+        </div>
       </nav>
     </div>
   );
