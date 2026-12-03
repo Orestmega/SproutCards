@@ -92,7 +92,8 @@ function SignedIn({ onDeleted }: { onDeleted: () => void }) {
     <>
       {error && <Notice kind="error">{error}</Notice>}
       <section className="section" aria-labelledby="account-me">
-        <h2 className="section__title" id="account-me">
+        {/* the page title already says "Account": this heading is for screen readers */}
+        <h2 className="visually-hidden" id="account-me">
           {t('account.signedInAs')}
         </h2>
         <div className="setting-group">
@@ -110,18 +111,15 @@ function SignedIn({ onDeleted }: { onDeleted: () => void }) {
         </div>
       </section>
 
-      <section className="section" aria-label={t('account.changePassword')}>
-        {changing ? (
-          <NewPassword onDone={() => setChanging(false)} />
-        ) : (
-          <Button variant="secondary" onClick={() => setChanging(true)}>
-            {t('account.changePassword')}
-          </Button>
-        )}
-      </section>
+      {changing && <NewPassword onDone={() => setChanging(false)} />}
 
       <section className="section" aria-label={t('account.signOut')}>
         <div className="setting-group">
+          {!changing && (
+            <Button variant="secondary" onClick={() => setChanging(true)}>
+              {t('account.changePassword')}
+            </Button>
+          )}
           <p className="muted">{t('account.signOutNote')}</p>
           <Button variant="secondary" onClick={() => void run(() => account.signOut())}>
             {t('account.signOut')}
@@ -188,7 +186,7 @@ function NewPassword({ onDone }: { onDone?: () => void }) {
       </h2>
       {saved && <Notice kind="success">{t('account.passwordSaved')}</Notice>}
       {error && <Notice kind="error">{error}</Notice>}
-      <form className="form" onSubmit={(event) => void submit(event)} noValidate>
+      <form className="form setting-group" onSubmit={(event) => void submit(event)} noValidate>
         <TextField
           label={t('account.newPassword')}
           type="password"
