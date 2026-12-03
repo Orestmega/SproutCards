@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { GOAL_OPTIONS } from '../../core/habit';
 import type { Settings, ThemeChoice, UiLanguage } from '../../core/types';
 import { UI_LANGUAGES, useI18n } from '../../i18n';
+import { useAccount } from '../account';
 import { useApp } from '../AppProviders';
 import { Avatar } from '../components/Avatar';
 import { Button, ButtonLink } from '../components/Button';
@@ -20,6 +21,7 @@ export function SettingsScreen() {
   const { t } = useI18n();
   const { settings, updateSettings } = useApp();
   const pwa = usePwa();
+  const account = useAccount();
   const [saveFailed, setSaveFailed] = useState(false);
   /** Saves a change; the switch snaps back (settings come from storage) and a message explains why. */
   const save = (patch: Partial<Settings>) => {
@@ -42,6 +44,22 @@ export function SettingsScreen() {
           ›
         </span>
       </Link>
+
+      {account.available && (
+        <Link to="/account" className="list-row">
+          <span className="list-row__main">
+            <span className="list-row__title">{t('account.settings')}</span>
+            <span className="muted">
+              {account.user
+                ? t('account.settingsSignedIn', { email: account.user.email })
+                : t('account.settingsSignedOut')}
+            </span>
+          </span>
+          <span className="chevron" aria-hidden="true">
+            ›
+          </span>
+        </Link>
+      )}
 
       <section className="section" aria-labelledby="settings-look">
         <h2 className="section__title" id="settings-look">

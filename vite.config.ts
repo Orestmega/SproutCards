@@ -61,6 +61,8 @@ export default defineConfig({
       ),
     },
     testTimeout: 20000, // UI tests play whole study sessions
+    // no accounts in tests (the real project is in .env); tests that need them pass a fake client
+    env: { VITE_SUPABASE_URL: '', VITE_SUPABASE_PUBLISHABLE_KEY: '' },
     setupFiles: ['./src/test/setup.ts'],
   },
 });

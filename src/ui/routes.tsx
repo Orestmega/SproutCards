@@ -21,6 +21,12 @@ const BulkAddScreen = lazy(() =>
 const CatalogScreen = lazy(() =>
   import('./screens/CatalogScreen').then((m) => ({ default: m.CatalogScreen })),
 );
+const AccountScreen = lazy(() =>
+  import('./screens/AccountScreen').then((m) => ({ default: m.AccountScreen })),
+);
+const PrivacyScreen = lazy(() =>
+  import('./screens/PrivacyScreen').then((m) => ({ default: m.PrivacyScreen })),
+);
 const SourcesScreen = lazy(() =>
   import('./screens/SourcesScreen').then((m) => ({ default: m.SourcesScreen })),
 );
@@ -67,6 +73,8 @@ export function AppRoutes() {
           <Route path="sources" element={<SourcesScreen />} />
           <Route path="backup" element={<BackupScreen />} />
           <Route path="settings" element={<SettingsScreen />} />
+          <Route path="account" element={<AccountScreen />} />
+          <Route path="privacy" element={<PrivacyScreen />} />
           <Route path="*" element={<NotFoundScreen />} />
         </Route>
         {/* study screens have their own frame: progress bar on top, no bottom navigation */}

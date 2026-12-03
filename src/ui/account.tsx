@@ -1,0 +1,230 @@
+/**
+ * The account of the app (optional): who is signed in, and the sync loop that keeps this device and
+ * the account's other devices in step. Without an account (or without a configured service) the app
+ * works exactly as before; nothing here blocks it.
+ *
+ * The account service is loaded only when needed: at start if this device has a saved session or was
+ * opened from an email link, otherwise when the account screen asks for it.
+ */
+import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
+import type { AccountClient, AccountErrorCode, AccountUser } from '../sync/account';
+import { accountErrorCode } from '../sync/account';
+import {
+  accountsConfigured,
+  hasSavedSession,
+  loadSupabaseAccount,
+  openedFromEmailLink,
+} from '../sync/config';
+import { META, syncOnce } from '../sync/engine';
+import { useRepo } from './AppProviders';
+
+/** How often a signed-in, visible app syncs on its own. */
+const SYNC_EVERY_MS = 2 * 60_000;
+
+export type SyncState = 'idle' | 'syncing' | 'failed';
+
+export interface AccountValue {
+  /** Whether accounts exist in this build at all. */
+  available: boolean;
+  /** The service is being loaded or the saved session read. */
+  loading: boolean;
+  user: AccountUser | null;
+  /** Came back from a "reset your password" email: the screen asks for a new password. */
+  recovery: boolean;
+  sync: { state: SyncState; lastAt: number | null; error: AccountErrorCode | null };
+  /** Loads the service (the account screen calls it); `null` when accounts are not available. */
+  start(): Promise<AccountClient | null>;
+  signUp(email: string, password: string): Promise<{ needsConfirmation: boolean }>;
+  signIn(email: string, password: string): Promise<void>;
+  signOut(): Promise<void>;
+  sendPasswordReset(email: string): Promise<void>;
+  setPassword(password: string): Promise<void>;
+  deleteAccount(): Promise<void>;
+  syncNow(): Promise<void>;
+  endRecovery(): void;
+}
+
+const AccountContext = createContext<AccountValue | null>(null);
+
+const unavailable = () => Promise.reject(new Error('Accounts are not available'));
+
+/** Outside an AccountProvider (a screen rendered on its own): as if the build had no accounts. */
+const NO_ACCOUNTS: AccountValue = {
+  available: false,
+  loading: false,
+  user: null,
+  recovery: false,
+  sync: { state: 'idle', lastAt: null, error: null },
+  start: () => Promise.resolve(null),
+  signUp: unavailable,
+  signIn: unavailable,
+  signOut: unavailable,
+  sendPasswordReset: unavailable,
+  setPassword: unavailable,
+  deleteAccount: unavailable,
+  syncNow: () => Promise.resolve(),
+  endRecovery: () => undefined,
+};
+
+export function useAccount(): AccountValue {
+  return useContext(AccountContext) ?? NO_ACCOUNTS;
+}
+
+/**
+ * @param client a ready client (tests); `null` turns accounts off; left out, the configured service
+ *   (Supabase from `.env`) is used.
+ */
+export function AccountProvider({
+  client: given,
+  children,
+}: {
+  client?: AccountClient | null;
+  children: ReactNode;
+}) {
+  const repo = useRepo();
+  const available = given !== null && (given !== undefined || accountsConfigured);
+  const [client, setClient] = useState<AccountClient | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [user, setUser] = useState<AccountUser | null>(null);
+  const [recovery, setRecovery] = useState(false);
+  const [sync, setSync] = useState<AccountValue['sync']>({
+    state: 'idle',
+    lastAt: null,
+    error: null,
+  });
+  const loadingClient = useRef<Promise<AccountClient | null> | null>(null);
+
+  const start = useCallback((): Promise<AccountClient | null> => {
+    if (!available) return Promise.resolve(null);
+    loadingClient.current ??= (async () => {
+      setLoading(true);
+      try {
+        const ready = given ?? (await loadSupabaseAccount());
+        ready.onChange((event, changed) => {
+          if (event === 'signedOut') setUser(null);
+          else setUser(changed);
+          if (event === 'recovery') {
+            setRecovery(true);
+            window.location.hash = '#/account';
+          }
+        });
+        setUser(await ready.current());
+        // the code of an email link has been used: take it out of the address
+        if (openedFromEmailLink()) {
+          history.replaceState(null, '', `${location.pathname}${location.hash}`);
+        }
+        setClient(ready);
+        return ready;
+      } catch {
+        loadingClient.current = null; // try again next time (offline at start, for example)
+        return null;
+      } finally {
+        setLoading(false);
+      }
+    })();
+    return loadingClient.current;
+  }, [available, given]);
+
+  // at start only when there is something to pick up: a saved session or an email link
+  useEffect(() => {
+    if (available && (given || hasSavedSession() || openedFromEmailLink())) void start();
+  }, [available, given, start]);
+
+  useEffect(() => {
+    void repo.getMeta(META.lastSync).then((at) => {
+      if (typeof at === 'number') setSync((s) => ({ ...s, lastAt: s.lastAt ?? at }));
+    });
+  }, [repo]);
+
+  // one round at a time; a request during a round runs once more right after it
+  const running = useRef(false);
+  const again = useRef(false);
+  const syncNow = useCallback(async () => {
+    if (!client || !user) return;
+    if (running.current) {
+      again.current = true;
+      return;
+    }
+    running.current = true;
+    try {
+      do {
+        again.current = false;
+        setSync((s) => ({ ...s, state: 'syncing', error: null }));
+        try {
+          await syncOnce(repo, client.backend(user), user);
+          setSync({ state: 'idle', lastAt: Date.now(), error: null });
+        } catch (error) {
+          const code = navigator.onLine === false ? 'network' : accountErrorCode(error);
+          setSync((s) => ({ ...s, state: 'failed', error: code }));
+          again.current = false;
+        }
+      } while (again.current);
+    } finally {
+      running.current = false;
+    }
+  }, [client, user, repo]);
+
+  // while signed in: now, every few minutes while the app is open, when the network comes back and
+  // when the app is hidden (so the last answers leave the device)
+  useEffect(() => {
+    if (!client || !user) return;
+    void syncNow();
+    const timer = setInterval(() => {
+      if (document.visibilityState === 'visible') void syncNow();
+    }, SYNC_EVERY_MS);
+    const onChange = () => void syncNow();
+    window.addEventListener('online', onChange);
+    document.addEventListener('visibilitychange', onChange);
+    return () => {
+      clearInterval(timer);
+      window.removeEventListener('online', onChange);
+      document.removeEventListener('visibilitychange', onChange);
+    };
+  }, [client, user, syncNow]);
+
+  const need = useCallback(async () => {
+    const ready = client ?? (await start());
+    if (!ready) throw new Error('Accounts are not available');
+    return ready;
+  }, [client, start]);
+
+  const value: AccountValue = {
+    available,
+    loading,
+    user,
+    recovery,
+    sync,
+    start,
+    async signUp(email, password) {
+      return (await need()).signUp(email, password);
+    },
+    async signIn(email, password) {
+      const ready = await need();
+      await ready.signIn(email, password);
+      setUser(await ready.current());
+    },
+    async signOut() {
+      await (await need()).signOut();
+      setUser(null);
+    },
+    async sendPasswordReset(email) {
+      await (await need()).sendPasswordReset(email);
+    },
+    async setPassword(password) {
+      await (await need()).setPassword(password);
+      setRecovery(false);
+    },
+    async deleteAccount() {
+      await (await need()).deleteAccount();
+      setUser(null);
+      // the next account on this device starts from the beginning
+      await repo.setMeta(META.user, null);
+      setSync({ state: 'idle', lastAt: null, error: null });
+    },
+    syncNow,
+    endRecovery: () => setRecovery(false),
+  };
+
+  return <AccountContext.Provider value={value}>{children}</AccountContext.Provider>;
+}

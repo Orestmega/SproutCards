@@ -15,6 +15,7 @@ beforeEach(() => {
 });
 
 afterEach(async () => {
+  vi.restoreAllMocks();
   db.close();
   await AppDatabase.delete(name);
 });
@@ -162,6 +163,10 @@ describe('stage 19', () => {
   });
 
   it('an earned decoration can be put away from the garden and brought back', async () => {
+    // midday: at night the butterflies sleep and are not drawn
+    const noon = new Date();
+    noon.setHours(12, 0, 0, 0);
+    vi.spyOn(Date, 'now').mockReturnValue(noon.getTime());
     const user = userEvent.setup();
     const { deck } = await seed(0);
     // answers on three days in a row earn the butterflies

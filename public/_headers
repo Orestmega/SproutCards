@@ -1,12 +1,13 @@
 # Response headers for static hosts that read a `_headers` file (Cloudflare Pages, Netlify).
 # GitHub Pages ignores this file (it cannot set custom headers); the app works there without them.
-# The app has no third-party requests, so everything can be locked to its own origin.
+# Everything is locked to the app's own origin, except the account service (Supabase project of the
+# app, sign-in and sync), the only other address the app talks to.
 
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://rueyzasjykvknhmzfkko.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
 
 # Built files have a hash in their name and never change.
 /assets/*
