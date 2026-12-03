@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useI18n } from '../../i18n';
 import type { MessageKey } from '../../i18n';
 import { accountErrorCode, looksLikeEmail, MIN_PASSWORD } from '../../sync/account';
@@ -58,7 +58,9 @@ export function AccountScreen() {
 function SignedOut() {
   const { t } = useI18n();
   const account = useAccount();
-  const [mode, setMode] = useState<Mode>('signIn');
+  // `/account?mode=signUp` (from "Create an account") opens the sign-up form
+  const [params] = useSearchParams();
+  const [mode, setMode] = useState<Mode>(params.get('mode') === 'signUp' ? 'signUp' : 'signIn');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);

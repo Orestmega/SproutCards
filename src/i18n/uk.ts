@@ -812,4 +812,13 @@ export const uk: Record<Keys, string> & Record<string, string> = {
   'privacy.delete':
     'Акаунт можна видалити будь-коли на екрані акаунта: буде видалено акаунт і все, що збережено з ним на сервері. Колоди на твоєму пристрої лишаться.',
   'privacy.project': 'SproutCards — некомерційний особистий проєкт.',
+  'account.prompt.title': 'Збережи прогрес на всіх пристроях',
+  'account.prompt.text':
+    'Створи акаунт: колоди, прогрес і сад будуть однакові на телефоні й комп’ютері.',
+  'account.prompt.later': 'Не зараз',
+  'account.nav.synced': 'Синхронізовано',
+  'account.nav.syncing': 'Синхронізуємо…',
+  'account.nav.failed': 'Ще не синхронізовано',
+  'account.profileSignedOut': 'Вхід не виконано: усе зберігається лише на цьому пристрої.',
+  'account.open': 'Відкрити акаунт',
 };

@@ -2887,18 +2887,47 @@ textarea.input {
   margin-bottom: var(--space-1);
 }
 
-.nav__profile {
+/* the account and the profile: at the bottom of the side panel (big screens only) */
+.nav__foot {
   display: none;
 }
 
 @media (min-width: 960px) {
-  .nav__profile {
+  .nav__foot {
     display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
     margin-top: auto;
     border-top: 1px solid var(--color-border);
-    border-radius: 0 0 var(--radius-md) var(--radius-md);
     padding-top: var(--space-3);
   }
+
+  .nav__profile {
+    display: flex;
+  }
+}
+
+.nav__pill--account svg {
+  width: 22px;
+  height: 22px;
+}
+
+.nav__account-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.2;
+}
+
+.nav__account-email {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav__account-text .muted {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
 }
 
 /* ---------- Continue a session ---------- */
@@ -3899,4 +3928,67 @@ textarea.input {
 
 .privacy p {
   max-width: var(--content-width);
+}
+
+/* ---------- Account: sign-in chip and invitation on Home ---------- */
+.signin-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--color-text);
+  color: var(--color-surface);
+  font-weight: 900;
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+  box-shadow: var(--shadow-1);
+  transition: transform var(--motion-fast);
+}
+
+.signin-chip:hover {
+  transform: translateY(-1px);
+}
+
+.account-prompt {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.account-prompt__icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-text);
+}
+
+.account-prompt__icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.account-prompt__main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.account-prompt__title {
+  font-size: 1.0625rem;
+  font-weight: 900;
+}
+
+.account-prompt__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
 }

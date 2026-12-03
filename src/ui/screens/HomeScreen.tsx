@@ -9,6 +9,8 @@ import { pickOfTheDay } from '../../core/habit';
 import { computeStreak } from '../../core/stats';
 import { useI18n } from '../../i18n';
 import type { MessageKey } from '../../i18n';
+import { hasSavedSession } from '../../sync/config';
+import { useAccount } from '../account';
 import { useRepo, useSettings } from '../AppProviders';
 import { ButtonLink } from '../components/Button';
 import { DeckCard } from '../components/DeckCard';
@@ -27,6 +29,17 @@ import { snapshotProgress } from '../../core/resume';
 const DAY_MS = 86_400_000;
 /** The list on the home screen stays short; the rest is on the Decks tab. */
 const HOME_DECKS = 4;
+
+/** "Not now" on the account invitation is remembered on this device. */
+const PROMPT_KEY = 'sproutcards.accountPrompt';
+
+function promptDismissed(): boolean {
+  try {
+    return localStorage.getItem(PROMPT_KEY) === 'later';
+  } catch {
+    return false;
+  }
+}
 
 /** What Sprout says when patted, one after another. */
 const PAT_LINES = [
@@ -52,6 +65,10 @@ export function HomeScreen() {
   const [line, setLine] = useState(-1); // -1: the usual message, not a pat line
   const garden = useGarden(now);
   const [wateredDay] = useWatering();
+  const account = useAccount();
+  const [promptHidden, setPromptHidden] = useState(promptDismissed);
+  // signed out (a saved session is still being read at start: not "signed out" yet)
+  const signedOut = account.available && !account.user && !account.loading && !hasSavedSession();
 
   // a word from a deck that has cards; the same one all day
   const wordDeck = pickOfTheDay(summaries?.filter((s) => s.cardCount > 0) ?? [], now)?.deck;
@@ -135,6 +152,11 @@ export function HomeScreen() {
         <Logo />
         <h1 className="home-top__title">{t('nav.home')}</h1>
         <div className="home-top__right">
+          {signedOut && (
+            <Link to="/account" className="signin-chip">
+              {t('account.signIn')}
+            </Link>
+          )}
           <Link
             to="/stats"
             className={streak > 0 ? 'streak-chip streak-chip--alive' : 'streak-chip'}
@@ -224,6 +246,42 @@ export function HomeScreen() {
                 ›
               </span>
             </Link>
+          )}
+
+          {signedOut && !promptHidden && (
+            <section className="card account-prompt" aria-labelledby="account-prompt-title">
+              <span className="account-prompt__icon" aria-hidden="true">
+                <Icon name="cloud" />
+              </span>
+              <div className="account-prompt__main">
+                <h2 className="account-prompt__title" id="account-prompt-title">
+                  {t('account.prompt.title')}
+                </h2>
+                <p className="muted">{t('account.prompt.text')}</p>
+                <div className="account-prompt__actions">
+                  <ButtonLink to="/account?mode=signUp" small>
+                    {t('account.signUp')}
+                  </ButtonLink>
+                  <ButtonLink to="/account" variant="secondary" small>
+                    {t('account.signIn')}
+                  </ButtonLink>
+                  <button
+                    type="button"
+                    className="link-btn"
+                    onClick={() => {
+                      setPromptHidden(true);
+                      try {
+                        localStorage.setItem(PROMPT_KEY, 'later');
+                      } catch {
+                        // not remembered: it shows again next time, nothing else happens
+                      }
+                    }}
+                  >
+                    {t('account.prompt.later')}
+                  </button>
+                </div>
+              </div>
+            </section>
           )}
         </div>
 

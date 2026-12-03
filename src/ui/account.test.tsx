@@ -156,7 +156,7 @@ describe('account', () => {
 
     accounts.confirm('me@example.com');
     await user.click(screen.getByRole('button', { name: 'Sign in' }));
-    expect(await screen.findByText('me@example.com')).toBeInTheDocument();
+    expect(await within(screen.getByRole('main')).findByText('me@example.com')).toBeInTheDocument();
     expect(await screen.findByText(/^Synced: /)).toBeInTheDocument();
     expect([...accounts.rows.values()].map((r) => r.data?.name)).toContain('Fruit');
   });
@@ -184,11 +184,11 @@ describe('account', () => {
     const field = await screen.findByLabelText('New password');
     await user.type(field, 'brandnewpass');
     await user.click(screen.getByRole('button', { name: 'Save the password' }));
-    expect(await screen.findByText('me@example.com')).toBeInTheDocument();
+    expect(await within(screen.getByRole('main')).findByText('me@example.com')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Sign out' }));
     await fill(user, 'me@example.com', 'brandnewpass');
     await user.click(await screen.findByRole('button', { name: 'Sign in' }));
-    expect(await screen.findByText('me@example.com')).toBeInTheDocument();
+    expect(await within(screen.getByRole('main')).findByText('me@example.com')).toBeInTheDocument();
   });
 
   it('a deck from another device arrives at sign-in', async () => {
@@ -256,6 +256,77 @@ describe('account', () => {
         { timeout: 10000 },
       ),
     ).toBeInTheDocument();
+  });
+
+  it('Home invites to sign in; "Create account" opens the sign-up form; "Not now" is remembered', async () => {
+    const user = userEvent.setup();
+    localStorage.removeItem('sproutcards.accountPrompt');
+    const accounts = fakeAccounts();
+    open('/', accounts.client);
+    expect(await screen.findByRole('link', { name: 'Sign in' })).toHaveAttribute(
+      'href',
+      '#/account',
+    );
+    const invite = await screen.findByRole('heading', {
+      name: 'Keep your progress on every device',
+    });
+    const card = invite.closest('section') as HTMLElement;
+    await user.click(within(card).getByRole('link', { name: 'Create account' }));
+    expect(
+      await screen.findByRole('heading', { name: 'Create account', level: 2 }, { timeout: 10000 }),
+    ).toBeInTheDocument();
+
+    window.location.hash = '#/';
+    const again = await screen.findByRole('heading', {
+      name: 'Keep your progress on every device',
+    });
+    await user.click(
+      within(again.closest('section') as HTMLElement).getByRole('button', { name: 'Not now' }),
+    );
+    expect(
+      screen.queryByRole('heading', { name: 'Keep your progress on every device' }),
+    ).toBeNull();
+    expect(localStorage.getItem('sproutcards.accountPrompt')).toBe('later');
+    // the small sign-in button stays
+    expect(
+      within(screen.getByRole('main')).getByRole('link', { name: 'Sign in' }),
+    ).toBeInTheDocument();
+    localStorage.removeItem('sproutcards.accountPrompt');
+  });
+
+  it('signed in: no invitation, and the side panel and the profile show the account', async () => {
+    const user = userEvent.setup();
+    const accounts = fakeAccounts();
+    await accounts.client.signUp('me@example.com', 'longenough');
+    accounts.confirm('me@example.com');
+    open('/account', accounts.client);
+    await fill(user, 'me@example.com', 'longenough');
+    await user.click(await screen.findByRole('button', { name: 'Sign in' }));
+    await screen.findByText(/^Synced: /);
+    const nav = screen.getByRole('navigation', { name: 'Main navigation' });
+    expect(within(nav).getByRole('link', { name: /me@example.com/ })).toHaveAttribute(
+      'href',
+      '#/account',
+    );
+
+    window.location.hash = '#/';
+    await screen.findByRole('heading', { name: 'Home' });
+    expect(
+      screen.queryByRole('heading', { name: 'Keep your progress on every device' }),
+    ).toBeNull();
+    window.location.hash = '#/profile';
+    expect(
+      await screen.findByText('Signed in as me@example.com', {}, { timeout: 10000 }),
+    ).toBeInTheDocument();
+  });
+
+  it('without accounts Home shows no sign-in at all', async () => {
+    open('/', null);
+    await screen.findByRole('heading', { name: 'Home' });
+    expect(screen.queryByRole('link', { name: 'Sign in' })).toBeNull();
+    expect(
+      screen.queryByRole('heading', { name: 'Keep your progress on every device' }),
+    ).toBeNull();
   });
 
   it('the privacy page says what is stored where', async () => {

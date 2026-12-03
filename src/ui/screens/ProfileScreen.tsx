@@ -8,6 +8,7 @@ import {
   memberSince,
 } from '../../core/profile';
 import { useI18n } from '../../i18n';
+import { useAccount } from '../account';
 import { useApp } from '../AppProviders';
 import { Avatar } from '../components/Avatar';
 import type { AvatarId } from '../components/Avatar';
@@ -24,6 +25,7 @@ import { useGarden } from '../garden';
  */
 export function ProfileScreen() {
   const { t, tp, language, languageName } = useI18n();
+  const account = useAccount();
   const { settings, updateSettings } = useApp();
   const [now] = useState(() => Date.now());
   const garden = useGarden(now);
@@ -74,6 +76,24 @@ export function ProfileScreen() {
           )}
         </div>
       </section>
+
+      {account.available && (
+        <section className="card stack" aria-labelledby="profile-account">
+          <h2 className="section__title" id="profile-account">
+            {t('account.title')}
+          </h2>
+          <p>
+            {account.user
+              ? t('account.settingsSignedIn', { email: account.user.email })
+              : t('account.profileSignedOut')}
+          </p>
+          <div>
+            <ButtonLink to="/account" variant="secondary" small>
+              {account.user ? t('account.open') : t('account.signIn')}
+            </ButtonLink>
+          </div>
+        </section>
+      )}
 
       <section className="card stack" aria-labelledby="profile-rank">
         <h2 className="section__title" id="profile-rank">
