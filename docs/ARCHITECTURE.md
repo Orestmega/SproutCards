@@ -225,8 +225,8 @@ earns one (at most 2); a missed day uses one instead of breaking the run. Home, 
 and its best run is the streak fact of the rewards. `weekly.ts` `fullWeeks` counts weeks with all three finished:
 each one is a "weeks" reward, a flower of the week (rarity `weekly`, `weekFlower(n)`). Every finished goal or
 challenge is a "challenges" reward. `wholeDeck.ts`: the "learn the whole deck" mode
-(`deckLearning`, `wholeDeckChunk`; `?whole=1` on the Learn route). `cheats.ts`: the cheat panel's bonuses,
-stored in `Settings.cheats` and added to the facts in `useGarden`; real progress is never written. Learned
+(`deckLearning`, `wholeDeckChunk`; `?whole=1` on the Learn route). The cheat panel was removed (2026-12-02);
+`getSettings` drops an old saved `cheats` value. Learned
 words for rewards, achievements and the rank are `learnedCount` (best reps ≥ 1), not blooms.
 
 `gardenBeds.ts` (`gardenFields`): one field per learning language, one bed per deck; a bed lists only growing

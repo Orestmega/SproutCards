@@ -254,7 +254,8 @@ export function createRepo(
     async getSettings(defaults: Settings = DEFAULT_SETTINGS): Promise<Settings> {
       const row = await db.settings.get('app');
       if (!row) return { ...defaults };
-      const { id: _id, ...saved } = row;
+      // `cheats`: the bonuses of the removed cheat panel; an old saved value is dropped, never used
+      const { id: _id, cheats: _cheats, ...saved } = row as typeof row & { cheats?: unknown };
       return { ...defaults, ...saved }; // new settings added later get their defaults
     },
 

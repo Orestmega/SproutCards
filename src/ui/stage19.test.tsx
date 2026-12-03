@@ -1,7 +1,6 @@
 import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { App } from '../App';
-import { evaluateAchievements } from '../core/achievements';
 import { AppDatabase } from '../db/db';
 import { createRepo } from '../db/repo';
 
@@ -154,44 +153,6 @@ describe('stage 19', () => {
     expect(within(card).getByText(/Streak freezes: 0 of 2/)).toBeInTheDocument();
   });
 
-  it('the cheat panel grants every achievement; reset takes the bonuses away', async () => {
-    const user = userEvent.setup();
-    await seed(0);
-    open('/settings');
-    await user.click(await screen.findByText('Cheat panel'));
-    await user.click(screen.getByRole('button', { name: 'Grant everything' }));
-    await waitFor(() => expect(screen.getByRole('button', { name: 'Reset' })).toBeEnabled());
-
-    window.location.hash = '#/stats';
-    const total = evaluateAchievements({
-      totalReviews: 0,
-      bestStreak: 0,
-      blooms: 0,
-      decks: 0,
-      modesUsed: 0,
-    }).length;
-    const heading = await screen.findByRole('heading', { name: 'Achievements' });
-    const section = heading.closest('section') as HTMLElement;
-    // done achievements glow and have no visible badge; screen readers still hear "Reached"
-    const done = await within(section).findAllByText('Reached');
-    expect(done.every((el) => el.classList.contains('visually-hidden'))).toBe(true);
-    await waitFor(() => expect(section.querySelectorAll('.ach--done')).toHaveLength(total));
-
-    window.location.hash = '#/settings';
-    await user.click(await screen.findByText('Cheat panel'));
-    await user.click(screen.getByRole('button', { name: 'Reset' }));
-    await waitFor(() => expect(screen.getByRole('button', { name: 'Reset' })).toBeDisabled());
-  });
-
-  it('a cheat button adds to its bonus', async () => {
-    const user = userEvent.setup();
-    await seed(0);
-    open('/settings');
-    await user.click(await screen.findByText('Cheat panel'));
-    await user.click(screen.getByRole('button', { name: 'Add 5: Learned words' }));
-    await waitFor(() => expect(screen.getByText('Learned words')).toHaveTextContent('+5'));
-  });
-
   it('closing the test setup goes back to the deck', async () => {
     const user = userEvent.setup();
     const { deck } = await seed(0);
@@ -202,21 +163,19 @@ describe('stage 19', () => {
 
   it('an earned decoration can be put away from the garden and brought back', async () => {
     const user = userEvent.setup();
-    const { repo } = await seed(0);
-    // the cheat panel's bonus earns every decoration
-    await repo.saveSettings({
-      ...(await repo.getSettings()),
-      cheats: {
-        learned: 0,
-        streak: 3,
-        golden: 0,
-        reviews: 0,
-        challenges: 0,
-        weeks: 0,
-        decks: 0,
-        modes: 0,
-      },
-    });
+    const { deck } = await seed(0);
+    // answers on three days in a row earn the butterflies
+    const day = 86_400_000;
+    await db.reviewLogs.bulkAdd(
+      [0, 1, 2].map((n) => ({
+        at: Date.now() - n * day,
+        cardId: 'x',
+        deckId: deck.id,
+        direction: 'forward' as const,
+        mode: 'learn' as const,
+        result: 'correct' as const,
+      })),
+    );
     const { container } = open('/garden');
     const toggle = await screen.findByRole('checkbox', { name: 'In the garden' });
     expect(container.querySelector('.garden__flight')).not.toBeNull(); // the butterflies fly

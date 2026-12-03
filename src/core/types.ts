@@ -1,6 +1,4 @@
 // Domain types shared by the pure core, the storage layer and the UI.
-import type { Cheats } from './cheats';
-import { NO_CHEATS } from './cheats';
 import type { VarietyId } from './gardenLife';
 // Nothing here depends on React or on browser APIs.
 
@@ -132,8 +130,6 @@ export interface Settings {
   sessionSize: number;
   /** Earned decorations the user put away (they are not shown in the garden picture). */
   hiddenDecorations: string[];
-  /** Bonuses of the cheat panel (testing only; real progress is never changed). */
-  cheats: Cheats;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -150,5 +146,4 @@ export const DEFAULT_SETTINGS: Settings = {
   gardenPlots: null,
   hiddenDecorations: [],
   sessionSize: 20,
-  cheats: NO_CHEATS,
 };
