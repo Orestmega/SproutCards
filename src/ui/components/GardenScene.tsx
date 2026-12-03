@@ -39,8 +39,8 @@ const DECOR_PLACES: Record<DecorationId, Plot> = {
   rainbow: [96, 150, 170],
   tree: [362, 150, 66],
   beehive: [334, 160, 30],
-  birdhouse: [238, 146, 34],
-  fence: [66, 152, 82],
+  // the birdhouse post stands in the grass of the back hill, below its top line
+  birdhouse: [240, 160, 36],
   pond: [262, 238, 90],
   butterflies: [196, 118, 48],
 };
@@ -292,7 +292,7 @@ function StartBed() {
  * (Sprout and its words). The picture itself is decoration, except for the plots on the garden screen.
  *
  * Layers, back to front: the sky (sun or moon, stars, clouds), far hills, the land (each hill with its
- * rim and fringe, then what stands on it: bushes, birdhouse, fence; patches, wildflowers; almost nothing
+ * rim and fringe, then what stands on it: bushes, birdhouse; patches, wildflowers; almost nothing
  * in it moves, so the browser can keep it as a still picture), then the living layer (swaying grass,
  * then the tree, hive and pond in front of it, plants, butterflies, fireflies), birds, a shooting star.
  */
@@ -496,7 +496,6 @@ export function GardenScene({
           </g>
         ))}
         {has('birdhouse') && <Decor id="birdhouse" />}
-        {has('fence') && <Decor id="fence" />}
         <path d={`${HILLS[1]} V240 H0Z`} fill={`url(#${uid}-h1)`} />
         {rim(1)}
         <path d={`${HILLS[2]} V240 H0Z`} fill={`url(#${uid}-h2)`} />

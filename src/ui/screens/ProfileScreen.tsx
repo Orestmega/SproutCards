@@ -32,7 +32,7 @@ export function ProfileScreen() {
   if (!garden) return null;
 
   const { decks, times, achievements } = garden;
-  // learned words (plus the cheat panel's bonus), the same number that earns flowers
+  // learned words, the same number that earns flowers
   const blooms = garden.facts.blooms;
   const rank = gardenRank(blooms);
   // every kind of flower found in the garden can be the picture

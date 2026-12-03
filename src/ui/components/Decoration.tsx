@@ -7,14 +7,13 @@ import type { RouteStop } from './butterflyRoute';
 /*
  * The garden decorations (the owner's design, design/feedback/decor-demo.html and decos.js). Each one is
  * drawn in its own box (w × h) and stands on the box's bottom edge. Only small, cheap motion: the apple
- * tree sways, a bird hops on the birdhouse, bees fly round the hive, the pond shines, the reeds bend.
+ * tree sways, a bird hops on the birdhouse roof, bees fly round the hive, the pond shines, the reeds bend.
  */
 
 /** The size of each drawing's box. */
 export const DECOR_BOX: Record<DecorationId, { w: number; h: number }> = {
   tree: { w: 64, h: 64 },
   birdhouse: { w: 40, h: 64 },
-  fence: { w: 96, h: 40 },
   pond: { w: 96, h: 30 },
   beehive: { w: 40, h: 48 },
   rainbow: { w: 96, h: 52 },
@@ -25,7 +24,6 @@ export const DECOR_BOX: Record<DecorationId, { w: number; h: number }> = {
 const CARD_VIEW: Record<DecorationId, string> = {
   tree: '-14 -2 92 68',
   birdhouse: '-14 -2 68 68',
-  fence: '-2 -6 100 50',
   pond: '-4 -14 104 52',
   beehive: '-14 -2 68 52',
   rainbow: '-2 -4 100 58',
@@ -152,115 +150,100 @@ function Tree({ u }: { u: string }) {
 }
 
 function Birdhouse({ u }: { u: string }) {
+  // a wooden house with a gable, shingled roof and a round door on a braced post, a bird on the roof
   return (
     <>
       <defs>
-        <Grad id={`${u}wall`} from="#f6cf8e" to="#d99a58" vertical />
-        <Grad id={`${u}roof`} from="#ec6a5a" to="#c13e31" vertical />
-        <Grad id={`${u}pole`} from="#a5744a" to="#6e4626" />
+        <Grad id={`${u}wall`} from="#f8d79e" to="#dc9d5c" vertical />
+        <Grad id={`${u}roof`} from="#f07563" to="#c23f31" vertical />
+        <Grad id={`${u}pole`} from="#b07b4c" to="#6b4424" />
       </defs>
-      <ellipse cx="20" cy="62" rx="9" ry="1.8" fill="#1e3a12" opacity="0.2" />
-      <rect x="18" y="36" width="4.4" height="26" rx="1" fill={`url(#${u}pole)`} />
-      <path d="M12 38 h16 l-2 3 h-12z" fill="#8a5a2f" />
-      <rect
-        x="8"
-        y="19"
-        width="24"
-        height="20"
-        rx="2"
+      <ellipse cx="20" cy="62.6" rx="10" ry="2" fill="#1e3a12" opacity="0.22" />
+      <rect x="18.2" y="38" width="3.6" height="24.6" rx="0.8" fill={`url(#${u}pole)`} />
+      <path d="M19.2 41 V61" stroke="#e0b27f" strokeWidth="0.5" opacity="0.5" />
+      <path
+        d="M20 50 L13.4 41.6 M20 50 L26.6 41.6"
+        stroke="#7a4d29"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+      />
+      <path d="M17.8 57 q-3.4 -1.6 -3.2 -5 q2.8 1.2 3.2 5z" fill="#5fa543" />
+      <path d="M22.2 54 q3.4 -1.4 3.6 -4.6 q-3 1 -3.6 4.6z" fill="#4f9a38" />
+      <path
+        d="M13 62.4 q1.4 -4 2.6 -5 M15.4 62.6 q.6 -3.4 2 -4.6 M24.6 62.6 q-.4 -3.6 -2 -5 M27 62.4 q-1 -3 -2.4 -4"
+        stroke="#4f9a38"
+        strokeWidth="1"
+        strokeLinecap="round"
+        fill="none"
+      />
+      <circle cx="13.2" cy="58.6" r="1.1" fill="#fff" />
+      <circle cx="13.2" cy="58.6" r="0.45" fill="#ffd34d" />
+      <circle cx="26.6" cy="59.4" r="1" fill="#ff9db4" />
+      <rect x="9.4" y="38.6" width="21.2" height="3" rx="1" fill="#8a5a2f" />
+      <path
+        d="M10.4 39 V22.4 L20 13.4 L29.6 22.4 V39Z"
         fill={`url(#${u}wall)`}
         stroke="#9c6430"
-        strokeWidth="1"
-      />
-      <path d="M9 25.5 h22 M9 32 h22" stroke="#b9783a" strokeWidth="0.6" opacity="0.6" />
-      <circle cx="20" cy="27" r="3.8" fill="#4a2e1a" />
-      <path d="M17 26 a3.8 3.8 0 0 1 6 0" stroke="#2e1c0f" strokeWidth="1.2" fill="none" />
-      <path d="M17 34 h6" stroke="#6e4626" strokeWidth="1.4" strokeLinecap="round" />
-      <path
-        d="M3 22 L20 7 L37 22 L34.5 24 L20 11.4 L5.5 24Z"
-        fill={`url(#${u}roof)`}
-        stroke="#8c2a22"
-        strokeWidth="1"
+        strokeWidth="0.9"
         strokeLinejoin="round"
       />
       <path
-        d="M9 18.6 L20 9 M14 22 L23 14 M26 12 L31 16.5"
-        stroke="#fff"
-        strokeWidth="0.7"
-        opacity="0.3"
+        d="M15.2 18.4 V39 M20 14 V39 M24.8 18.4 V39"
+        stroke="#b77a3e"
+        strokeWidth="0.6"
+        opacity="0.45"
       />
-      <g className="decor__bird">
-        <g transform="translate(27 10.6)">
-          <ellipse cx="0" cy="0" rx="3.4" ry="2.8" fill="#5b8ff0" />
-          <ellipse cx="0.6" cy="0.9" rx="2" ry="1.6" fill="#cfe0ff" />
-          <circle cx="1.6" cy="-1" r="0.55" fill="#1d2b3a" />
-          <path d="M3.2 -.6 l1.6 .5 -1.6 .5z" fill="#f2a03d" />
-          <path d="M-3 .2 l-2.4 -1.2 .4 2z" fill="#3f6fd0" />
-        </g>
-      </g>
-    </>
-  );
-}
-
-function Fence({ u }: { u: string }) {
-  return (
-    <>
-      <defs>
-        <Grad id={`${u}plank`} from="#fff6e6" to="#e6cfa4" vertical />
-      </defs>
-      <ellipse cx="48" cy="38.6" rx="46" ry="1.8" fill="#1e3a12" opacity="0.18" />
-      {[17, 28].map((y) => (
-        <rect
-          key={y}
-          x="2"
-          y={y}
-          width="92"
-          height="3.6"
-          rx="1"
-          fill={`url(#${u}plank)`}
-          stroke="#b9925a"
-          strokeWidth="0.8"
-        />
-      ))}
-      {Array.from({ length: 8 }, (_, i) => {
-        const x = 4 + i * 11.4;
-        return (
-          <g key={i}>
-            <path
-              d={`M${x} 38 V12.5 L${x + 4} 7.5 L${x + 8} 12.5 V38Z`}
-              fill={`url(#${u}plank)`}
-              stroke="#b9925a"
-              strokeWidth="0.9"
-              strokeLinejoin="round"
-            />
-            <path d={`M${x + 1.6} 13 V36`} stroke="#fff" strokeWidth="0.8" opacity="0.55" />
-            <circle cx={x + 4} cy="18.8" r="0.55" fill="#8a6a40" />
-            <circle cx={x + 4} cy="29.8" r="0.55" fill="#8a6a40" />
-          </g>
-        );
-      })}
       <path
-        d="M58 38 C56 32 62 28 60 22 C58 17 63 14 63 10"
-        stroke="#4f9a38"
-        strokeWidth="1.1"
+        d="M10.8 22.6 L20 14 L29.2 22.6 V25.4 L20 17 L10.8 25.4Z"
+        fill="#7a4d29"
+        opacity="0.25"
+      />
+      <circle cx="20" cy="28" r="4.4" fill="#c9884a" />
+      <circle cx="20" cy="28" r="3.5" fill="#3a2414" />
+      <path
+        d="M17.6 26.6 a3 3 0 0 1 4.2 -1.2"
+        stroke="#000"
+        strokeWidth="1"
+        opacity="0.35"
         fill="none"
       />
-      {[
-        [59.5, 30],
-        [61.6, 21.5],
-        [62.8, 12],
-      ].map(([x, y]) => (
-        <g key={x}>
-          <circle cx={x} cy={y} r="1.6" fill="#ff8fa8" />
-          <circle cx={x} cy={y} r="0.6" fill="#ffe27a" />
-        </g>
-      ))}
+      <circle cx="20" cy="34.4" r="1.15" fill="#7a4d29" />
       <path
-        fill="#5fa543"
-        d={[6, 20, 33, 47, 70, 84]
-          .map((x) => `M${x} 38.4 l1 -4 1 4z M${x + 2} 38.4 l1.2 -3 1 3z`)
-          .join(' ')}
+        d="M20 21.6 c-.9 -1.3 -2.6 -.4 -1.7 .9 l1.7 1.5 1.7 -1.5 c.9 -1.3 -.8 -2.2 -1.7 -.9z"
+        fill="#e8594b"
       />
+      <path
+        d="M3.4 24 L20 8.8 L36.6 24 L33.8 26.6 L20 13.8 L6.2 26.6Z"
+        fill={`url(#${u}roof)`}
+        stroke="#8c2a22"
+        strokeWidth="0.9"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M8.4 21 l2.4 2.2 M12.2 17.6 l2.4 2.2 M16 14.1 l2.4 2.2 M31.6 21 l-2.4 2.2 M27.8 17.6 l-2.4 2.2 M24 14.1 l-2.4 2.2"
+        stroke="#8c2a22"
+        strokeWidth="0.6"
+        opacity="0.55"
+      />
+      <path
+        d="M5.4 23.2 L20 9.9 L34.6 23.2"
+        stroke="#fff"
+        strokeWidth="0.7"
+        opacity="0.35"
+        fill="none"
+      />
+      <circle cx="20" cy="9.4" r="1.5" fill="#8c2a22" />
+      <g className="decor__bird">
+        <g transform="translate(28.6 14.2) rotate(-6)">
+          <path d="M-3 0.4 L-6.2 -1.4 L-5.6 1.6Z" fill="#3f6fd0" />
+          <ellipse cx="0" cy="0" rx="3.6" ry="3" fill="#5b8ff0" />
+          <ellipse cx="0.8" cy="1" rx="2.1" ry="1.7" fill="#d6e5ff" />
+          <path d="M-2.2 -.4 q1.6 -1.4 3 .2 q-1.6 1 -3 -.2z" fill="#3f6fd0" />
+          <circle cx="1.9" cy="-1.1" r="0.6" fill="#1d2b3a" />
+          <circle cx="2.1" cy="-1.3" r="0.2" fill="#fff" />
+          <path d="M3.4 -.6 l1.8 .5 -1.8 .6z" fill="#f2a03d" />
+        </g>
+      </g>
     </>
   );
 }
@@ -545,8 +528,6 @@ export function DecorationArt({ id, still = false }: { id: DecorationId; still?:
       return <Tree u={u} />;
     case 'birdhouse':
       return <Birdhouse u={u} />;
-    case 'fence':
-      return <Fence u={u} />;
     case 'pond':
       return <Pond u={u} />;
     case 'beehive':

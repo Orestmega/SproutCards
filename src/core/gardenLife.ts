@@ -237,7 +237,6 @@ export function wateringState(
 export const DECORATIONS = [
   { id: 'butterflies', achievement: 'streak3' },
   { id: 'birdhouse', achievement: 'streak7' },
-  { id: 'fence', achievement: 'bloom25' },
   { id: 'pond', achievement: 'reviews500' },
   { id: 'tree', achievement: 'streak30' },
   { id: 'beehive', achievement: 'bloom100' },

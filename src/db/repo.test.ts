@@ -243,6 +243,11 @@ describe('settings', () => {
     await db.settings.put({ id: 'app', uiLanguage: 'en' } as never);
     expect(await repo().getSettings()).toEqual({ ...DEFAULT_SETTINGS, uiLanguage: 'en' });
   });
+
+  it('drops the bonuses saved by the removed cheat panel', async () => {
+    await db.settings.put({ ...DEFAULT_SETTINGS, id: 'app', cheats: { learned: 500 } } as never);
+    expect(await repo().getSettings()).toEqual(DEFAULT_SETTINGS);
+  });
 });
 
 describe('export and import', () => {

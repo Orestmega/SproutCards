@@ -139,18 +139,18 @@ describe('wateringState', () => {
 describe('shownDecorations', () => {
   const list = [
     { id: 'pond' as const, achievement: 'streak7' as const, earned: true },
-    { id: 'fence' as const, achievement: 'firstStep' as const, earned: true },
+    { id: 'beehive' as const, achievement: 'firstStep' as const, earned: true },
     { id: 'tree' as const, achievement: 'bloom100' as const, earned: false },
   ];
 
   it('every earned decoration stands in the garden unless it was put away', () => {
-    expect(shownDecorations(list, null)).toEqual(['pond', 'fence']);
-    expect(shownDecorations(list, ['fence', 'old-id'])).toEqual(['pond']);
+    expect(shownDecorations(list, null)).toEqual(['pond', 'beehive']);
+    expect(shownDecorations(list, ['beehive', 'fence'])).toEqual(['pond']);
   });
 
   it('putting away and bringing back changes only that decoration', () => {
-    expect(toggleDecoration(null, 'fence', false)).toEqual(['fence']);
-    expect(toggleDecoration(['fence', 'pond'], 'fence', true)).toEqual(['pond']);
+    expect(toggleDecoration(null, 'beehive', false)).toEqual(['beehive']);
+    expect(toggleDecoration(['beehive', 'pond'], 'beehive', true)).toEqual(['pond']);
     expect(toggleDecoration(['pond'], 'pond', false)).toEqual(['pond']);
   });
 });

@@ -4,7 +4,6 @@ import { useCallback, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { evaluateAchievements } from '../core/achievements';
 import type { AchievementState } from '../core/achievements';
-import { cheatsOf } from '../core/cheats';
 import { growthStage, learnedCount } from '../core/garden';
 import type { GrowthStage } from '../core/garden';
 import {
@@ -52,9 +51,8 @@ export interface Garden {
 
 export function useGarden(now: number): Garden | undefined {
   const repo = useRepo();
-  const { dailyGoal, cheats: savedCheats } = useSettings();
+  const { dailyGoal } = useSettings();
   return useLiveQuery(async () => {
-    const cheats = cheatsOf(savedCheats);
     const { decks, cards, progress, logs } = await repo.gardenSnapshot();
     const deckById = new Map(decks.map((d) => [d.id, d]));
     const best = new Map<string, { reps: number; dueAt: number }>();
@@ -77,14 +75,13 @@ export function useGarden(now: number): Garden | undefined {
     // each weekly goal reached earns a freeze that saves a missed day
     const streak = streakState(times, weeklyGoalTimes(logs, dailyGoal), now);
     // what earns flowers: learned words, the best streak, long-known words, weekly challenges
-    // (plus the bonuses of the cheat panel, which only exist for trying things out)
     const reps = [...best.values()].map((r) => r.reps);
     const facts: RewardFacts = {
-      blooms: learnedCount(progress) + cheats.learned,
-      bestStreak: streak.best + cheats.streak,
-      goldenWords: reps.filter((r) => r >= GOLDEN_REPS).length + cheats.golden,
-      challenges: finishedChallenges(logs, firstTimes, now, dailyGoal) + cheats.challenges,
-      fullWeeks: fullWeeks(logs, firstTimes, now, dailyGoal) + cheats.weeks,
+      blooms: learnedCount(progress),
+      bestStreak: streak.best,
+      goldenWords: reps.filter((r) => r >= GOLDEN_REPS).length,
+      challenges: finishedChallenges(logs, firstTimes, now, dailyGoal),
+      fullWeeks: fullWeeks(logs, firstTimes, now, dailyGoal),
     };
     const earned = earnedRewards(facts);
     const found = foundKinds(earned);
@@ -104,11 +101,11 @@ export function useGarden(now: number): Garden | undefined {
       ];
     });
     const achievements = evaluateAchievements({
-      totalReviews: logs.length + cheats.reviews,
+      totalReviews: logs.length,
       bestStreak: facts.bestStreak,
       blooms: facts.blooms,
-      decks: decks.length + cheats.decks,
-      modesUsed: new Set(logs.map((log) => log.mode)).size + cheats.modes,
+      decks: decks.length,
+      modesUsed: new Set(logs.map((log) => log.mode)).size,
     });
     return {
       decks,
@@ -123,7 +120,7 @@ export function useGarden(now: number): Garden | undefined {
       week,
       streak,
     };
-  }, [repo, now, dailyGoal, savedCheats]);
+  }, [repo, now, dailyGoal]);
 }
 
 const WATERED_KEY = 'sproutcards.watered';
