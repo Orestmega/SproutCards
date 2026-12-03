@@ -18,6 +18,8 @@ import type {
 import { DEFAULT_SETTINGS } from '../core/types';
 import { growthCounts } from '../core/garden';
 import type { GrowthCounts } from '../core/garden';
+import { isSyncRow, planPull, recordRow, deletionRow, tombstone, tombstoneId } from '../core/sync';
+import type { LocalStamp, SyncKind, SyncRow, Tombstone } from '../core/sync';
 import type { AppDatabase } from './db';
 
 export interface NewDeck {
@@ -83,7 +85,8 @@ export function createRepo(
     async createDeck(input: NewDeck): Promise<Deck> {
       const name = input.name.trim();
       if (name === '') throw new Error('A deck needs a name');
-      const deck: Deck = { ...input, name, id: makeId(), createdAt: now() };
+      const at = now();
+      const deck: Deck = { ...input, name, id: makeId(), createdAt: at, updatedAt: at };
       await db.decks.add(deck);
       return deck;
     },
@@ -99,7 +102,7 @@ export function createRepo(
       const decks = (await db.decks.toArray()).filter((d) => d.catalogId && !d.names);
       for (const deck of decks) {
         const title = byId.get(deck.catalogId as string);
-        if (title) await db.decks.update(deck.id, { names: { ...title } });
+        if (title) await db.decks.update(deck.id, { names: { ...title }, updatedAt: now() });
       }
       return decks.length;
     },
@@ -113,7 +116,7 @@ export function createRepo(
       if (changes.name !== undefined && changes.name.trim() === '') {
         throw new Error('A deck needs a name');
       }
-      const updated = await db.decks.update(id, changes);
+      const updated = await db.decks.update(id, { ...changes, updatedAt: now() });
       if (updated === 0) throw new Error(`Deck ${id} not found`);
     },
 
@@ -125,9 +128,25 @@ export function createRepo(
       return db.decks.get(id);
     },
 
-    /** Deletes a deck with its cards, progress and review history, all or nothing. */
+    /**
+     * Deletes a deck with its cards, progress and review history, all or nothing. Every deleted record
+     * leaves a tombstone, so the deletion reaches the other devices too (sync).
+     */
     async deleteDeck(id: string): Promise<void> {
-      await db.transaction('rw', [db.decks, db.cards, db.progress, db.reviewLogs], async () => {
+      const tables = [db.decks, db.cards, db.progress, db.reviewLogs, db.deletions];
+      await db.transaction('rw', tables, async () => {
+        const at = now();
+        const [cardIds, progressIds, logs] = await Promise.all([
+          db.cards.where('deckId').equals(id).primaryKeys(),
+          db.progress.where('deckId').equals(id).primaryKeys(),
+          db.reviewLogs.where('deckId').equals(id).toArray(),
+        ]);
+        await db.deletions.bulkPut([
+          tombstone('deck', id, at),
+          ...cardIds.map((cardId) => tombstone('card', cardId, at)),
+          ...progressIds.map((progressId) => tombstone('progress', progressId, at)),
+          ...logs.flatMap((log) => (log.uid ? [tombstone('log', log.uid, at)] : [])),
+        ]);
         await db.cards.where('deckId').equals(id).delete();
         await db.progress.where('deckId').equals(id).delete();
         await db.reviewLogs.where('deckId').equals(id).delete();
@@ -138,7 +157,14 @@ export function createRepo(
     // ---- cards ----
     async addCard(deckId: string, input: NewCard): Promise<Card> {
       if (!(await db.decks.get(deckId))) throw new Error(`Deck ${deckId} not found`);
-      const card: Card = { ...cleanCard(input), id: makeId(), deckId, createdAt: now() };
+      const at = now();
+      const card: Card = {
+        ...cleanCard(input),
+        id: makeId(),
+        deckId,
+        createdAt: at,
+        updatedAt: at,
+      };
       await db.cards.add(card);
       return card;
     },
@@ -148,19 +174,22 @@ export function createRepo(
       await db.transaction('rw', [db.decks, db.cards], async () => {
         if (!(await db.decks.get(deckId))) throw new Error(`Deck ${deckId} not found`);
         await db.cards.bulkAdd(
-          inputs.map((input) => ({ ...cleanCard(input), id: makeId(), deckId, createdAt: now() })),
+          inputs.map((input) => {
+            const at = now();
+            return { ...cleanCard(input), id: makeId(), deckId, createdAt: at, updatedAt: at };
+          }),
         );
       });
     },
 
     async updateCard(id: string, input: NewCard): Promise<void> {
-      const updated = await db.cards.update(id, cleanCard(input));
+      const updated = await db.cards.update(id, { ...cleanCard(input), updatedAt: now() });
       if (updated === 0) throw new Error(`Card ${id} not found`);
     },
 
     /** Stars or un-stars a card; nothing else about it changes. */
     async setStarred(id: string, starred: boolean): Promise<void> {
-      const updated = await db.cards.update(id, { starred });
+      const updated = await db.cards.update(id, { starred, updatedAt: now() });
       if (updated === 0) throw new Error(`Card ${id} not found`);
     },
 
@@ -173,7 +202,13 @@ export function createRepo(
     },
 
     async deleteCard(id: string): Promise<void> {
-      await db.transaction('rw', [db.cards, db.progress], async () => {
+      await db.transaction('rw', [db.cards, db.progress, db.deletions], async () => {
+        const at = now();
+        const progressIds = await db.progress.where('cardId').equals(id).primaryKeys();
+        await db.deletions.bulkPut([
+          tombstone('card', id, at),
+          ...progressIds.map((progressId) => tombstone('progress', progressId, at)),
+        ]);
         await db.progress.where('cardId').equals(id).delete();
         await db.cards.delete(id);
       });
@@ -193,9 +228,14 @@ export function createRepo(
 
     /** Saves a finished session: progress and review log together. */
     async saveSession(progress: Progress[], logs: ReviewLog[]): Promise<void> {
+      const at = now();
       await db.transaction('rw', [db.progress, db.reviewLogs], async () => {
-        await db.progress.bulkPut(progress);
-        await db.reviewLogs.bulkAdd(logs);
+        await db.progress.bulkPut(progress.map((p) => ({ ...p, updatedAt: at })));
+        // every answer gets an id that stays the same on every device (not from `makeId`, so the
+        // ids of decks and cards in tests stay predictable)
+        await db.reviewLogs.bulkAdd(
+          logs.map((log) => ({ ...log, uid: log.uid ?? newId(), updatedAt: at })),
+        );
       });
     },
 
@@ -255,12 +295,18 @@ export function createRepo(
       const row = await db.settings.get('app');
       if (!row) return { ...defaults };
       // `cheats`: the bonuses of the removed cheat panel; an old saved value is dropped, never used
-      const { id: _id, cheats: _cheats, ...saved } = row as typeof row & { cheats?: unknown };
+      // `updatedAt`: for sync only, not a setting
+      const {
+        id: _id,
+        updatedAt: _updatedAt,
+        cheats: _cheats,
+        ...saved
+      } = row as typeof row & { cheats?: unknown };
       return { ...defaults, ...saved }; // new settings added later get their defaults
     },
 
     async saveSettings(settings: Settings): Promise<void> {
-      await db.settings.put({ ...settings, id: 'app' });
+      await db.settings.put({ ...settings, id: 'app', updatedAt: now() });
     },
 
     // ---- export / import ----
@@ -284,7 +330,15 @@ export function createRepo(
      * All bundles are written in one transaction: either everything is imported or nothing.
      */
     async importBundles(bundles: readonly DeckBundle[]): Promise<Deck[]> {
-      const fresh = bundles.map((b) => remapBundleIds(b, makeId));
+      const at = now();
+      const fresh = bundles.map((bundle) => {
+        const b = remapBundleIds(bundle, makeId);
+        return {
+          deck: { ...b.deck, updatedAt: at },
+          cards: b.cards.map((c) => ({ ...c, updatedAt: at })),
+          progress: b.progress.map((p) => ({ ...p, updatedAt: at })),
+        };
+      });
       await db.transaction('rw', [db.decks, db.cards, db.progress], async () => {
         for (const b of fresh) {
           await db.decks.add(b.deck);
@@ -299,10 +353,155 @@ export function createRepo(
     async addCards(deckId: string, cards: readonly Card[]): Promise<void> {
       await db.transaction('rw', [db.decks, db.cards], async () => {
         if (!(await db.decks.get(deckId))) throw new Error(`Deck ${deckId} not found`);
-        await db.cards.bulkAdd(cards.map((c) => ({ ...c, deckId })));
+        const at = now();
+        await db.cards.bulkAdd(cards.map((c) => ({ ...c, deckId, updatedAt: at })));
+      });
+    },
+
+    // ---- sync between devices (see core/sync.ts) ----
+    /** Everything changed on this device after `since` (ms), deletions included, as sync rows. */
+    async syncChanges(since: number): Promise<SyncRow[]> {
+      const [decks, cards, progress, logs, settings, deletions] = await Promise.all([
+        db.decks.where('updatedAt').above(since).toArray(),
+        db.cards.where('updatedAt').above(since).toArray(),
+        db.progress.where('updatedAt').above(since).toArray(),
+        db.reviewLogs.where('updatedAt').above(since).toArray(),
+        db.settings.get('app'),
+        db.deletions.where('deletedAt').above(since).toArray(),
+      ]);
+      const rows: SyncRow[] = [
+        ...decks.map((d) => recordRow('deck', d.id, { ...d }, d.updatedAt ?? d.createdAt)),
+        ...cards.map((c) => recordRow('card', c.id, { ...c }, c.updatedAt ?? c.createdAt)),
+        ...progress.map((p) =>
+          recordRow('progress', p.id, { ...p }, p.updatedAt ?? p.lastReviewedAt),
+        ),
+        // an answer's local row number means nothing on another device
+        ...logs.flatMap(({ id: _local, ...log }) =>
+          log.uid ? [recordRow('log', log.uid, { ...log }, log.updatedAt ?? log.at)] : [],
+        ),
+        ...deletions.map(deletionRow),
+      ];
+      if (settings?.updatedAt !== undefined && settings.updatedAt > since) {
+        const { id: _id, updatedAt, ...values } = settings;
+        rows.push(recordRow('settings', 'app', { ...values }, updatedAt));
+      }
+      return rows;
+    },
+
+    /**
+     * Stores the rows that came from the server, in one transaction: a newer change replaces this
+     * device's record, a newer deletion removes it, anything older is skipped. Rows that do not look
+     * like records of this app are dropped. Returns how many rows changed something.
+     */
+    async applySyncRows(rows: readonly unknown[]): Promise<{ changed: number; skipped: number }> {
+      const valid = rows.filter(isSyncRow).filter(looksRight);
+      const tables = [db.decks, db.cards, db.progress, db.reviewLogs, db.settings, db.deletions];
+      return db.transaction('rw', tables, async () => {
+        const stamps = await localStamps(db, valid);
+        const plan = planPull(valid, (kind, id) => stamps.get(tombstoneId(kind, id)));
+        for (const row of plan.put) await putRow(db, row);
+        for (const row of plan.remove) await removeRow(db, row);
+        return { changed: plan.put.length + plan.remove.length, skipped: plan.skipped };
       });
     },
   };
 }
 
 export type Repo = ReturnType<typeof createRepo>;
+
+/** The fields a record of each kind must have before it is written (rows come over the network). */
+function looksRight(row: SyncRow): boolean {
+  if (row.deleted || row.data === null) return true;
+  const d = row.data;
+  const str = (key: string) => typeof d[key] === 'string';
+  const num = (key: string) => typeof d[key] === 'number';
+  switch (row.kind) {
+    case 'deck':
+      return d.id === row.id && str('name') && str('learningLang') && str('translationLang');
+    case 'card':
+      return d.id === row.id && str('deckId') && str('term') && Array.isArray(d.translations);
+    case 'progress':
+      return d.id === row.id && str('cardId') && str('deckId') && num('dueAt');
+    case 'log':
+      return d.uid === row.id && str('cardId') && str('deckId') && num('at') && str('result');
+    case 'settings':
+      return row.id === 'app';
+  }
+}
+
+/** What this device has for each row's record: a record (its time) or a tombstone. */
+async function localStamps(db: AppDatabase, rows: readonly SyncRow[]) {
+  const ids = (kind: SyncKind) => [
+    ...new Set(rows.filter((r) => r.kind === kind).map((r) => r.id)),
+  ];
+  const [decks, cards, progress, logs, settings, deletions] = await Promise.all([
+    db.decks.bulkGet(ids('deck')),
+    db.cards.bulkGet(ids('card')),
+    db.progress.bulkGet(ids('progress')),
+    db.reviewLogs.where('uid').anyOf(ids('log')).toArray(),
+    db.settings.get('app'),
+    db.deletions.bulkGet(rows.map((r) => tombstoneId(r.kind, r.id))),
+  ]);
+  const stamps = new Map<string, LocalStamp>();
+  const live = (kind: SyncKind, id: string, updatedAt: number) =>
+    stamps.set(tombstoneId(kind, id), { updatedAt, deleted: false });
+  for (const t of deletions) {
+    if (t) stamps.set(t.id, { updatedAt: t.deletedAt, deleted: true });
+  }
+  for (const d of decks) if (d) live('deck', d.id, d.updatedAt ?? d.createdAt);
+  for (const c of cards) if (c) live('card', c.id, c.updatedAt ?? c.createdAt);
+  for (const p of progress) if (p) live('progress', p.id, p.updatedAt ?? p.lastReviewedAt);
+  for (const l of logs) if (l.uid) live('log', l.uid, l.updatedAt ?? l.at);
+  if (settings) live('settings', 'app', settings.updatedAt ?? 0);
+  return stamps;
+}
+
+async function putRow(db: AppDatabase, row: SyncRow): Promise<void> {
+  const data = { ...row.data, updatedAt: row.updatedAt };
+  switch (row.kind) {
+    case 'deck':
+      await db.decks.put(data as unknown as Deck);
+      break;
+    case 'card':
+      await db.cards.put(data as unknown as Card);
+      break;
+    case 'progress':
+      await db.progress.put(data as unknown as Progress);
+      break;
+    case 'log': {
+      // an answer is stored once: the same uid keeps its local row
+      const { id: _remote, ...log } = data as unknown as ReviewLog;
+      const existing = await db.reviewLogs.where('uid').equals(row.id).first();
+      await db.reviewLogs.put({ ...log, uid: row.id, ...(existing ? { id: existing.id } : {}) });
+      break;
+    }
+    case 'settings': {
+      const current = await db.settings.get('app');
+      const values = data as Partial<Settings>;
+      await db.settings.put({ ...DEFAULT_SETTINGS, ...current, ...values, id: 'app' });
+      break;
+    }
+  }
+  await db.deletions.delete(tombstoneId(row.kind, row.id)); // re-created after a deletion
+}
+
+async function removeRow(db: AppDatabase, row: SyncRow): Promise<void> {
+  switch (row.kind) {
+    case 'deck':
+      await db.decks.delete(row.id);
+      break;
+    case 'card':
+      await db.cards.delete(row.id);
+      break;
+    case 'progress':
+      await db.progress.delete(row.id);
+      break;
+    case 'log':
+      await db.reviewLogs.where('uid').equals(row.id).delete();
+      break;
+    case 'settings':
+      return; // settings are never deleted, only changed
+  }
+  const t: Tombstone = tombstone(row.kind, row.id, row.updatedAt);
+  await db.deletions.put(t);
+}
