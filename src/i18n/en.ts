@@ -753,7 +753,14 @@ export const en = {
   'auth.or': 'or with email',
   'auth.with.google': 'Continue with Google',
   'auth.with.github': 'Continue with GitHub',
-  'auth.lead':
-    'Language flashcards that grow with you. Sign in to begin: your decks and garden will be on all your devices.',
   'auth.privacy': 'Privacy',
+  'auth.lead': 'Language flashcards that grow with you.',
+  'auth.headline': 'Learn words and watch your garden grow',
+  'auth.feature.cards': 'Flashcards, choices and tests, with reviews just before a word slips away',
+  'auth.feature.garden': 'Every word you learn adds to your garden: flowers, decorations, rewards',
+  'auth.feature.sync': 'Your decks and progress on your phone and computer',
+  'auth.welcomeBack': 'Welcome back!',
+  'auth.welcomeBackText': 'Sign in to carry on where you stopped.',
+  'auth.newAccount': 'A new account',
+  'auth.newAccountText': 'Your email and a password: that is all.',
 } as const;
