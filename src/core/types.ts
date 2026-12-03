@@ -34,6 +34,8 @@ export interface Deck {
   /** A catalog deck's name in every interface language, so it follows the language (see `deckName`). */
   names?: Partial<Record<UiLanguage, string>>;
   createdAt: number;
+  /** When this record was last changed on any device (ms); used by sync, see `core/sync.ts`. */
+  updatedAt?: number;
 }
 
 export interface Card {
@@ -49,6 +51,8 @@ export interface Card {
   /** Marked by the user as hard or important; "only starred" study uses it. Absent = not starred. */
   starred?: boolean;
   createdAt: number;
+  /** When this record was last changed (ms); used by sync. */
+  updatedAt?: number;
 }
 
 /**
@@ -75,6 +79,8 @@ export interface Progress extends ScheduleState {
   lastReviewedAt: number;
   /** When the card was first studied in this direction (used for the "new cards per day" limit). */
   firstSeenAt?: number;
+  /** When this record was last changed (ms); used by sync. */
+  updatedAt?: number;
 }
 
 export function progressId(cardId: string, direction: Direction): string {
@@ -87,7 +93,12 @@ export type StudyMode = 'flip' | 'learn' | 'test' | 'match';
 export type ReviewResult = 'correct' | 'almost' | 'wrong';
 
 export interface ReviewLog {
+  /** Local row number (this device only). */
   id?: number;
+  /** The same answer on every device: sync merges the logs of two devices by it. */
+  uid?: string;
+  /** When the answer was stored (ms); used by sync to send only new answers. */
+  updatedAt?: number;
   at: number;
   cardId: string;
   deckId: string;

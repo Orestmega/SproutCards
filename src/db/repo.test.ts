@@ -144,8 +144,11 @@ describe('progress', () => {
     const back = { ...progressFor(card.id, deck.id, 'backward'), dueAt: 900 };
     await r.saveSession([fwd, back], []);
     expect(await r.listProgress(deck.id)).toHaveLength(2);
-    expect(await r.listProgress(deck.id, 'backward')).toEqual([back]);
-    expect(await r.listDueProgress(500)).toEqual([fwd]);
+    // stored with the time of the change (for sync)
+    expect(await r.listProgress(deck.id, 'backward')).toEqual([
+      { ...back, updatedAt: expect.any(Number) },
+    ]);
+    expect(await r.listDueProgress(500)).toEqual([{ ...fwd, updatedAt: expect.any(Number) }]);
     expect(await r.listDueProgress(900)).toHaveLength(2);
   });
 
@@ -346,7 +349,7 @@ describe('persistence across restarts', () => {
   });
 
   it('keeps existing data when a newer schema version is opened (upgrade path)', async () => {
-    // Pretend the app shipped with version 1 and later added version 2 with a new index.
+    // Pretend a later app version (3) adds a new index.
     const r = repo();
     const deck = await r.createDeck(deckInput);
     await r.addCard(deck.id, { term: 'a', translations: ['б'] });
@@ -355,8 +358,8 @@ describe('persistence across restarts', () => {
     class V2 extends AppDatabase {
       constructor(name: string) {
         super(name);
-        this.version(2)
-          .stores({ cards: 'id, deckId, term' })
+        this.version(3)
+          .stores({ cards: 'id, deckId, updatedAt, term' })
           .upgrade((tx) => tx.table('cards').toCollection().modify({ notes: 'migrated' }));
       }
     }

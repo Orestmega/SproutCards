@@ -1,9 +1,21 @@
 import Dexie from 'dexie';
 import type { Table } from 'dexie';
+import { newId } from '../core/id';
+import type { Tombstone } from '../core/sync';
 import type { Card, Deck, Progress, ReviewLog, Settings } from '../core/types';
 
 /** The settings table holds exactly one row. */
-export type SettingsRow = Settings & { id: 'app' };
+export type SettingsRow = Settings & {
+  id: 'app';
+  /** When the settings were last changed (ms); used by sync. */
+  updatedAt?: number;
+};
+
+/** Small values of the device itself, by key (for example where the last sync stopped). */
+export interface MetaRow {
+  key: string;
+  value: unknown;
+}
 
 export const DB_NAME = 'sproutcards';
 
@@ -21,6 +33,9 @@ export class AppDatabase extends Dexie {
   progress!: Table<Progress, string>;
   reviewLogs!: Table<ReviewLog, number>;
   settings!: Table<SettingsRow, string>;
+  /** Deletions not to forget, so they reach the other devices (sync). */
+  deletions!: Table<Tombstone, string>;
+  meta!: Table<MetaRow, string>;
 
   constructor(name: string = DB_NAME) {
     super(name);
@@ -32,6 +47,46 @@ export class AppDatabase extends Dexie {
       reviewLogs: '++id, at, cardId, deckId',
       settings: 'id',
     });
+    // Version 2 (2026-12): sync between devices. Every record learns when it was last changed
+    // (`updatedAt`, indexed: "what changed since the last sync"), answers get an id that is the same
+    // on every device (`uid`), deletions are remembered (`deletions`). Old rows get these from what
+    // they already have, so nothing is lost and nothing looks newer than it is.
+    this.version(2)
+      .stores({
+        decks: 'id, createdAt, updatedAt',
+        cards: 'id, deckId, updatedAt',
+        progress: 'id, cardId, deckId, dueAt, [deckId+direction], updatedAt',
+        reviewLogs: '++id, at, cardId, deckId, uid, updatedAt',
+        deletions: 'id, deletedAt',
+        meta: 'key',
+      })
+      .upgrade(async (tx) => {
+        await tx
+          .table<Deck>('decks')
+          .toCollection()
+          .modify((deck) => {
+            deck.updatedAt ??= deck.createdAt;
+          });
+        await tx
+          .table<Card>('cards')
+          .toCollection()
+          .modify((card) => {
+            card.updatedAt ??= card.createdAt;
+          });
+        await tx
+          .table<Progress>('progress')
+          .toCollection()
+          .modify((progress) => {
+            progress.updatedAt ??= progress.lastReviewedAt;
+          });
+        await tx
+          .table<ReviewLog>('reviewLogs')
+          .toCollection()
+          .modify((log) => {
+            log.uid ??= newId();
+            log.updatedAt ??= log.at;
+          });
+      });
   }
 }
 

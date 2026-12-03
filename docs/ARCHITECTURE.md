@@ -196,12 +196,37 @@ screen draws a CSS bar chart (no chart library) with a text list for screen read
 
 ## Storage (`src/db`)
 
-Dexie database `sproutcards`. Tables: `decks`, `cards`, `progress`, `reviewLogs`, `settings` (one row).
-Everything that touches several tables (delete deck, save session, import) runs in one transaction.
+Dexie database `sproutcards`. Tables: `decks`, `cards`, `progress`, `reviewLogs`, `settings` (one row),
+`deletions` (tombstones for sync), `meta` (device values by key, e.g. the sync cursor). Everything that
+touches several tables (delete deck, save session, import) runs in one transaction.
 
 **Schema changes without losing data:** never edit an existing `version(n)` block; add `version(n + 1)`
-with only the changed stores and an `.upgrade()` function. `repo.test.ts` contains a test that opens a
-database created at version 1 with a version-2 class and checks the data survived.
+with only the changed stores and an `.upgrade()` function. `repo.test.ts` opens the current database with
+a made-up version 3 and checks the data survived; `sync.test.ts` builds a real version-1 database and
+checks the upgrade to version 2.
+
+**Version 2 (sync, 2026-12):** decks, cards, progress and review logs carry `updatedAt` (indexed), review
+logs a `uid` that is the same on every device; old rows get them from `createdAt` / `lastReviewedAt` /
+`at`. The repository stamps `updatedAt` on every write and leaves a tombstone for every deletion
+(`deleteDeck` and `deleteCard` cascade to cards, progress and logs).
+
+## Sync between devices (`core/sync.ts`, `repo.syncChanges` / `repo.applySyncRows`, `supabase/`)
+
+Local-first: the device database stays the source of truth and works offline; a signed-in account syncs
+it through Supabase (Postgres). A record travels as a row `{ kind, id, data, updatedAt, deleted }`.
+- **Push:** `syncChanges(since)` returns everything changed after the last push (records and tombstones),
+  read through the `updatedAt` / `deletedAt` indexes. Review logs travel without their local row number.
+- **Pull:** `applySyncRows(rows)` checks every row (`isSyncRow` + required fields per kind), asks
+  `planPull` what wins and writes the result in one transaction. Rule: the later `updatedAt` wins; a
+  deletion is a row and follows the same rule; equal times keep the local record; logs merge by `uid`.
+- **Server** (`supabase/migrations/20261203000000_sync.sql`): one table `sync_records`
+  (primary key `user_id, kind, id`, JSON `data`, `updated_at`, `deleted`, `seq`). A trigger ignores an
+  update that is not newer and gives every accepted write the next `seq`; a device pulls
+  `seq > cursor` through the `(user_id, seq)` index. Row level security: owner only, nothing for `anon`,
+  no deletes (a deletion is a row). `delete_my_account()` removes the user and cascades to the records.
+- **Known limits:** times come from device clocks (a clock far off can make an older change win); two
+  devices writing at the same instant may commit `seq` out of order, so the client should re-pull a
+  little overlap (merging is idempotent). Not yet connected to the UI: sign-in and the sync loop come next.
 
 ## Garden, habit and achievements (`garden.ts`, `habit.ts`, `achievements.ts`)
 
