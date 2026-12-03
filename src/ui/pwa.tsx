@@ -36,8 +36,8 @@ export interface PwaState {
   installed: boolean;
   /** `true` when the browser promised not to evict the data, `false` when it may, `null` unknown. */
   storagePersistent: boolean | null;
+  /** Activates the new version and reloads (once); AutoUpdate calls it at a quiet moment. */
   applyUpdate(): void;
-  dismissUpdate(): void;
   dismissOfflineReady(): void;
   install(): Promise<void>;
 }
@@ -53,7 +53,6 @@ export const INERT_PWA: PwaState = {
   installed: false,
   storagePersistent: null,
   applyUpdate: () => undefined,
-  dismissUpdate: () => undefined,
   dismissOfflineReady: () => undefined,
   install: async () => undefined,
 };
@@ -76,8 +75,9 @@ function isStandalone(): boolean {
 /**
  * Registers the service worker and exposes install / update / offline state to the app.
  *
- * Updates are never applied by surprise: a new version waits until the user taps "Update"
- * (the screen reloads then; the data in IndexedDB is untouched by an update).
+ * A new version is applied by itself at a quiet moment (`AutoUpdate`: not inside a study session,
+ * not while something is being typed); the screen reloads, the data in IndexedDB is untouched. The
+ * app looks for a new version when it starts, every 30 minutes and whenever it comes back to view.
  */
 export function PwaProvider({ children }: { children: ReactNode }) {
   const [updateReady, setUpdateReady] = useState(false);
@@ -94,11 +94,20 @@ export function PwaProvider({ children }: { children: ReactNode }) {
   const [installed, setInstalled] = useState(() => isNativeApp() || isStandalone());
   const [storagePersistent, setStoragePersistent] = useState<boolean | null>(null);
   const updateSW = useRef<(reload?: boolean) => Promise<void>>(async () => undefined);
+  const applying = useRef(false);
 
   useEffect(() => {
     if (isNativeApp() || !('serviceWorker' in navigator)) return; // the app already contains its files
     updateSW.current = registerSW({
       onNeedRefresh: () => setUpdateReady(true),
+      onRegisteredSW: (_url, registration) => {
+        if (!registration) return;
+        const check = () => void registration.update().catch(() => undefined);
+        setInterval(check, 30 * 60_000);
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') check();
+        });
+      },
       onOfflineReady: () => {
         setOfflineReady(true);
         setOfflineActive(true);
@@ -164,8 +173,13 @@ export function PwaProvider({ children }: { children: ReactNode }) {
         isIosDevice(navigator.userAgent, navigator.platform, navigator.maxTouchPoints),
       installed,
       storagePersistent,
-      applyUpdate: () => void updateSW.current(true).catch(() => undefined),
-      dismissUpdate: () => setUpdateReady(false),
+      applyUpdate: () => {
+        if (applying.current) return;
+        applying.current = true;
+        void updateSW.current(true).catch(() => {
+          applying.current = false; // try again at the next quiet moment
+        });
+      },
       dismissOfflineReady: () => setOfflineReady(false),
       install,
     }),

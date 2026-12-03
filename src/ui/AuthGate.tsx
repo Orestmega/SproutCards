@@ -1,12 +1,9 @@
-import { useState } from 'react';
 import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { dayPart } from '../core/cheer';
-import type { VarietyId } from '../core/gardenLife';
 import { useI18n } from '../i18n';
 import type { MessageKey } from '../i18n';
 import { useAccount } from './account';
-import { GardenScene } from './components/GardenScene';
+import { AutoUpdate } from './components/AutoUpdate';
 import { Icon } from './components/Icons';
 import type { IconName } from './components/Icons';
 import { Mascot } from './components/Mascot';
@@ -35,31 +32,40 @@ export function AuthGate({ children }: { children: ReactNode }) {
   return <SignInPage />;
 }
 
-/** A garden in bloom for the picture of the sign-in page (decoration only). */
-const SHOWN: (VarietyId | null)[] = [
-  'tulip',
-  'daisy',
-  'lavender',
-  'poppy',
-  'cornflower',
-  'bellflower',
-  'daisy',
-  'peony',
-  'violet',
-];
-const PLANTS = SHOWN.map((variety) => (variety ? { stage: 'bloom' as const, variety } : null));
-
 const FEATURES: [IconName, MessageKey][] = [
-  ['cards', 'auth.feature.cards'],
-  ['medal', 'auth.feature.garden'],
-  ['cloud', 'auth.feature.sync'],
+  ['flip', 'auth.feature.flip'],
+  ['learn', 'auth.feature.learn'],
+  ['clock', 'auth.feature.review'],
 ];
+
+/**
+ * Two cards of an English–Ukrainian deck, the front one showing the word (decoration only: the
+ * words are an example, like a card of the catalog; the language names follow the interface).
+ */
+function CardsPicture() {
+  const { languageName } = useI18n();
+  return (
+    <div className="auth__cards" aria-hidden="true">
+      <div className="auth__card-shape auth__card-shape--back">
+        <span className="auth__card-lang">{languageName('uk')}</span>
+        <span className="auth__card-word">яблуко</span>
+      </div>
+      <div className="auth__card-shape auth__card-shape--front">
+        <span className="auth__card-lang">{languageName('en')}</span>
+        <span className="auth__card-word">apple</span>
+        <span className="auth__card-hint">
+          <Icon name="flip" />
+        </span>
+      </div>
+    </div>
+  );
+}
 
 function SignInPage() {
   const { t } = useI18n();
-  const [part] = useState(() => dayPart(new Date().getHours()));
   return (
     <main className="auth" id="main">
+      <AutoUpdate />
       <div className="auth__layout">
         <section className="auth__intro" aria-labelledby="auth-brand">
           <h1 className="auth__brand" id="auth-brand">
@@ -68,11 +74,7 @@ function SignInPage() {
           </h1>
           <p className="auth__headline">{t('auth.headline')}</p>
           <p className="auth__lead">{t('auth.lead')}</p>
-          <GardenScene part={part} plants={PLANTS} decorations={['butterflies', 'tree']}>
-            <div className="garden__sprout auth__sprout">
-              <Mascot mood={part === 'night' ? 'sleepy' : 'happy'} size={124} />
-            </div>
-          </GardenScene>
+          <CardsPicture />
           <ul className="auth__features">
             {FEATURES.map(([icon, text]) => (
               <li key={text}>

@@ -137,10 +137,12 @@ Keyboard: choice options 1–4, Enter submits/continues, Space/Enter turns a fla
   (`/catalog/`) are not precached; they use **stale-while-revalidate** at run time, so a catalog page that
   was opened once is also available offline and refreshes in the background. A deck that was added is
   copied into IndexedDB and never needs the network again.
-- **Updates are never applied by surprise** (`registerType: 'prompt'`). A new service worker waits; the
-  app shows "A new version is ready" (`PwaBanner`, only on normal screens, never inside a study session)
-  and reloads only when the user taps "Update now". User data lives in IndexedDB, which an update does
-  not touch; schema changes use Dexie migrations (see Storage).
+- **Updates apply by themselves at a quiet moment** (owner's decision 2026-12-04; `registerType: 'prompt'`
+  is kept so the app decides when). `AutoUpdate` (rendered by `PwaBanner` on normal screens and by the
+  sign-in page, never inside a study session) calls `applyUpdate` as soon as a new worker waits, unless
+  something was typed on the current screen: then on the next screen or when the app is hidden. The app
+  checks for a new version at start, every 30 minutes and when it comes back to view. User data lives in
+  IndexedDB, which an update does not touch; schema changes use Dexie migrations (see Storage).
 - `PwaProvider` is the only place that talks to the service worker, the install event
   (`beforeinstallprompt`) and `navigator.storage`. The rest of the UI reads `usePwa()`; tests supply a fake
   state, and `virtual:pwa-register` is replaced by a stub in Vitest.

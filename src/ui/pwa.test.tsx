@@ -1,4 +1,5 @@
-import { render, screen, waitFor, within } from '@testing-library/react';
+import { act, render, screen, waitFor, within } from '@testing-library/react';
+import { useState } from 'react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { createFixedIntervalScheduler } from '../core/scheduler';
@@ -50,28 +51,48 @@ describe('isIosDevice', () => {
 });
 
 describe('update and offline messages', () => {
-  it('offers the update, says data is kept, and applies it only on request', async () => {
-    const user = userEvent.setup();
+  it('a new version is applied by itself on a normal screen, with no button to press', async () => {
     const applyUpdate = vi.fn();
-    const dismissUpdate = vi.fn();
-    renderAt('/', { updateReady: true, applyUpdate, dismissUpdate });
-    expect(await screen.findByText('A new version of SproutCards is ready.')).toBeInTheDocument();
-    expect(screen.getByText('Your decks and progress are kept.')).toBeInTheDocument();
-    expect(applyUpdate).not.toHaveBeenCalled();
-
-    await user.click(screen.getByRole('button', { name: 'Later' }));
-    expect(dismissUpdate).toHaveBeenCalled();
-    await user.click(screen.getByRole('button', { name: 'Update now' }));
-    expect(applyUpdate).toHaveBeenCalledTimes(1);
+    renderAt('/', { updateReady: true, applyUpdate });
+    await waitFor(() => expect(applyUpdate).toHaveBeenCalled());
+    expect(screen.queryByRole('button', { name: /Update now|Later/ })).toBeNull();
   });
 
-  it('is not shown inside a study session, so an update cannot interrupt a lesson', async () => {
+  it('waits inside a study session, so an update cannot interrupt a lesson', async () => {
     const repo = createRepo(db);
     const deck = await repo.createDeck({ name: 'D', learningLang: 'en', translationLang: 'uk' });
     await repo.addCard(deck.id, { term: 'cat', translations: ['кіт'] });
-    renderAt(`/decks/${deck.id}/learn`, { updateReady: true });
+    const applyUpdate = vi.fn();
+    renderAt(`/decks/${deck.id}/learn`, { updateReady: true, applyUpdate });
     await screen.findByText('cat');
-    expect(screen.queryByText('A new version of SproutCards is ready.')).not.toBeInTheDocument();
+    expect(applyUpdate).not.toHaveBeenCalled();
+  });
+
+  it('waits while something is being typed, and applies on the next screen', async () => {
+    const user = userEvent.setup();
+    const applyUpdate = vi.fn();
+    let setReady: (ready: boolean) => void = () => undefined;
+    function Harness() {
+      const [ready, set] = useState(false);
+      setReady = set;
+      return (
+        <PwaContext.Provider value={{ ...INERT_PWA, updateReady: ready, applyUpdate }}>
+          <MemoryRouter initialEntries={['/decks/new']}>
+            <AppRoutes />
+          </MemoryRouter>
+        </PwaContext.Provider>
+      );
+    }
+    render(
+      <AppProviders db={db}>
+        <Harness />
+      </AppProviders>,
+    );
+    await user.type(await screen.findByLabelText('Deck name'), 'Half typed');
+    act(() => setReady(true));
+    expect(applyUpdate).not.toHaveBeenCalled(); // the typed name is not lost
+    await user.click(screen.getByRole('link', { name: 'Back' }));
+    await waitFor(() => expect(applyUpdate).toHaveBeenCalled());
   });
 
   it('tells the user once that the app is ready for offline use', async () => {

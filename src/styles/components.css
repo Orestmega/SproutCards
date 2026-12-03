@@ -3993,10 +3993,6 @@ textarea.input {
   line-height: 1.45;
 }
 
-.auth__sprout {
-  pointer-events: none;
-}
-
 .auth__features {
   display: none;
   list-style: none;
@@ -4028,6 +4024,77 @@ textarea.input {
 .auth__feature-icon svg {
   width: 22px;
   height: 22px;
+}
+
+/* the picture: two cards of a deck, the front one slightly turned (big screens only) */
+.auth__cards {
+  display: none;
+  position: relative;
+  height: 230px;
+  margin: var(--space-3) 0 var(--space-2);
+}
+
+.auth__card-shape {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: min(320px, 70%);
+  height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow:
+    0 var(--edge) 0 var(--color-edge),
+    var(--shadow-2);
+}
+
+.auth__card-shape--back {
+  transform: translateX(-38%) rotate(-7deg);
+  background: var(--color-primary-soft);
+  box-shadow:
+    0 var(--edge) 0 var(--color-primary-edge),
+    var(--shadow-1);
+}
+
+.auth__card-shape--front {
+  transform: translateX(-58%) rotate(3deg);
+  animation: auth-card-float 5s ease-in-out infinite alternate;
+}
+
+@keyframes auth-card-float {
+  to {
+    transform: translateX(-58%) translateY(-6px) rotate(1.5deg);
+  }
+}
+
+.auth__card-lang {
+  font-size: var(--font-size-sm);
+  font-weight: 800;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.auth__card-word {
+  font-size: 2.25rem;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+}
+
+.auth__card-hint {
+  position: absolute;
+  right: var(--space-3);
+  bottom: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.auth__card-hint svg {
+  width: 20px;
+  height: 20px;
 }
 
 /* the form: a card with the raised bottom edge of the app's cards */
@@ -4064,6 +4131,10 @@ textarea.input {
 
   .auth__features {
     display: flex;
+  }
+
+  .auth__cards {
+    display: block;
   }
 
   .auth__panel {
@@ -4123,7 +4194,8 @@ textarea.input {
 
 @media (prefers-reduced-motion: reduce) {
   .auth--waiting .mascot,
-  .auth__layout {
+  .auth__layout,
+  .auth__card-shape--front {
     animation: none;
   }
 }
