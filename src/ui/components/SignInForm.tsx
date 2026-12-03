@@ -55,7 +55,7 @@ function ProviderMark({ provider }: { provider: OAuthProvider }) {
  * Signing in: Google / GitHub (when switched on), or email and password; a tab for a new account and a
  * way to reset a forgotten password. Used by the sign-in page and the account screen.
  */
-export function SignInForm() {
+export function SignInForm({ heading = false }: { heading?: boolean }) {
   const { t } = useI18n();
   const account = useAccount();
   const { start } = account;
@@ -135,20 +135,33 @@ export function SignInForm() {
           <p className="muted">{t('account.resetText')}</p>
         </div>
       ) : (
-        <div className="seg signin__tabs" role="radiogroup" aria-label={t('auth.tabs')}>
-          {(['signIn', 'signUp'] as const).map((tab) => (
-            <button
-              key={tab}
-              type="button"
-              role="radio"
-              aria-checked={mode === tab}
-              className="seg__btn"
-              onClick={() => switchTo(tab)}
-            >
-              {tab === 'signIn' ? t('account.signIn') : t('account.signUp')}
-            </button>
-          ))}
-        </div>
+        <>
+          {/* the sign-in page greets; the account screen has its own title */}
+          {heading && (
+            <div className="signin__head">
+              <h2 className="signin__title">
+                {mode === 'signIn' ? t('auth.welcomeBack') : t('auth.newAccount')}
+              </h2>
+              <p className="muted">
+                {mode === 'signIn' ? t('auth.welcomeBackText') : t('auth.newAccountText')}
+              </p>
+            </div>
+          )}
+          <div className="seg signin__tabs" role="radiogroup" aria-label={t('auth.tabs')}>
+            {(['signIn', 'signUp'] as const).map((tab) => (
+              <button
+                key={tab}
+                type="button"
+                role="radio"
+                aria-checked={mode === tab}
+                className="seg__btn"
+                onClick={() => switchTo(tab)}
+              >
+                {tab === 'signIn' ? t('account.signIn') : t('account.signUp')}
+              </button>
+            ))}
+          </div>
+        </>
       )}
 
       {done && <Notice kind="success">{done}</Notice>}
