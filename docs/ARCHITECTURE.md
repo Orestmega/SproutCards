@@ -239,7 +239,10 @@ it through Supabase (Postgres). A record travels as a row `{ kind, id, data, upd
   runs a round at start, every 2 minutes while visible, when the network returns and when the app is
   hidden, one round at a time. Screens `/account` (sign in, create account, reset, new password after a
   reset email, status, sign out, change password, delete with confirmation) and `/privacy`; a row in the
-  settings. `App` takes `account` (a fake in tests, `null` = none); `.env` holds the public project URL
+  settings. `AuthGate` (inside the router) shows the sign-in page instead of the routes until someone is
+  signed in (`/privacy` excepted); a saved session that cannot be checked for lack of network
+  (`offline`) opens the app. OAuth: `providers()` reads `/auth/v1/settings` (only switched-on providers
+  get a button; none in the native app), `signInWith` redirects (PKCE). `App` takes `account` (a fake in tests, `null` = none); `.env` holds the public project URL
   and publishable key, the test config empties them. CSP `connect-src` allows the project host only.
 
 ## Garden, habit and achievements (`garden.ts`, `habit.ts`, `achievements.ts`)

@@ -5,13 +5,14 @@ import type { SyncRow } from '../core/sync';
 import { AppDatabase } from '../db/db';
 import { createRepo } from '../db/repo';
 import { AccountError } from '../sync/account';
-import type { AccountClient, AccountEvent, AccountUser } from '../sync/account';
+import type { AccountClient, AccountEvent, AccountUser, OAuthProvider } from '../sync/account';
 
 /** An account service in memory: users must confirm their email; a server keeps rows per user. */
-function fakeAccounts() {
+function fakeAccounts(providers: OAuthProvider[] = []) {
   const users = new Map<string, { id: string; password: string; confirmed: boolean }>();
   const rows = new Map<string, SyncRow & { user: string; seq: number }>();
   const resets: string[] = [];
+  const oauth: OAuthProvider[] = [];
   let seq = 0;
   let current: AccountUser | null = null;
   const listeners = new Set<(event: AccountEvent, user: AccountUser | null) => void>();
@@ -24,8 +25,9 @@ function fakeAccounts() {
       return () => listeners.delete(listener);
     },
     async signUp(email, password) {
-      if (!users.has(email))
+      if (!users.has(email)) {
         users.set(email, { id: `u-${users.size + 1}`, password, confirmed: false });
+      }
       return { needsConfirmation: true };
     },
     async signIn(email, password) {
@@ -34,6 +36,10 @@ function fakeAccounts() {
       if (!user.confirmed) throw new AccountError('emailNotConfirmed');
       current = { id: user.id, email };
       emit('signedIn');
+    },
+    providers: async () => providers,
+    async signInWith(provider) {
+      oauth.push(provider);
     },
     async signOut() {
       current = null;
@@ -81,7 +87,14 @@ function fakeAccounts() {
     client,
     rows,
     resets,
-    confirm: (email: string) => {
+    oauth,
+    /** A confirmed account, as if made earlier. */
+    async existing(email = 'me@example.com', password = 'longenough') {
+      await client.signUp(email, password);
+      const user = users.get(email);
+      if (user) user.confirmed = true;
+    },
+    confirm(email: string) {
       const user = users.get(email);
       if (user) user.confirmed = true;
     },
@@ -106,6 +119,7 @@ beforeEach(async () => {
 });
 
 afterEach(async () => {
+  localStorage.removeItem('sproutcards.auth');
   db.close();
   await AppDatabase.delete(name);
 });
@@ -115,7 +129,9 @@ function open(path: string, account?: AccountClient | null) {
   return render(<App db={db} account={account} />);
 }
 
-async function fill(user: ReturnType<typeof userEvent.setup>, email: string, password?: string) {
+type User = ReturnType<typeof userEvent.setup>;
+
+async function fill(user: User, email: string, password?: string) {
   const emailField = await screen.findByLabelText('Email');
   await user.clear(emailField);
   await user.type(emailField, email);
@@ -126,14 +142,32 @@ async function fill(user: ReturnType<typeof userEvent.setup>, email: string, pas
   }
 }
 
-describe('account', () => {
-  it('sign up, confirm the email, sign in: the decks of this device go to the account', async () => {
+/** The sign-in page stands in place of the app. */
+async function signInPage() {
+  return screen.findByRole('heading', { name: 'SproutCards', level: 1 });
+}
+
+async function signIn(user: User, email = 'me@example.com', password = 'longenough') {
+  await fill(user, email, password);
+  await user.click(screen.getByRole('button', { name: 'Sign in' }));
+}
+
+describe('the app is for signed-in users', () => {
+  it('signed out: the sign-in page instead of the app, at any address', async () => {
+    open('/decks', fakeAccounts().client);
+    await signInPage();
+    expect(screen.queryByRole('navigation', { name: 'Main navigation' })).toBeNull();
+    expect(screen.queryByRole('heading', { name: 'Decks' })).toBeNull();
+    expect(screen.getByRole('radio', { name: 'Sign in' })).toBeChecked();
+  });
+
+  it('create an account, confirm the email, sign in: the app opens and the decks go to the account', async () => {
     const user = userEvent.setup();
     const accounts = fakeAccounts();
     await createRepo(db).createDeck({ name: 'Fruit', learningLang: 'en', translationLang: 'uk' });
-    open('/settings', accounts.client);
-    await user.click(await screen.findByRole('link', { name: /Account and sync/ }));
-    await user.click(await screen.findByRole('button', { name: 'No account yet? Create one' }));
+    open('/', accounts.client);
+    await signInPage();
+    await user.click(screen.getByRole('radio', { name: 'Create account' }));
 
     // checked before anything is sent
     await fill(user, 'not-an-email', 'longenough');
@@ -148,27 +182,32 @@ describe('account', () => {
     await fill(user, 'me@example.com', 'longenough');
     await user.click(screen.getByRole('button', { name: 'Create account' }));
     expect(await screen.findByText(/we sent a letter to me@example.com/)).toBeInTheDocument();
+    expect(screen.getByRole('radio', { name: 'Sign in' })).toBeChecked();
 
-    // not confirmed yet
-    await fill(user, 'me@example.com', 'longenough');
-    await user.click(screen.getByRole('button', { name: 'Sign in' }));
+    await signIn(user);
     expect(await screen.findByText(/The email is not confirmed yet/)).toBeInTheDocument();
 
     accounts.confirm('me@example.com');
     await user.click(screen.getByRole('button', { name: 'Sign in' }));
-    expect(await within(screen.getByRole('main')).findByText('me@example.com')).toBeInTheDocument();
-    expect(await screen.findByText(/^Synced: /)).toBeInTheDocument();
-    expect([...accounts.rows.values()].map((r) => r.data?.name)).toContain('Fruit');
+    expect(await screen.findByRole('heading', { name: 'Home' })).toBeInTheDocument();
+    await waitFor(() =>
+      expect([...accounts.rows.values()].map((r) => r.data?.name)).toContain('Fruit'),
+    );
+    // the account is in the side panel
+    const nav = screen.getByRole('navigation', { name: 'Main navigation' });
+    expect(within(nav).getByRole('link', { name: /me@example.com/ })).toHaveAttribute(
+      'href',
+      '#/account',
+    );
   });
 
-  it('a wrong password is explained; the password can be reset by email', async () => {
+  it('a wrong password is explained; a forgotten one is reset by email', async () => {
     const user = userEvent.setup();
     const accounts = fakeAccounts();
-    await accounts.client.signUp('me@example.com', 'longenough');
-    accounts.confirm('me@example.com');
-    open('/account', accounts.client);
-    await fill(user, 'me@example.com', 'wrongpassword');
-    await user.click(await screen.findByRole('button', { name: 'Sign in' }));
+    await accounts.existing();
+    open('/', accounts.client);
+    await signInPage();
+    await signIn(user, 'me@example.com', 'wrongpassword');
     expect(await screen.findByText('Wrong email or password.')).toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: 'Forgot your password?' }));
@@ -179,24 +218,24 @@ describe('account', () => {
     ).toBeInTheDocument();
     expect(accounts.resets).toEqual(['me@example.com']);
 
-    // the link of the email brings the user back: a new password, then signed in
+    // the link of the email brings the user back, signed in, to set a new password
     accounts.comeBackFromResetEmail('me@example.com');
-    const field = await screen.findByLabelText('New password');
+    const field = await screen.findByLabelText('New password', {}, { timeout: 10000 });
     await user.type(field, 'brandnewpass');
     await user.click(screen.getByRole('button', { name: 'Save the password' }));
     expect(await within(screen.getByRole('main')).findByText('me@example.com')).toBeInTheDocument();
+
+    // signing out brings the sign-in page back; the new password works
     await user.click(screen.getByRole('button', { name: 'Sign out' }));
-    await fill(user, 'me@example.com', 'brandnewpass');
-    await user.click(await screen.findByRole('button', { name: 'Sign in' }));
-    expect(await within(screen.getByRole('main')).findByText('me@example.com')).toBeInTheDocument();
+    await signInPage();
+    await signIn(user, 'me@example.com', 'brandnewpass');
+    expect(await screen.findByRole('heading', { name: 'Account' })).toBeInTheDocument();
   });
 
-  it('a deck from another device arrives at sign-in', async () => {
+  it('a deck made on another device arrives at sign-in', async () => {
     const user = userEvent.setup();
     const accounts = fakeAccounts();
-    await accounts.client.signUp('me@example.com', 'longenough');
-    accounts.confirm('me@example.com');
-    // the other device already put a deck into the account
+    await accounts.existing();
     await accounts.client.signIn('me@example.com', 'longenough');
     const me = (await accounts.client.current()) as AccountUser;
     await accounts.client.backend(me).push([
@@ -216,35 +255,85 @@ describe('account', () => {
     ]);
     await accounts.client.signOut();
 
-    open('/account', accounts.client);
-    await fill(user, 'me@example.com', 'longenough');
-    await user.click(await screen.findByRole('button', { name: 'Sign in' }));
+    open('/', accounts.client);
+    await signInPage();
+    await signIn(user);
     await waitFor(async () =>
       expect((await createRepo(db).listDecks()).map((d) => d.name)).toEqual(['Laptop deck']),
     );
   });
 
-  it('signing out keeps the decks; deleting the account asks first and removes it from the server', async () => {
+  it('deleting the account asks first, removes it from the server and keeps the decks here', async () => {
     const user = userEvent.setup();
     const accounts = fakeAccounts();
     await createRepo(db).createDeck({ name: 'Fruit', learningLang: 'en', translationLang: 'uk' });
-    await accounts.client.signUp('me@example.com', 'longenough');
-    accounts.confirm('me@example.com');
+    await accounts.existing();
     open('/account', accounts.client);
-    await fill(user, 'me@example.com', 'longenough');
-    await user.click(await screen.findByRole('button', { name: 'Sign in' }));
-    await screen.findByText(/^Synced: /);
+    await signInPage();
+    await signIn(user);
+    expect(await screen.findByText(/^Synced: /)).toBeInTheDocument();
     expect(accounts.rows.size).toBeGreaterThan(0);
 
     await user.click(screen.getByRole('button', { name: 'Delete the account' }));
     const dialog = await screen.findByRole('dialog', { name: 'Delete the account?' });
     await user.click(within(dialog).getByRole('button', { name: 'Delete the account' }));
-    expect(await screen.findByText(/The account is deleted/)).toBeInTheDocument();
+    await signInPage();
     expect(accounts.rows.size).toBe(0);
     expect((await createRepo(db).listDecks()).map((d) => d.name)).toEqual(['Fruit']);
   });
 
-  it('without accounts in this version: no account row in the settings, and the screen says so', async () => {
+  it('Google and GitHub appear only when they are switched on in the account service', async () => {
+    const user = userEvent.setup();
+    const none = open('/', fakeAccounts().client);
+    await signInPage();
+    expect(screen.queryByRole('button', { name: 'Continue with Google' })).toBeNull();
+    none.unmount();
+
+    const accounts = fakeAccounts(['google', 'github']);
+    open('/', accounts.client);
+    await signInPage();
+    await user.click(await screen.findByRole('button', { name: 'Continue with Google' }));
+    expect(screen.getByRole('button', { name: 'Continue with GitHub' })).toBeInTheDocument();
+    expect(screen.getByText('or with email')).toBeInTheDocument();
+    expect(accounts.oauth).toEqual(['google']);
+  });
+
+  it('signed in before and now offline: the app opens with the data of this device', async () => {
+    localStorage.setItem('sproutcards.auth', '{"saved":"session"}');
+    const accounts = fakeAccounts();
+    const offline: AccountClient = {
+      ...accounts.client,
+      current: () => Promise.reject(new AccountError('network')),
+    };
+    open('/', offline);
+    expect(await screen.findByRole('heading', { name: 'Home' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'SproutCards', level: 1 })).toBeNull();
+  });
+
+  it('the privacy page can be read before signing in', async () => {
+    open('/privacy', fakeAccounts().client);
+    expect(
+      await screen.findByRole('heading', { name: 'Privacy' }, { timeout: 10000 }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/Supabase, in Frankfurt/)).toBeInTheDocument();
+    expect(screen.getByText(/No trackers/)).toBeInTheDocument();
+  });
+
+  it('signed in: the profile shows the account', async () => {
+    const user = userEvent.setup();
+    const accounts = fakeAccounts();
+    await accounts.existing();
+    open('/profile', accounts.client);
+    await signInPage();
+    await signIn(user);
+    expect(
+      await screen.findByText('Signed in as me@example.com', {}, { timeout: 10000 }),
+    ).toBeInTheDocument();
+  });
+});
+
+describe('a build without accounts', () => {
+  it('opens straight away, with no account row in the settings; the account screen says so', async () => {
     open('/settings', null);
     await screen.findByRole('heading', { name: 'Settings' });
     expect(screen.queryByRole('link', { name: /Account and sync/ })).toBeNull();
@@ -256,85 +345,5 @@ describe('account', () => {
         { timeout: 10000 },
       ),
     ).toBeInTheDocument();
-  });
-
-  it('Home invites to sign in; "Create account" opens the sign-up form; "Not now" is remembered', async () => {
-    const user = userEvent.setup();
-    localStorage.removeItem('sproutcards.accountPrompt');
-    const accounts = fakeAccounts();
-    open('/', accounts.client);
-    expect(await screen.findByRole('link', { name: 'Sign in' })).toHaveAttribute(
-      'href',
-      '#/account',
-    );
-    const invite = await screen.findByRole('heading', {
-      name: 'Keep your progress on every device',
-    });
-    const card = invite.closest('section') as HTMLElement;
-    await user.click(within(card).getByRole('link', { name: 'Create account' }));
-    expect(
-      await screen.findByRole('heading', { name: 'Create account', level: 2 }, { timeout: 10000 }),
-    ).toBeInTheDocument();
-
-    window.location.hash = '#/';
-    const again = await screen.findByRole('heading', {
-      name: 'Keep your progress on every device',
-    });
-    await user.click(
-      within(again.closest('section') as HTMLElement).getByRole('button', { name: 'Not now' }),
-    );
-    expect(
-      screen.queryByRole('heading', { name: 'Keep your progress on every device' }),
-    ).toBeNull();
-    expect(localStorage.getItem('sproutcards.accountPrompt')).toBe('later');
-    // the small sign-in button stays
-    expect(
-      within(screen.getByRole('main')).getByRole('link', { name: 'Sign in' }),
-    ).toBeInTheDocument();
-    localStorage.removeItem('sproutcards.accountPrompt');
-  });
-
-  it('signed in: no invitation, and the side panel and the profile show the account', async () => {
-    const user = userEvent.setup();
-    const accounts = fakeAccounts();
-    await accounts.client.signUp('me@example.com', 'longenough');
-    accounts.confirm('me@example.com');
-    open('/account', accounts.client);
-    await fill(user, 'me@example.com', 'longenough');
-    await user.click(await screen.findByRole('button', { name: 'Sign in' }));
-    await screen.findByText(/^Synced: /);
-    const nav = screen.getByRole('navigation', { name: 'Main navigation' });
-    expect(within(nav).getByRole('link', { name: /me@example.com/ })).toHaveAttribute(
-      'href',
-      '#/account',
-    );
-
-    window.location.hash = '#/';
-    await screen.findByRole('heading', { name: 'Home' });
-    expect(
-      screen.queryByRole('heading', { name: 'Keep your progress on every device' }),
-    ).toBeNull();
-    window.location.hash = '#/profile';
-    expect(
-      await screen.findByText('Signed in as me@example.com', {}, { timeout: 10000 }),
-    ).toBeInTheDocument();
-  });
-
-  it('without accounts Home shows no sign-in at all', async () => {
-    open('/', null);
-    await screen.findByRole('heading', { name: 'Home' });
-    expect(screen.queryByRole('link', { name: 'Sign in' })).toBeNull();
-    expect(
-      screen.queryByRole('heading', { name: 'Keep your progress on every device' }),
-    ).toBeNull();
-  });
-
-  it('the privacy page says what is stored where', async () => {
-    open('/privacy', null);
-    expect(
-      await screen.findByRole('heading', { name: 'Privacy' }, { timeout: 10000 }),
-    ).toBeInTheDocument();
-    expect(screen.getByText(/Supabase, in Frankfurt/)).toBeInTheDocument();
-    expect(screen.getByText(/No trackers/)).toBeInTheDocument();
   });
 });

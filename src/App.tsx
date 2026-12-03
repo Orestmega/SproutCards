@@ -4,6 +4,7 @@ import type { AppDatabase } from './db/db';
 import type { AccountClient } from './sync/account';
 import { AccountProvider } from './ui/account';
 import { AppProviders } from './ui/AppProviders';
+import { AuthGate } from './ui/AuthGate';
 import { PwaProvider } from './ui/pwa';
 import { AppRoutes } from './ui/routes';
 
@@ -24,7 +25,9 @@ export function App({
       <AccountProvider client={account}>
         <PwaProvider>
           <HashRouter>
-            <AppRoutes />
+            <AuthGate>
+              <AppRoutes />
+            </AuthGate>
           </HashRouter>
         </PwaProvider>
       </AccountProvider>
