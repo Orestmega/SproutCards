@@ -64,6 +64,9 @@ alter table public.sync_records enable row level security;
 
 revoke all on public.sync_records from anon;
 grant select, insert, update on public.sync_records to authenticated;
+-- the numbering of writes runs as the signed-in user (default value and trigger), so it needs the
+-- sequence; granted explicitly, since new objects get no automatic API grants in this project
+grant usage on sequence public.sync_seq to authenticated;
 
 drop policy if exists "sync: read own" on public.sync_records;
 create policy "sync: read own" on public.sync_records

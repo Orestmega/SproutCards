@@ -9,12 +9,17 @@ Supabase — це готовий сервіс із базою PostgreSQL і вх
 ## 1. Акаунт і проєкт
 
 1. Відкрий <https://supabase.com> → **Start your project** → зареєструйся (найпростіше через GitHub).
+1. Спершу Supabase попросить створити **організацію**: назва будь-яка, план **Free**, необов'язкові
+   питання можна пропустити → **Create organization**.
 2. **New project**:
    - Name: `sproutcards`
    - Database Password: натисни **Generate a password** і збережи його у своєму менеджері паролів.
      Мені цей пароль не потрібен, нікому його не надсилай.
    - Region: **Central EU (Frankfurt)** (найближче до України).
    - Plan: Free.
+   - Data access: **Enable Data API** — так; **Grant API access to new tables automatically** — не
+     обов'язково (наш SQL сам дає доступ лише до своєї таблиці); **Enable RLS on new tables
+     automatically** — так.
 3. Зачекай 1–2 хвилини, поки проєкт створюється.
 
 ## 2. Таблиця бази
