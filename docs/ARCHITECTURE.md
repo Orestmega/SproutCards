@@ -226,7 +226,21 @@ it through Supabase (Postgres). A record travels as a row `{ kind, id, data, upd
   no deletes (a deletion is a row). `delete_my_account()` removes the user and cascades to the records.
 - **Known limits:** times come from device clocks (a clock far off can make an older change win); two
   devices writing at the same instant may commit `seq` out of order, so the client should re-pull a
-  little overlap (merging is idempotent). Not yet connected to the UI: sign-in and the sync loop come next.
+  little overlap (merging is idempotent).
+- **Client** (`src/sync/`): `account.ts` is the interface the app needs (sign up / in / out, password reset,
+  delete account, a `SyncBackend` with `push` / `pull`); `supabaseAccount.ts` implements it with
+  `@supabase/supabase-js` (PKCE flow, so email links come back as `?code=` and do not clash with the hash
+  router; session in localStorage `sproutcards.auth`); it is a separate chunk, imported only when the
+  device has a saved session, was opened from an email link, or the account screen opens.
+  `engine.ts` `syncOnce`: push `syncChanges(pushedAt)`, then pull pages of 500 after the cursor; progress
+  in the `meta` table (`sync.user`, `sync.pushedAt` = round start − 1 ms, `sync.cursor`, `sync.lastSync`).
+  Another account on the device starts from zero and receives this device's records.
+- **UI**: `ui/account.tsx` (`AccountProvider`, `useAccount`; outside a provider it reports "no accounts")
+  runs a round at start, every 2 minutes while visible, when the network returns and when the app is
+  hidden, one round at a time. Screens `/account` (sign in, create account, reset, new password after a
+  reset email, status, sign out, change password, delete with confirmation) and `/privacy`; a row in the
+  settings. `App` takes `account` (a fake in tests, `null` = none); `.env` holds the public project URL
+  and publishable key, the test config empties them. CSP `connect-src` allows the project host only.
 
 ## Garden, habit and achievements (`garden.ts`, `habit.ts`, `achievements.ts`)
 

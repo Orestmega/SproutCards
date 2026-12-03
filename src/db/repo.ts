@@ -359,6 +359,15 @@ export function createRepo(
     },
 
     // ---- sync between devices (see core/sync.ts) ----
+    /** A value of the device itself (for example where the last sync stopped). */
+    async getMeta(key: string): Promise<unknown> {
+      return (await db.meta.get(key))?.value;
+    },
+
+    async setMeta(key: string, value: unknown): Promise<void> {
+      await db.meta.put({ key, value });
+    },
+
     /** Everything changed on this device after `since` (ms), deletions included, as sync rows. */
     async syncChanges(since: number): Promise<SyncRow[]> {
       const [decks, cards, progress, logs, settings, deletions] = await Promise.all([
