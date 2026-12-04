@@ -135,6 +135,23 @@ describe('decks and cards', () => {
   });
 });
 
+describe('cards added together', () => {
+  it('keep their order even when the clock does not move between them', async () => {
+    const frozen = createRepo(
+      db,
+      () => `id-${++n}`,
+      () => 5000,
+    );
+    const deck = await frozen.createDeck(deckInput);
+    const terms = ['one', 'two', 'three', 'four', 'five'];
+    await frozen.addNewCards(
+      deck.id,
+      terms.map((term) => ({ term, translations: ['x'] })),
+    );
+    expect((await frozen.listCards(deck.id)).map((c) => c.term)).toEqual(terms);
+  });
+});
+
 describe('progress', () => {
   it('lists by deck and direction, and finds what is due', async () => {
     const r = repo();
