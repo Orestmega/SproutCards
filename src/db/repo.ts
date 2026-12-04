@@ -174,8 +174,9 @@ export function createRepo(
       await db.transaction('rw', [db.decks, db.cards], async () => {
         if (!(await db.decks.get(deckId))) throw new Error(`Deck ${deckId} not found`);
         await db.cards.bulkAdd(
-          inputs.map((input) => {
-            const at = now();
+          inputs.map((input, i) => {
+            // one millisecond apart: the deck lists cards by this time, so they keep their order
+            const at = now() + i;
             return { ...cleanCard(input), id: makeId(), deckId, createdAt: at, updatedAt: at };
           }),
         );

@@ -83,11 +83,15 @@ describe('shared decks', () => {
     ).toBeInTheDocument();
     const [stored] = [...accounts.shared.values()];
     expect(stored).toMatchObject({ name: 'Fruit', author: 'Orest', cardCount: 2 });
-    // only the words travel: no ids, no progress
-    expect(stored?.cards).toEqual([
-      { term: 'apple', translations: ['apple-uk'], reviewed: true },
-      { term: 'pear', translations: ['pear-uk'], reviewed: true },
-    ]);
+    // only the words travel: no ids, no progress (the two cards were added in the same moment here,
+    // so their order is not part of the check)
+    expect(stored?.cards).toHaveLength(2);
+    expect(stored?.cards).toEqual(
+      expect.arrayContaining([
+        { term: 'apple', translations: ['apple-uk'], reviewed: true },
+        { term: 'pear', translations: ['pear-uk'], reviewed: true },
+      ]),
+    );
 
     await user.click(within(section).getByRole('link', { name: 'Open in the community' }));
     // the shared deck's screen (its title is the deck's name too)
