@@ -152,7 +152,9 @@ export function AccountProvider({
         setOffline(false);
         // sign-in with Google or GitHub goes through a web page: only on the website, not in the
         // phone app (its pages would open in the phone's browser, not come back to the app)
-        if (!isNativeApp()) void ready.providers().then(setProviders);
+        if (!isNativeApp()) {
+          ready.providers().then(setProviders, () => undefined); // none shown when unknown
+        }
         // the code of an email link has been used: take it out of the address
         if (openedFromEmailLink()) {
           history.replaceState(null, '', `${location.pathname}${location.hash}`);
@@ -186,10 +188,14 @@ export function AccountProvider({
     return () => window.removeEventListener('online', retry);
   }, [offline, start]);
 
+  // when the last sync was (shown in the profile); nothing to show if the database cannot say
   useEffect(() => {
-    void repo.getMeta(META.lastSync).then((at) => {
-      if (typeof at === 'number') setSync((s) => ({ ...s, lastAt: s.lastAt ?? at }));
-    });
+    repo.getMeta(META.lastSync).then(
+      (at) => {
+        if (typeof at === 'number') setSync((s) => ({ ...s, lastAt: s.lastAt ?? at }));
+      },
+      () => undefined,
+    );
   }, [repo]);
 
   // one round at a time; a request during a round runs once more right after it
