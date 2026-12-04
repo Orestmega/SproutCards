@@ -11,6 +11,7 @@ export function PrivacyScreen() {
         <p>{t('privacy.local')}</p>
         <p>{t('privacy.account')}</p>
         <p>{t('privacy.what')}</p>
+        <p>{t('privacy.shared')}</p>
         <p>{t('privacy.not')}</p>
         <p>{t('privacy.delete')}</p>
         <p className="muted">{t('privacy.project')}</p>

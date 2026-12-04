@@ -4,6 +4,8 @@
  */
 import { createClient } from '@supabase/supabase-js';
 import type { AuthError, Session, User } from '@supabase/supabase-js';
+import { parseDeck, parseSummary } from '../core/community';
+import type { SharedDeckSummary } from '../core/community';
 import type { SyncRow } from '../core/sync';
 import { AccountError } from './account';
 import { OAUTH_PROVIDERS } from './account';
@@ -42,6 +44,7 @@ function toAccountError(
   const status = 'status' in error ? Number(error.status) : undefined;
   let kind: AccountErrorCode = 'unknown';
   if (code === 'invalid_credentials') kind = 'invalidCredentials';
+  else if (code === 'P0001' && /too many shared decks/.test(error.message)) kind = 'limit';
   else if (code === 'email_not_confirmed') kind = 'emailNotConfirmed';
   else if (code === 'weak_password') kind = 'weakPassword';
   else if (code.startsWith('over_') || status === 429) kind = 'rateLimited';
@@ -157,6 +160,113 @@ export function createSupabaseAccount(url: string, key: string): AccountClient {
       const { error } = await supabase.rpc('delete_my_account');
       if (error) throw toAccountError(error);
       await supabase.auth.signOut({ scope: 'local' });
+    },
+
+    community(user) {
+      /** The columns of a list row (not the cards: they are read only when a deck is opened). */
+      const LIST = `id,owner_id,name,description,learning_lang,translation_lang,card_count,likes_count,created_at,profiles(display_name)`;
+      return {
+        async list({ sort, search, learningLang, cursor, limit }) {
+          let query = supabase.from('shared_decks').select(LIST);
+          if (search) query = query.textSearch('search', search, { config: 'simple' });
+          if (learningLang) query = query.eq('learning_lang', learningLang);
+          // keyset pages: rows after the cursor in the sort order (likes or time, then id)
+          if (cursor?.sort === 'popular') {
+            query = query.or(
+              `likes_count.lt.${cursor.likes},and(likes_count.eq.${cursor.likes},id.lt.${cursor.id})`,
+            );
+          } else if (cursor?.sort === 'new') {
+            const at = `"${cursor.createdAt}"`;
+            query = query.or(`created_at.lt.${at},and(created_at.eq.${at},id.lt.${cursor.id})`);
+          }
+          query =
+            sort === 'popular'
+              ? query.order('likes_count', { ascending: false }).order('id', { ascending: false })
+              : query.order('created_at', { ascending: false }).order('id', { ascending: false });
+          const { data, error } = await query.limit(limit);
+          if (error) throw toAccountError(error);
+          return ((data ?? []) as unknown[])
+            .map(parseSummary)
+            .filter((d): d is SharedDeckSummary => d !== null);
+        },
+
+        async get(id) {
+          const { data, error } = await supabase
+            .from('shared_decks')
+            .select(`${LIST},cards`)
+            .eq('id', id)
+            .maybeSingle();
+          if (error) throw toAccountError(error);
+          return data ? parseDeck(data) : null;
+        },
+
+        async likedAmong(ids) {
+          if (ids.length === 0) return new Set();
+          const { data, error } = await supabase
+            .from('deck_likes')
+            .select('deck_id')
+            .in('deck_id', [...ids]);
+          if (error) throw toAccountError(error);
+          return new Set(((data ?? []) as { deck_id: string }[]).map((r) => r.deck_id));
+        },
+
+        async like(id) {
+          const { error } = await supabase.from('deck_likes').insert({ deck_id: id });
+          // liked already (two taps, two devices): that is fine
+          if (error && error.code !== '23505') throw toAccountError(error);
+        },
+
+        async unlike(id) {
+          const { error } = await supabase
+            .from('deck_likes')
+            .delete()
+            .eq('deck_id', id)
+            .eq('user_id', user.id);
+          if (error) throw toAccountError(error);
+        },
+
+        async mine() {
+          const { data, error } = await supabase
+            .from('shared_decks')
+            .select('id,source_deck_id,likes_count')
+            .eq('owner_id', user.id);
+          if (error) throw toAccountError(error);
+          return (
+            (data ?? []) as { id: string; source_deck_id: string; likes_count: number }[]
+          ).map((r) => ({ id: r.id, sourceDeckId: r.source_deck_id, likes: r.likes_count }));
+        },
+
+        async publish(publication, author) {
+          // the author's public name first (a shared deck belongs to a profile)
+          const profile = await supabase
+            .from('profiles')
+            .upsert({ id: user.id, display_name: author }, { onConflict: 'id' });
+          if (profile.error) throw toAccountError(profile.error);
+          const { data, error } = await supabase
+            .from('shared_decks')
+            .upsert(
+              {
+                source_deck_id: publication.sourceDeckId,
+                name: publication.name,
+                description: publication.description,
+                learning_lang: publication.learningLang,
+                translation_lang: publication.translationLang,
+                card_count: publication.cards.length,
+                cards: publication.cards,
+              },
+              { onConflict: 'owner_id,source_deck_id' },
+            )
+            .select('id')
+            .single();
+          if (error) throw toAccountError(error);
+          return (data as { id: string }).id;
+        },
+
+        async unpublish(id) {
+          const { error } = await supabase.from('shared_decks').delete().eq('id', id);
+          if (error) throw toAccountError(error);
+        },
+      };
     },
 
     backend(user) {

@@ -247,6 +247,25 @@ it through Supabase (Postgres). A record travels as a row `{ kind, id, data, upd
   get a button; none in the native app), `signInWith` redirects (PKCE). `App` takes `account` (a fake in tests, `null` = none); `.env` holds the public project URL
   and publishable key, the test config empties them. CSP `connect-src` allows the project host only.
 
+## Shared decks (`core/community.ts`, `AccountClient.community()`, `supabase/migrations/…_community.sql`)
+
+- **Server:** `profiles` (public author name), `shared_decks` (one row per author and source deck, cards
+  as JSON, `likes_count`, a stored `tsvector` over name, description and card terms), `deck_likes`
+  (primary key `deck_id, user_id`). RLS: public read; insert/update/delete by the owner only; likes by
+  their user only (read own). Column privileges keep `likes_count`, `owner_id` and times out of client
+  writes; an `after insert/delete` trigger (security definer) keeps `likes_count`; a `before insert`
+  trigger caps 50 decks per author; `updated_at` moves only when the content changes. Indexes: GIN on
+  `search`, `(likes_count desc, id desc)`, `(created_at desc, id desc)`, `(learning_lang,
+  translation_lang)`. Checked in the SQL editor with a rolled-back script acting as two users.
+- **Client:** `shareable` builds a publication (words only; catalog decks refused), `parseSummary` /
+  `parseDeck` validate rows, `searchQuery` turns text into a prefix `tsquery` (letters and digits
+  only), `nextCursor` gives the keyset cursor (`popular`: likes, id; `new`: created_at as sent, id);
+  the Supabase client turns it into an `or=(…lt…,and(…eq…,id.lt…))` filter. `sharedToBundle` makes an
+  own copy (`source: community:<id>`, cards one ms apart to keep their order).
+- **UI:** `/community` (sort, debounced search, language, likes with optimistic update, "show more"),
+  `/community/:id` (preview, like, add a copy, stop sharing for the author), `ShareDeck` on the deck
+  screen. Tests use `src/test/fakeAccounts.ts`, an in-memory service with the same rules.
+
 ## Garden, habit and achievements (`garden.ts`, `habit.ts`, `achievements.ts`)
 
 Nothing here is stored: everything is computed from `Progress` and `ReviewLog`, so there was no schema change and

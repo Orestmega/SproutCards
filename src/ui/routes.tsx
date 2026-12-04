@@ -21,6 +21,12 @@ const BulkAddScreen = lazy(() =>
 const CatalogScreen = lazy(() =>
   import('./screens/CatalogScreen').then((m) => ({ default: m.CatalogScreen })),
 );
+const CommunityScreen = lazy(() =>
+  import('./screens/CommunityScreen').then((m) => ({ default: m.CommunityScreen })),
+);
+const SharedDeckScreen = lazy(() =>
+  import('./screens/SharedDeckScreen').then((m) => ({ default: m.SharedDeckScreen })),
+);
 const PrivacyScreen = lazy(() =>
   import('./screens/PrivacyScreen').then((m) => ({ default: m.PrivacyScreen })),
 );
@@ -64,6 +70,8 @@ export function AppRoutes() {
           <Route path="decks/:deckId/cards/bulk" element={<BulkAddScreen />} />
           <Route path="decks/:deckId/cards/:cardId" element={<CardFormScreen />} />
           <Route path="catalog" element={<CatalogScreen />} />
+          <Route path="community" element={<CommunityScreen />} />
+          <Route path="community/:id" element={<SharedDeckScreen />} />
           <Route path="stats" element={<StatsScreen />} />
           <Route path="garden" element={<GardenScreen />} />
           <Route path="profile" element={<ProfileScreen />} />

@@ -3,6 +3,13 @@
  * storage. The real one is Supabase (`supabaseAccount.ts`, loaded only when needed); tests use fakes.
  * Nothing here knows about Supabase.
  */
+import type {
+  CommunitySort,
+  PageCursor,
+  Publication,
+  SharedDeck,
+  SharedDeckSummary,
+} from '../core/community';
 import type { SyncRow } from '../core/sync';
 
 export interface AccountUser {
@@ -25,6 +32,32 @@ export interface SyncBackend {
   pull(cursor: number, limit: number): Promise<{ rows: SyncRow[]; cursor: number }>;
 }
 
+/** One page of the community catalog. */
+export interface CommunityQuery {
+  sort: CommunitySort;
+  /** A full-text query (see `searchQuery`), or `null` for no search. */
+  search: string | null;
+  /** Only decks for learning this language, or `null` for all. */
+  learningLang: string | null;
+  cursor: PageCursor | null;
+  limit: number;
+}
+
+/** Shared decks: the public catalog, likes and publishing (see `core/community.ts`). */
+export interface CommunityService {
+  list(query: CommunityQuery): Promise<SharedDeckSummary[]>;
+  get(id: string): Promise<SharedDeck | null>;
+  /** Which of these shared decks the user liked. */
+  likedAmong(ids: readonly string[]): Promise<Set<string>>;
+  like(id: string): Promise<void>;
+  unlike(id: string): Promise<void>;
+  /** The user's own shared decks: which local deck each one comes from, and its likes. */
+  mine(): Promise<{ id: string; sourceDeckId: string; likes: number }[]>;
+  /** Publishes a deck (again: updates it) under the author's name; returns its id in the catalog. */
+  publish(publication: Publication, author: string): Promise<string>;
+  unpublish(id: string): Promise<void>;
+}
+
 export interface AccountClient {
   /** The signed-in user saved on this device, if any. */
   current(): Promise<AccountUser | null>;
@@ -44,6 +77,7 @@ export interface AccountClient {
   /** Removes the account and everything stored with it on the server. */
   deleteAccount(): Promise<void>;
   backend(user: AccountUser): SyncBackend;
+  community(user: AccountUser): CommunityService;
 }
 
 export type AccountErrorCode =
@@ -51,6 +85,8 @@ export type AccountErrorCode =
   | 'emailNotConfirmed'
   | 'weakPassword'
   | 'rateLimited'
+  /** Too many shared decks (the server allows 50 per author). */
+  | 'limit'
   | 'network'
   | 'unknown';
 
