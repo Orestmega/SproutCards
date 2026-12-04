@@ -13,7 +13,6 @@ import { useApp } from '../AppProviders';
 import { AccountSettings } from '../components/AccountSettings';
 import { Avatar } from '../components/Avatar';
 import type { AvatarId } from '../components/Avatar';
-import { ButtonLink } from '../components/Button';
 import { TextField } from '../components/Fields';
 import { PageHeader } from '../components/Layout';
 import { Notice } from '../components/Notice';
@@ -163,15 +162,6 @@ export function ProfileScreen() {
       </section>
 
       <AccountSettings />
-
-      <div className="row">
-        <ButtonLink to="/garden" variant="secondary">
-          {t('garden.open')}
-        </ButtonLink>
-        <ButtonLink to="/stats" variant="secondary">
-          {t('garden.toProgress')}
-        </ButtonLink>
-      </div>
     </>
   );
 }
