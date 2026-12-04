@@ -128,7 +128,7 @@ export function AccountProvider({
           else setUser(changed);
           if (event === 'recovery') {
             setRecovery(true);
-            window.location.hash = '#/account';
+            window.location.hash = '#/profile';
           }
         });
         setUser(await ready.current());

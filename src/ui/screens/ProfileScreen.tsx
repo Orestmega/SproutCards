@@ -10,6 +10,7 @@ import {
 import { useI18n } from '../../i18n';
 import { useAccount } from '../account';
 import { useApp } from '../AppProviders';
+import { AccountSettings } from '../components/AccountSettings';
 import { Avatar } from '../components/Avatar';
 import type { AvatarId } from '../components/Avatar';
 import { ButtonLink } from '../components/Button';
@@ -20,8 +21,8 @@ import { ProgressBar } from '../components/ProgressBar';
 import { useGarden } from '../garden';
 
 /**
- * The user's profile: a name, a picture, the gardener rank and the main numbers. It lives only on this
- * device (in the settings); there is no account.
+ * The user's profile: a name, a picture, the gardener rank and the main numbers, and the account (email,
+ * sync, password, sign out, delete). The name and picture are settings, so they sync with the account.
  */
 export function ProfileScreen() {
   const { t, tp, language, languageName } = useI18n();
@@ -62,6 +63,7 @@ export function ProfileScreen() {
           <h2 id="profile-name" className="profile-head__name">
             {shownName}
           </h2>
+          {account.user && <p className="profile-head__email">{account.user.email}</p>}
           <p className="badge profile-head__rank">{t(`rank.${rank.id}`)}</p>
           {since !== null && (
             <p className="muted">
@@ -76,24 +78,6 @@ export function ProfileScreen() {
           )}
         </div>
       </section>
-
-      {account.available && (
-        <section className="card stack" aria-labelledby="profile-account">
-          <h2 className="section__title" id="profile-account">
-            {t('account.title')}
-          </h2>
-          <p>
-            {account.user
-              ? t('account.settingsSignedIn', { email: account.user.email })
-              : t('account.profileSignedOut')}
-          </p>
-          <div>
-            <ButtonLink to="/account" variant="secondary" small>
-              {account.user ? t('account.open') : t('account.signIn')}
-            </ButtonLink>
-          </div>
-        </section>
-      )}
 
       <section className="card stack" aria-labelledby="profile-rank">
         <h2 className="section__title" id="profile-rank">
@@ -178,6 +162,8 @@ export function ProfileScreen() {
         </div>
       </section>
 
+      <AccountSettings />
+
       <div className="row">
         <ButtonLink to="/garden" variant="secondary">
           {t('garden.open')}
@@ -186,7 +172,6 @@ export function ProfileScreen() {
           {t('garden.toProgress')}
         </ButtonLink>
       </div>
-      <p className="muted">{t('profile.local')}</p>
     </>
   );
 }

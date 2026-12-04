@@ -6,7 +6,6 @@ import { useAccount } from '../account';
 import { useSettings } from '../AppProviders';
 import { useCatalogNames } from '../catalogNames';
 import { Avatar } from './Avatar';
-import { Icon } from './Icons';
 import { Mascot } from './Mascot';
 import { PwaBanner } from './PwaBanner';
 
@@ -141,30 +140,20 @@ export function AppLayout() {
         </div>
         {/* big screens only: the account and the profile at the bottom of the side panel */}
         <div className="nav__foot">
-          {account.user && (
-            <NavLink to="/account" className="nav__link nav__account">
-              <span className="nav__pill nav__pill--account">
-                <Icon name="cloud" />
-              </span>
-              {account.user ? (
-                <span className="nav__account-text">
-                  <span className="nav__account-email">{account.user.email}</span>
-                  <span className="muted">
-                    {account.sync.state === 'syncing'
-                      ? t('account.nav.syncing')
-                      : account.sync.state === 'failed' || account.sync.lastAt === null
-                        ? t('account.nav.failed')
-                        : t('account.nav.synced')}
-                  </span>
-                </span>
-              ) : (
-                <span>{t('account.signIn')}</span>
-              )}
-            </NavLink>
-          )}
           <NavLink to="/profile" className="nav__link nav__profile">
             <Avatar avatar={settings.avatar} size={32} />
-            <span>{settings.profileName || t('nav.profile')}</span>
+            <span className="nav__account-text">
+              <span className="nav__account-email">{settings.profileName || t('nav.profile')}</span>
+              {account.user && (
+                <span className="muted">
+                  {account.sync.state === 'syncing'
+                    ? t('account.nav.syncing')
+                    : account.sync.state === 'failed' || account.sync.lastAt === null
+                      ? t('account.nav.failed')
+                      : t('account.nav.synced')}
+                </span>
+              )}
+            </span>
           </NavLink>
         </div>
       </nav>

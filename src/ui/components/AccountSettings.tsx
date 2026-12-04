@@ -1,59 +1,33 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import type { FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../../i18n';
 import { MIN_PASSWORD } from '../../sync/account';
 import { useAccount } from '../account';
-import { Button } from '../components/Button';
-import { ConfirmDialog } from '../components/ConfirmDialog';
-import { TextField } from '../components/Fields';
-import { PageHeader } from '../components/Layout';
-import { accountErrorKey, SignInForm } from '../components/SignInForm';
-import { Notice } from '../components/Notice';
+import { Button } from './Button';
+import { ConfirmDialog } from './ConfirmDialog';
+import { TextField } from './Fields';
+import { Notice } from './Notice';
+import { accountErrorKey } from './SignInForm';
 
 const errorKey = accountErrorKey;
 
 /**
- * The account: sign in, create an account, reset the password; once signed in, the sync status, sign
- * out, change the password and delete the account. Everything works without an account too.
+ * The account part of the profile: the email and the sync status, "sync now", a new password, sign out
+ * and delete the account. After a "reset your password" email it asks for the new password first.
  */
-export function AccountScreen() {
-  const { t } = useI18n();
+export function AccountSettings() {
   const account = useAccount();
-  const { start } = account;
-  const [deleted, setDeleted] = useState(false);
-
-  // the account service is loaded when this screen opens
-  useEffect(() => {
-    void start();
-  }, [start]);
-
+  if (!account.available || !account.user) return null;
   return (
     <>
-      <PageHeader title={t('account.title')} backTo="/settings" />
-      {deleted && <Notice kind="success">{t('account.deleted')}</Notice>}
-      {!account.available ? (
-        <Notice>{t('account.unavailable')}</Notice>
-      ) : account.recovery && account.user ? (
-        <NewPassword />
-      ) : account.user ? (
-        <SignedIn onDeleted={() => setDeleted(true)} />
-      ) : account.loading ? (
-        <p className="muted">{t('account.loading')}</p>
-      ) : (
-        <section className="section">
-          <p>{t('account.intro')}</p>
-          <SignInForm />
-        </section>
-      )}
-      <p className="muted">
-        <Link to="/privacy">{t('account.privacy')}</Link>
-      </p>
+      {account.recovery && <NewPassword />}
+      <SignedIn />
     </>
   );
 }
 
-function SyncStatus() {
+export function SyncStatus() {
   const { t, language } = useI18n();
   const { sync } = useAccount();
   if (sync.state === 'syncing') return <p aria-live="polite">{t('account.sync.syncing')}</p>;
@@ -72,7 +46,7 @@ function SyncStatus() {
   return <p aria-live="polite">{t('account.sync.done', { when })}</p>;
 }
 
-function SignedIn({ onDeleted }: { onDeleted: () => void }) {
+function SignedIn() {
   const { t } = useI18n();
   const account = useAccount();
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -92,9 +66,8 @@ function SignedIn({ onDeleted }: { onDeleted: () => void }) {
     <>
       {error && <Notice kind="error">{error}</Notice>}
       <section className="section" aria-labelledby="account-me">
-        {/* the page title already says "Account": this heading is for screen readers */}
-        <h2 className="visually-hidden" id="account-me">
-          {t('account.signedInAs')}
+        <h2 className="section__title" id="account-me">
+          {t('account.title')}
         </h2>
         <div className="setting-group">
           <p>
@@ -109,11 +82,9 @@ function SignedIn({ onDeleted }: { onDeleted: () => void }) {
             {t('account.syncNow')}
           </Button>
         </div>
-      </section>
 
-      {changing && <NewPassword onDone={() => setChanging(false)} />}
+        {changing && <NewPassword onDone={() => setChanging(false)} />}
 
-      <section className="section" aria-label={t('account.signOut')}>
         <div className="setting-group">
           {!changing && (
             <Button variant="secondary" onClick={() => setChanging(true)}>
@@ -127,6 +98,9 @@ function SignedIn({ onDeleted }: { onDeleted: () => void }) {
           <Button variant="danger" onClick={() => setConfirmDelete(true)}>
             {t('account.delete')}
           </Button>
+          <p className="muted">
+            <Link to="/privacy">{t('account.privacy')}</Link>
+          </p>
         </div>
       </section>
 
@@ -137,10 +111,7 @@ function SignedIn({ onDeleted }: { onDeleted: () => void }) {
           danger
           onConfirm={() => {
             setConfirmDelete(false);
-            void run(async () => {
-              await account.deleteAccount();
-              onDeleted();
-            });
+            void run(() => account.deleteAccount());
           }}
           onCancel={() => setConfirmDelete(false)}
         >
@@ -151,8 +122,8 @@ function SignedIn({ onDeleted }: { onDeleted: () => void }) {
   );
 }
 
-/** A new password: after a reset email (recovery) or from the account screen. */
-function NewPassword({ onDone }: { onDone?: () => void }) {
+/** A new password: after a reset email (recovery) or from the profile. */
+export function NewPassword({ onDone }: { onDone?: () => void }) {
   const { t } = useI18n();
   const account = useAccount();
   const [password, setPassword] = useState('');

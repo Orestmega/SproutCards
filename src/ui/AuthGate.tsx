@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useI18n } from '../i18n';
@@ -38,25 +39,67 @@ const FEATURES: [IconName, MessageKey][] = [
   ['clock', 'auth.feature.review'],
 ];
 
+/** Example words of an English–Ukrainian deck for the card on the sign-in page. */
+const SAMPLE_CARDS: [term: string, translation: string][] = [
+  ['apple', 'яблуко'],
+  ['friend', 'друг'],
+  ['journey', 'подорож'],
+  ['water', 'вода'],
+  ['book', 'книга'],
+  ['sunrise', 'світанок'],
+  ['kind', 'добрий'],
+  ['garden', 'сад'],
+];
+
 /**
- * Two cards of an English–Ukrainian deck, the front one showing the word (decoration only: the
- * words are an example, like a card of the catalog; the language names follow the interface).
+ * A card to play with: a tap turns it over to the translation, the next tap brings the next word.
+ * The words are examples (like a catalog card); the language names follow the interface.
  */
-function CardsPicture() {
-  const { languageName } = useI18n();
+export function SampleCard() {
+  const { t, languageName } = useI18n();
+  const [index, setIndex] = useState(0);
+  const [turned, setTurned] = useState(false);
+  const [term, translation] = SAMPLE_CARDS[index % SAMPLE_CARDS.length] as [string, string];
+
+  function tap() {
+    if (turned) {
+      // back to the front, already with the next word (the front is hidden while it changes)
+      setIndex((i) => i + 1);
+      setTurned(false);
+    } else {
+      setTurned(true);
+    }
+  }
+
   return (
-    <div className="auth__cards" aria-hidden="true">
-      <div className="auth__card-shape auth__card-shape--back">
-        <span className="auth__card-lang">{languageName('uk')}</span>
-        <span className="auth__card-word">яблуко</span>
-      </div>
-      <div className="auth__card-shape auth__card-shape--front">
-        <span className="auth__card-lang">{languageName('en')}</span>
-        <span className="auth__card-word">apple</span>
-        <span className="auth__card-hint">
-          <Icon name="flip" />
+    <div className="auth__cards">
+      <div className="auth__card-shape auth__card-shape--back" aria-hidden="true" />
+      <button
+        type="button"
+        className={turned ? 'auth__flip auth__flip--turned' : 'auth__flip'}
+        onClick={tap}
+        aria-label={t(turned ? 'auth.card.next' : 'auth.card.turn', {
+          word: turned ? translation : term,
+        })}
+      >
+        <span className="auth__flip-inner">
+          <span className="auth__card-shape auth__card-face" lang="en">
+            <span className="auth__card-lang">{languageName('en')}</span>
+            <span className="auth__card-word">{term}</span>
+            <span className="auth__card-hint" aria-hidden="true">
+              <Icon name="flip" />
+            </span>
+          </span>
+          <span className="auth__card-shape auth__card-face auth__card-face--back" lang="uk">
+            <span className="auth__card-lang">{languageName('uk')}</span>
+            <span className="auth__card-word">{translation}</span>
+            <span className="auth__card-hint" aria-hidden="true">
+              <Icon name="flip" />
+            </span>
+          </span>
         </span>
-      </div>
+      </button>
+      <p className="auth__card-tip muted">{t('auth.card.tip')}</p>
     </div>
   );
 }
@@ -74,7 +117,7 @@ function SignInPage() {
           </h1>
           <p className="auth__headline">{t('auth.headline')}</p>
           <p className="auth__lead">{t('auth.lead')}</p>
-          <CardsPicture />
+          <SampleCard />
           <ul className="auth__features">
             {FEATURES.map(([icon, text]) => (
               <li key={text}>

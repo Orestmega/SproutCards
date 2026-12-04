@@ -2907,11 +2907,6 @@ textarea.input {
   }
 }
 
-.nav__pill--account svg {
-  width: 22px;
-  height: 22px;
-}
-
 .nav__account-text {
   display: flex;
   flex-direction: column;
@@ -4026,20 +4021,15 @@ textarea.input {
   height: 22px;
 }
 
-/* the picture: two cards of a deck, the front one slightly turned (big screens only) */
+/* a card to play with (big screens only): a tap turns it over, the next tap brings the next word */
 .auth__cards {
   display: none;
   position: relative;
-  height: 230px;
+  height: 260px;
   margin: var(--space-3) 0 var(--space-2);
 }
 
 .auth__card-shape {
-  position: absolute;
-  top: 10px;
-  left: 50%;
-  width: min(320px, 70%);
-  height: 190px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -4052,7 +4042,13 @@ textarea.input {
     var(--shadow-2);
 }
 
+/* the next card of the deck, behind */
 .auth__card-shape--back {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: min(320px, 70%);
+  height: 190px;
   transform: translateX(-38%) rotate(-7deg);
   background: var(--color-primary-soft);
   box-shadow:
@@ -4060,7 +4056,19 @@ textarea.input {
     var(--shadow-1);
 }
 
-.auth__card-shape--front {
+.auth__flip {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: min(320px, 70%);
+  height: 190px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  perspective: 1000px;
   transform: translateX(-58%) rotate(3deg);
   animation: auth-card-float 5s ease-in-out infinite alternate;
 }
@@ -4069,6 +4077,43 @@ textarea.input {
   to {
     transform: translateX(-58%) translateY(-6px) rotate(1.5deg);
   }
+}
+
+.auth__flip:focus-visible {
+  outline: 3px solid var(--color-primary-dark);
+  outline-offset: 6px;
+  border-radius: var(--radius-lg);
+}
+
+.auth__flip-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 520ms var(--ease-out);
+}
+
+.auth__flip--turned .auth__flip-inner {
+  transform: rotateY(180deg);
+}
+
+.auth__flip:hover .auth__card-face {
+  box-shadow:
+    0 var(--edge) 0 var(--color-edge),
+    var(--shadow-2),
+    0 0 0 2px var(--color-primary-edge);
+}
+
+.auth__card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.auth__card-face--back {
+  transform: rotateY(180deg);
 }
 
 .auth__card-lang {
@@ -4085,6 +4130,10 @@ textarea.input {
   letter-spacing: -0.01em;
 }
 
+.auth__card-face--back .auth__card-word {
+  color: var(--color-primary-text);
+}
+
 .auth__card-hint {
   position: absolute;
   right: var(--space-3);
@@ -4095,6 +4144,15 @@ textarea.input {
 .auth__card-hint svg {
   width: 20px;
   height: 20px;
+}
+
+.auth__card-tip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  text-align: center;
+  font-size: var(--font-size-sm);
 }
 
 /* the form: a card with the raised bottom edge of the app's cards */
@@ -4195,7 +4253,17 @@ textarea.input {
 @media (prefers-reduced-motion: reduce) {
   .auth--waiting .mascot,
   .auth__layout,
-  .auth__card-shape--front {
+  .auth__flip {
     animation: none;
   }
+
+  .auth__flip-inner {
+    transition: none;
+  }
+}
+
+.profile-head__email {
+  color: var(--color-text-muted);
+  font-weight: 600;
+  overflow-wrap: anywhere;
 }
