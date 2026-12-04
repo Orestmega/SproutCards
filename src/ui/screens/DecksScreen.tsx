@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useI18n } from '../../i18n';
 import { useRepo } from '../AppProviders';
+import { useAccount } from '../account';
 import { ButtonLink } from '../components/Button';
 import { DeckCard } from '../components/DeckCard';
 import { SearchField } from '../components/Fields';
@@ -17,6 +18,7 @@ export function DecksScreen() {
   const repo = useRepo();
   const summaries = useLiveQuery(() => repo.deckSummaries(Date.now()), [repo]);
   const [query, setQuery] = useState('');
+  const { community } = useAccount();
   if (!summaries) return null;
 
   const wanted = query.trim().toLowerCase();
@@ -28,6 +30,11 @@ export function DecksScreen() {
       {summaries.length === 0 ? (
         <EmptyState title={t('decks.empty.title')} text={t('decks.empty.text')}>
           <ButtonLink to="/catalog">{t('decks.catalog')}</ButtonLink>
+          {community && (
+            <ButtonLink to="/community" variant="secondary">
+              {t('community.open')}
+            </ButtonLink>
+          )}
           <ButtonLink to="/decks/new" variant="secondary">
             {t('decks.new')}
           </ButtonLink>
@@ -42,6 +49,11 @@ export function DecksScreen() {
             <ButtonLink to="/catalog" variant="secondary">
               {t('decks.catalog')}
             </ButtonLink>
+            {community && (
+              <ButtonLink to="/community" variant="secondary">
+                {t('community.open')}
+              </ButtonLink>
+            )}
           </div>
           {summaries.length >= SEARCH_FROM && (
             <SearchField label={t('decks.search')} value={query} onChange={setQuery} />

@@ -21,6 +21,7 @@ import { Plant } from '../components/Plant';
 import { StarButton } from '../components/StarButton';
 import { EmptyState, Notice } from '../components/Notice';
 import { downloadText, readTextFile, safeFileName } from '../files';
+import { ShareDeck } from '../components/ShareDeck';
 import { StudyPanel } from '../study/StudyPanel';
 import { NotFoundScreen } from './NotFoundScreen';
 
@@ -217,6 +218,8 @@ export function DeckScreen() {
           </ul>
         )}
       </section>
+
+      <ShareDeck deck={deck} cards={cards} />
 
       <details className="manage">
         <summary>{t('deck.manage')}</summary>

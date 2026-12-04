@@ -1,112 +1,11 @@
 import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { App } from '../App';
-import type { SyncRow } from '../core/sync';
 import { AppDatabase } from '../db/db';
 import { createRepo } from '../db/repo';
 import { AccountError } from '../sync/account';
-import type { AccountClient, AccountEvent, AccountUser, OAuthProvider } from '../sync/account';
-
-/** An account service in memory: users must confirm their email; a server keeps rows per user. */
-function fakeAccounts(providers: OAuthProvider[] = []) {
-  const users = new Map<string, { id: string; password: string; confirmed: boolean }>();
-  const rows = new Map<string, SyncRow & { user: string; seq: number }>();
-  const resets: string[] = [];
-  const oauth: OAuthProvider[] = [];
-  let seq = 0;
-  let current: AccountUser | null = null;
-  const listeners = new Set<(event: AccountEvent, user: AccountUser | null) => void>();
-  const emit = (event: AccountEvent) => listeners.forEach((l) => l(event, current));
-
-  const client: AccountClient = {
-    current: async () => current,
-    onChange(listener) {
-      listeners.add(listener);
-      return () => listeners.delete(listener);
-    },
-    async signUp(email, password) {
-      if (!users.has(email)) {
-        users.set(email, { id: `u-${users.size + 1}`, password, confirmed: false });
-      }
-      return { needsConfirmation: true };
-    },
-    async signIn(email, password) {
-      const user = users.get(email);
-      if (!user || user.password !== password) throw new AccountError('invalidCredentials');
-      if (!user.confirmed) throw new AccountError('emailNotConfirmed');
-      current = { id: user.id, email };
-      emit('signedIn');
-    },
-    providers: async () => providers,
-    async signInWith(provider) {
-      oauth.push(provider);
-    },
-    async signOut() {
-      current = null;
-      emit('signedOut');
-    },
-    async sendPasswordReset(email) {
-      resets.push(email);
-    },
-    async setPassword(password) {
-      const user = current && users.get(current.email);
-      if (user) user.password = password;
-    },
-    async deleteAccount() {
-      if (!current) return;
-      const id = current.id;
-      users.delete(current.email);
-      for (const [key, row] of rows) if (row.user === id) rows.delete(key);
-      current = null;
-      emit('signedOut');
-    },
-    backend(user) {
-      return {
-        async push(list) {
-          for (const row of list) {
-            const key = `${user.id}|${row.kind}|${row.id}`;
-            const stored = rows.get(key);
-            if (stored && row.updatedAt <= stored.updatedAt) continue;
-            rows.set(key, { ...row, user: user.id, seq: ++seq });
-          }
-        },
-        async pull(cursor, limit) {
-          const mine = [...rows.values()]
-            .filter((r) => r.user === user.id && r.seq > cursor)
-            .sort((a, b) => a.seq - b.seq)
-            .slice(0, limit);
-          return {
-            rows: mine.map(({ user: _u, seq: _s, ...row }) => row),
-            cursor: mine.at(-1)?.seq ?? cursor,
-          };
-        },
-      };
-    },
-  };
-  return {
-    client,
-    rows,
-    resets,
-    oauth,
-    /** A confirmed account, as if made earlier. */
-    async existing(email = 'me@example.com', password = 'longenough') {
-      await client.signUp(email, password);
-      const user = users.get(email);
-      if (user) user.confirmed = true;
-    },
-    confirm(email: string) {
-      const user = users.get(email);
-      if (user) user.confirmed = true;
-    },
-    /** As if the user opened the link of a password reset email. */
-    comeBackFromResetEmail(email: string) {
-      const user = users.get(email);
-      if (!user) return;
-      current = { id: user.id, email };
-      emit('recovery');
-    },
-  };
-}
+import type { AccountClient, AccountUser } from '../sync/account';
+import { fakeAccounts } from '../test/fakeAccounts';
 
 let n = 0;
 let db: AppDatabase;

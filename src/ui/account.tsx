@@ -6,9 +6,23 @@
  * The account service is loaded only when needed: at start if this device has a saved session or was
  * opened from an email link, otherwise when the account screen asks for it.
  */
-import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import type { ReactNode } from 'react';
-import type { AccountClient, AccountErrorCode, AccountUser, OAuthProvider } from '../sync/account';
+import type {
+  AccountClient,
+  AccountErrorCode,
+  AccountUser,
+  CommunityService,
+  OAuthProvider,
+} from '../sync/account';
 import { accountErrorCode } from '../sync/account';
 import {
   accountsConfigured,
@@ -43,6 +57,8 @@ export interface AccountValue {
   /** Came back from a "reset your password" email: the screen asks for a new password. */
   recovery: boolean;
   sync: { state: SyncState; lastAt: number | null; error: AccountErrorCode | null };
+  /** Shared decks of the community (signed in only). */
+  community: CommunityService | null;
   /** Loads the service (the account screen calls it); `null` when accounts are not available. */
   start(): Promise<AccountClient | null>;
   signUp(email: string, password: string): Promise<{ needsConfirmation: boolean }>;
@@ -70,6 +86,7 @@ const NO_ACCOUNTS: AccountValue = {
   providers: [],
   recovery: false,
   sync: { state: 'idle', lastAt: null, error: null },
+  community: null,
   start: () => Promise.resolve(null),
   signUp: unavailable,
   signIn: unavailable,
@@ -221,6 +238,8 @@ export function AccountProvider({
     };
   }, [client, user, syncNow]);
 
+  const community = useMemo(() => (client && user ? client.community(user) : null), [client, user]);
+
   const need = useCallback(async () => {
     const ready = client ?? (await start());
     if (!ready) throw new Error('Accounts are not available');
@@ -236,6 +255,7 @@ export function AccountProvider({
     providers,
     recovery,
     sync,
+    community,
     start,
     async signUp(email, password) {
       return (await need()).signUp(email, password);
