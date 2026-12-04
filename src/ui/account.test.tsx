@@ -193,12 +193,11 @@ describe('the app is for signed-in users', () => {
     await waitFor(() =>
       expect([...accounts.rows.values()].map((r) => r.data?.name)).toContain('Fruit'),
     );
-    // the account is in the side panel
+    // the side panel shows the profile with the sync state
     const nav = screen.getByRole('navigation', { name: 'Main navigation' });
-    expect(within(nav).getByRole('link', { name: /me@example.com/ })).toHaveAttribute(
-      'href',
-      '#/account',
-    );
+    const profile = within(nav).getByRole('link', { name: /Profile/ });
+    expect(profile).toHaveAttribute('href', '#/profile');
+    await waitFor(() => expect(profile).toHaveTextContent('Synced'));
   });
 
   it('a wrong password is explained; a forgotten one is reset by email', async () => {
@@ -223,13 +222,19 @@ describe('the app is for signed-in users', () => {
     const field = await screen.findByLabelText('New password', {}, { timeout: 10000 });
     await user.type(field, 'brandnewpass');
     await user.click(screen.getByRole('button', { name: 'Save the password' }));
-    expect(await within(screen.getByRole('main')).findByText('me@example.com')).toBeInTheDocument();
+    expect(
+      (await within(screen.getByRole('main')).findAllByText('me@example.com')).length,
+    ).toBeGreaterThan(0);
 
     // signing out brings the sign-in page back; the new password works
     await user.click(screen.getByRole('button', { name: 'Sign out' }));
     await signInPage();
     await signIn(user, 'me@example.com', 'brandnewpass');
-    expect(await screen.findByRole('heading', { name: 'Account' })).toBeInTheDocument();
+    // the profile holds the account
+    window.location.hash = '#/profile';
+    expect(
+      await screen.findByRole('heading', { name: 'Account' }, { timeout: 10000 }),
+    ).toBeInTheDocument();
   });
 
   it('a deck made on another device arrives at sign-in', async () => {
@@ -268,10 +273,12 @@ describe('the app is for signed-in users', () => {
     const accounts = fakeAccounts();
     await createRepo(db).createDeck({ name: 'Fruit', learningLang: 'en', translationLang: 'uk' });
     await accounts.existing();
+    // the old account address leads to the profile, where the account is
     open('/account', accounts.client);
     await signInPage();
     await signIn(user);
-    expect(await screen.findByText(/^Synced: /)).toBeInTheDocument();
+    expect(await screen.findByText(/^Synced: /, {}, { timeout: 10000 })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Profile', level: 1 })).toBeInTheDocument();
     expect(accounts.rows.size).toBeGreaterThan(0);
 
     await user.click(screen.getByRole('button', { name: 'Delete the account' }));
@@ -319,31 +326,41 @@ describe('the app is for signed-in users', () => {
     expect(screen.getByText(/No trackers/)).toBeInTheDocument();
   });
 
-  it('signed in: the profile shows the account', async () => {
+  it('signed in: the profile shows the email, the sync and the account actions', async () => {
     const user = userEvent.setup();
     const accounts = fakeAccounts();
     await accounts.existing();
     open('/profile', accounts.client);
     await signInPage();
     await signIn(user);
-    expect(
-      await screen.findByText('Signed in as me@example.com', {}, { timeout: 10000 }),
-    ).toBeInTheDocument();
+    const heading = await screen.findByRole('heading', { name: 'Account' }, { timeout: 10000 });
+    const section = heading.closest('section') as HTMLElement;
+    expect(within(section).getByText('me@example.com')).toBeInTheDocument();
+    for (const name of ['Sync now', 'Change the password', 'Sign out', 'Delete the account']) {
+      expect(within(section).getByRole('button', { name })).toBeInTheDocument();
+    }
+    // no separate account row in the settings any more
+    window.location.hash = '#/settings';
+    await screen.findByRole('heading', { name: 'Settings' });
+    expect(screen.queryByRole('link', { name: /Account and sync/ })).toBeNull();
+  });
+
+  it('the card of the sign-in page turns over on a tap, and the next tap brings a new word', async () => {
+    const user = userEvent.setup();
+    open('/', fakeAccounts().client);
+    await signInPage();
+    await user.click(screen.getByRole('button', { name: 'Turn the card over: apple' }));
+    await user.click(screen.getByRole('button', { name: 'Next card (now: яблуко)' }));
+    expect(screen.getByRole('button', { name: 'Turn the card over: friend' })).toBeInTheDocument();
   });
 });
 
 describe('a build without accounts', () => {
-  it('opens straight away, with no account row in the settings; the account screen says so', async () => {
-    open('/settings', null);
-    await screen.findByRole('heading', { name: 'Settings' });
-    expect(screen.queryByRole('link', { name: /Account and sync/ })).toBeNull();
-    window.location.hash = '#/account';
+  it('opens straight away; the profile has no account part', async () => {
+    open('/profile', null);
     expect(
-      await screen.findByText(
-        'Accounts are not available in this version of the app.',
-        {},
-        { timeout: 10000 },
-      ),
+      await screen.findByRole('heading', { name: 'Profile', level: 1 }, { timeout: 10000 }),
     ).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Account' })).toBeNull();
   });
 });

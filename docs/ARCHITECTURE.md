@@ -239,9 +239,9 @@ it through Supabase (Postgres). A record travels as a row `{ kind, id, data, upd
   Another account on the device starts from zero and receives this device's records.
 - **UI**: `ui/account.tsx` (`AccountProvider`, `useAccount`; outside a provider it reports "no accounts")
   runs a round at start, every 2 minutes while visible, when the network returns and when the app is
-  hidden, one round at a time. Screens `/account` (sign in, create account, reset, new password after a
-  reset email, status, sign out, change password, delete with confirmation) and `/privacy`; a row in the
-  settings. `AuthGate` (inside the router) shows the sign-in page instead of the routes until someone is
+  hidden, one round at a time. The account part lives in the profile (`components/AccountSettings.tsx`: status, sync now, new
+  password, sign out, delete with confirmation; the new password form first after a reset email);
+  `/account` redirects to `/profile`; `/privacy` is readable before sign-in. `AuthGate` (inside the router) shows the sign-in page instead of the routes until someone is
   signed in (`/privacy` excepted); a saved session that cannot be checked for lack of network
   (`offline`) opens the app. OAuth: `providers()` reads `/auth/v1/settings` (only switched-on providers
   get a button; none in the native app), `signInWith` redirects (PKCE). `App` takes `account` (a fake in tests, `null` = none); `.env` holds the public project URL

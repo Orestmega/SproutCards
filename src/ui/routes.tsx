@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import { AppLayout } from './components/Layout';
 import { CardFormScreen } from './screens/CardFormScreen';
 import { DeckFormScreen } from './screens/DeckFormScreen';
@@ -20,9 +20,6 @@ const BulkAddScreen = lazy(() =>
 );
 const CatalogScreen = lazy(() =>
   import('./screens/CatalogScreen').then((m) => ({ default: m.CatalogScreen })),
-);
-const AccountScreen = lazy(() =>
-  import('./screens/AccountScreen').then((m) => ({ default: m.AccountScreen })),
 );
 const PrivacyScreen = lazy(() =>
   import('./screens/PrivacyScreen').then((m) => ({ default: m.PrivacyScreen })),
@@ -73,7 +70,8 @@ export function AppRoutes() {
           <Route path="sources" element={<SourcesScreen />} />
           <Route path="backup" element={<BackupScreen />} />
           <Route path="settings" element={<SettingsScreen />} />
-          <Route path="account" element={<AccountScreen />} />
+          {/* the account lives in the profile (the old address still leads there) */}
+          <Route path="account" element={<Navigate to="/profile" replace />} />
           <Route path="privacy" element={<PrivacyScreen />} />
           <Route path="*" element={<NotFoundScreen />} />
         </Route>
