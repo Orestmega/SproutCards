@@ -133,11 +133,6 @@ describe('settings: app on this device', () => {
     expect(await screen.findByText(/Offline mode is not active yet/)).toBeInTheDocument();
   });
 
-  it('warns when the browser may delete the data', async () => {
-    renderAt('/settings', { storagePersistent: false });
-    expect(await screen.findByText(/may delete your data/)).toBeInTheDocument();
-  });
-
   it('is open about reminders: no notifications while the app is closed', async () => {
     renderAt('/settings');
     expect(

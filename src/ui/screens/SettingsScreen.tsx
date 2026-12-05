@@ -179,28 +179,17 @@ export function SettingsScreen() {
                     ? t('settings.app.offlineUnavailable')
                     : t('settings.app.offlineOff')}
               </p>
-              {pwa.storagePersistent !== null && (
-                <p>
-                  {pwa.storagePersistent
-                    ? t('settings.app.storageOk')
-                    : t('settings.app.storageRisk')}
-                </p>
-              )}
               <p className="muted">{t('settings.app.reminders')}</p>
             </>
           )}
         </div>
       </section>
 
-      <section className="section" aria-labelledby="settings-data">
-        <h2 className="section__title" id="settings-data">
-          {t('settings.data')}
+      <section className="section" aria-labelledby="settings-about">
+        <h2 className="section__title" id="settings-about">
+          {t('settings.about')}
         </h2>
         <div className="setting-group">
-          <p>{t('settings.dataText')}</p>
-          <ButtonLink to="/backup" variant="secondary">
-            {t('settings.backup')}
-          </ButtonLink>
           <ButtonLink to="/sources" variant="secondary">
             {t('settings.sources')}
           </ButtonLink>
