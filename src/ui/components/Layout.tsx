@@ -134,7 +134,7 @@ export function AppLayout() {
               <span className="nav__pill">
                 <NavIcon name={item.icon} />
               </span>
-              <span>{t(item.label)}</span>
+              <span className="nav__text">{t(item.label)}</span>
             </NavLink>
           ))}
         </div>

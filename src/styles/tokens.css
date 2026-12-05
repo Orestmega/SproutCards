@@ -67,6 +67,9 @@
   --shadow-float: 0 10px 34px rgb(20 38 26 / 20%);
   --glass: rgb(255 255 255 / 86%);
   --nav-height: 64px;
+  /* the part of the iPhone home-indicator strip the bottom bar adds below its tabs: the tabs may go
+     down to about 20px above the edge (the indicator itself is lower), so the bar has no thick "chin" */
+  --nav-safe: max(0px, calc(env(safe-area-inset-bottom) - 14px));
   --sidebar-width: 236px;
   --content-width: 680px;
   --content-width-wide: 1040px;

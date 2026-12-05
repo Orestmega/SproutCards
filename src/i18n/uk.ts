@@ -16,7 +16,7 @@ export const uk: Record<Keys, string> & Record<string, string> = {
   'nav.label': 'Головна навігація',
   'nav.home': 'Головна',
   'nav.decks': 'Колоди',
-  'nav.settings': 'Налаштування',
+  'nav.settings': 'Параметри',
 
   'count.cards_one': '{count} картка',
   'count.cards_few': '{count} картки',
