@@ -1509,6 +1509,54 @@ textarea.input {
   }
 }
 
+/*
+ * Phones: the picture is narrower than its 400:240 drawing, and the minimum height used to make the
+ * drawing scale to the height and lose its sides (the apple tree, the pond, the outer flowers). Here
+ * the hills and plants keep the drawing's own ratio at the full width, standing on the bottom edge;
+ * the extra height above them is sky, room for Sprout's words. Plants are drawn a bit bigger and
+ * Sprout a bit smaller, so the two look like they belong to the same garden.
+ */
+@media (max-width: 559px) {
+  .garden__land,
+  .garden__scene {
+    inset: auto 0 0;
+    height: auto;
+    aspect-ratio: 400 / 240;
+  }
+
+  /* the far hills follow the drawing (not the box), so they meet the near hills without a gap:
+     they span y 75–181 of the 400-wide drawing, measured in the picture's width (cqw) */
+  .garden__far {
+    top: auto;
+    bottom: 14.75cqw;
+    height: 26.5cqw;
+  }
+
+  /* the garden screen: less empty sky above the drawing, just room for the watering note */
+  .garden.garden--big {
+    aspect-ratio: 400 / 300;
+    min-height: 0;
+  }
+
+  .garden__size {
+    transform: scale(1.3);
+    transform-origin: 16px 29px;
+  }
+
+  .garden__sprout {
+    right: var(--space-2);
+  }
+
+  .garden__sprout .mascot {
+    width: 92px;
+    height: 92px;
+  }
+
+  .garden__say {
+    right: 108px;
+  }
+}
+
 .home-grid {
   display: flex;
   flex-direction: column;

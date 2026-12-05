@@ -565,19 +565,22 @@ export function GardenScene({
               viewBox="0 0 32 32"
               overflow="visible"
             >
-              {/* a bigger invisible target makes small plants easy to tap */}
-              {onPlot && <rect x="-4" y="-4" width="40" height="40" fill="transparent" />}
-              {onPlot && (
-                <ellipse className="garden__plot-ring" cx="16" cy="28.4" rx="13.5" ry="4.6" />
-              )}
-              {/* a new key (another flower planted) plays the growing animation */}
-              <g className="garden__grow" key={plant ? plant.variety : 'empty'}>
-                <g className="garden__plant">
-                  {plant ? (
-                    <PlantArt stage={plant.stage} variety={plant.variety} seed={i} />
-                  ) : (
-                    <EmptyPlot />
-                  )}
+              {/* phones draw the plants a little bigger (CSS), growing from the foot */}
+              <g className="garden__size">
+                {/* a bigger invisible target makes small plants easy to tap */}
+                {onPlot && <rect x="-4" y="-4" width="40" height="40" fill="transparent" />}
+                {onPlot && (
+                  <ellipse className="garden__plot-ring" cx="16" cy="28.4" rx="13.5" ry="4.6" />
+                )}
+                {/* a new key (another flower planted) plays the growing animation */}
+                <g className="garden__grow" key={plant ? plant.variety : 'empty'}>
+                  <g className="garden__plant">
+                    {plant ? (
+                      <PlantArt stage={plant.stage} variety={plant.variety} seed={i} />
+                    ) : (
+                      <EmptyPlot />
+                    )}
+                  </g>
                 </g>
               </g>
             </svg>
