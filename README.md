@@ -1,169 +1,195 @@
 # SproutCards
 
-Flashcards for learning any language, as an installable web app (PWA) that works offline. Your decks and
-progress stay on your device: there are no accounts, no servers of its own, no analytics.
+Flashcards for learning any language, as an installable web app (PWA) with a garden that grows as you learn.
+It works offline, and an account keeps your decks and progress the same on your phone and computer.
+
+**Try it:** <https://orestmega.github.io/SproutCards/> (you need to create an account with an email).
 
 The first language pair is English ↔ Ukrainian, but nothing in the code is tied to it: a deck just names two
 language codes (`en`, `uk`, `de`, `pt-BR`…). The interface is available in Ukrainian and English.
 
 <p>
-  <img src="docs/screenshots/home.png" width="190" alt="Home screen with the mascot, due reviews and decks">
+  <img src="docs/screenshots/desktop.png" width="780" alt="Home on a big screen: the garden with flowers and decorations, today's goal, the week and the decks">
+</p>
+<p>
+  <img src="docs/screenshots/home.png" width="190" alt="Home screen on a phone">
   <img src="docs/screenshots/learn.png" width="190" alt="Learn mode: choose the translation">
   <img src="docs/screenshots/flashcards.png" width="190" alt="Flashcards mode">
-  <img src="docs/screenshots/statistics.png" width="190" alt="Statistics: streak, activity chart, deck progress">
+  <img src="docs/screenshots/garden.png" width="190" alt="The garden: a flower for every goal reached">
 </p>
 <p>
-  <img src="docs/screenshots/deck.png" width="190" alt="A deck with study modes and cards">
+  <img src="docs/screenshots/deck.png" width="190" alt="A deck: how far each word has grown, and the study modes">
+  <img src="docs/screenshots/community.png" width="190" alt="Decks shared by the community, with likes and search">
   <img src="docs/screenshots/catalog.png" width="190" alt="Catalog of ready-made decks">
-  <img src="docs/screenshots/settings.png" width="190" alt="Settings: language, install, offline status">
-  <img src="docs/screenshots/swipe.png" width="190" alt="A flashcard being swiped to answer">
-  <img src="docs/screenshots/dark.png" width="190" alt="The home screen in the dark theme">
-  <img src="docs/screenshots/sprout-celebrate.png" width="190" alt="Sprout celebrates a finished Match game with confetti">
+  <img src="docs/screenshots/profile.png" width="190" alt="Profile with the gardener rank and the account">
 </p>
 <p>
-  <img src="docs/screenshots/desktop.png" width="770" alt="The app on a big screen, with a side panel">
+  <img src="docs/screenshots/statistics.png" width="190" alt="Progress: the garden, streaks and numbers">
+  <img src="docs/screenshots/dark.png" width="190" alt="The home screen in the dark theme">
 </p>
+<p>
+  <img src="docs/screenshots/sign-in.png" width="580" alt="Sign-in page with a card that turns over">
+</p>
+
+<sub>The screenshots use made-up demo data; take them again with `node scripts/browser/screenshots.mjs`.</sub>
 
 ## What it does
 
-- **Study modes:** *Learn* (multiple choice, then typing, then the reverse direction; mistakes come back a few
-  cards later), *Flashcards* (flip and answer "I know / I don't know"; missed cards come back in new rounds until
-  all are known), *Test* (choose the number of questions and the kinds: multiple choice, typing, true/false,
-  matching; then retake only the words you missed, until 100 %), *Match* (a timed pairing game). Star hard words
-  and study only those. Both directions (word → translation and back) have separate progress; tests and Match
-  do not change the schedule.
-- **The word garden:** every word grows from a seed to a bloom as you review it. The home screen shows your garden,
-  with a sky that follows the time of day.
-- **A living garden (its own tab):** water it when you reach the daily goal; it gets thirsty and wilts when you skip
-  days (your words are never lost); learned words bloom as different flowers, some rare, some golden; achievements
-  add decorations; tap any plant to see its word.
-- **A daily habit:** a daily goal, the week at a glance, streaks, an activity heatmap, a forecast of coming reviews,
-  achievements and a word of the day. No points: the measure is words learned.
-- **Made for daily use:** swipeable 3D flashcards with undo, letter hints, paste a whole list of words, search and
-  filters, sounds and vibration, automatic reading aloud, light and dark themes, a side panel on big screens.
-- **Sprout, the mascot,** is animated (breathing, blinking, leaves in the wind) and studies with you: it sits next
-  to the progress bar, is happy about a right answer, says "oops" after a wrong one, cheers "3 in a row!", only
-  "thinks along" during a test (no hints) and celebrates a great result with confetti. Tap it on the home screen.
-  All motion is off when the system asks for reduced motion.
-- **Answer checking:** ignores case, spaces and (optionally) accents; a small typo gives "Almost" with the
-  right answer shown instead of a plain "wrong".
-- **Spaced repetition:** fixed intervals of 1, 3, 7, 14 and 30 days. The scheduler sits behind a small
-  interface, so it can be replaced by SM-2 or FSRS later.
-- **Your own decks:** create decks and cards, import and export (JSON; CSV for cards), full backup file.
+**Study**
+
+- **Learn:** multiple choice, then typing, then the reverse direction; mistakes come back a few cards later.
+  If your answer was right in another wording, "Count it as right" fixes the grade.
+- **Flashcards:** flip, then "I know" / "I don't know" (swipe, buttons or arrow keys); missed cards come back
+  in new rounds until all are known.
+- **Test** (number of questions and kinds: multiple choice, typing, true/false, matching; retake only the
+  words you missed) and **Match**, a timed pairing game.
+- Choose how many words a session takes (5 to 50), study the whole deck, or only the starred words.
+  Progress is saved after every answer, and an unfinished Learn session can be continued.
+- **Spaced repetition:** fixed intervals of 1, 3, 7, 14 and 30 days, behind a small interface so SM-2 or FSRS
+  could replace it. Both directions (word → translation and back) have their own progress.
+- **Answer checking** ignores case, spaces and (optionally) accents; a small typo gives "Almost" with the
+  right answer shown.
+- **Speech:** reads words aloud with the device's own voices (Web Speech API).
+
+**The garden**
+
+- Every word grows from a seed to a leaf and a bush as you review it.
+- Reaching goals earns flowers (common, rare, golden, flower of the week) that you plant on plots;
+  achievements bring decorations (butterflies, a birdhouse, a pond, an apple tree, a beehive, a rainbow).
+- The picture follows the time of day. Water the garden after the daily goal; skip days and it wilts
+  (no words are ever lost).
+- A daily goal, a weekly goal with two challenges and a chest, streaks with freezes, an activity heatmap,
+  a forecast, achievements and a word of the day.
+- **Sprout**, the mascot, studies with you and dozes off late in the evening. All motion stops when the
+  system asks for reduced motion.
+
+**Decks**
+
+- Make your own, paste a whole list of words, import and export (JSON; CSV for cards), full backup file.
   Importing never overwrites anything.
-- **Catalog of ready-made decks:** three parts of 100 frequent English words and a small "Travel" deck, each
-  word with an example sentence. Loaded on demand, then stored on the device. See
-  [Content and licences](#content-and-licences).
-- **Statistics:** day streak, words learned, accuracy, a 14-day activity chart, progress per deck.
-- **Speech:** reads words aloud with the device's own voices (Web Speech API); explains it when the device
-  has no voice for the language.
-- **Offline and installable:** after the first load it opens without a network. Updates are offered, never
-  forced in the middle of a lesson, and never touch your data.
-- **Accessible:** keyboard control (1–4, Enter, Space, arrows), labelled buttons, visible focus, contrast
-  checked, never colour alone.
+- **Catalog:** 14 ready-made decks (three parts of frequent English words and eleven topics), loaded on demand
+  and then kept on the device.
+- **Community:** share a deck (the words only, never your progress). Others search by name and words, sort by
+  popular or new, filter by language, like decks and add their own copy.
+
+**Accounts and devices**
+
+- Sign up with email and password (with confirmation and password reset); Google and GitHub buttons appear if
+  they are switched on in the backend.
+- Local first: everything is stored on the device and works offline; signed in, the changes sync between
+  devices. A saved session opens the app without a network.
+- Delete your account and everything stored with it from the profile. See the "Privacy" page in the app.
+- Installable, light and dark themes, a side panel on big screens. New versions apply by themselves, never in
+  the middle of a lesson.
 
 ## Run it
 
-You need Node.js 24 or newer (the build scripts run TypeScript directly) and npm.
+You need Node.js 24 or newer and npm.
 
 ```
 npm ci
 npm run dev        # development server (open the address it prints)
 ```
 
-Open `http://localhost:5173/?seed` once to fill an empty database with demo decks (development server only;
-this code is not part of the production build).
+The repository's `.env` points at the public Supabase project (URL and publishable key are public by design).
+To run without accounts, set both variables to empty (`VITE_SUPABASE_URL=` in a `.env.local`).
+
+Development-only helpers: `?seed` fills an empty database with a few decks; `?demo` opens a lived-in app with a
+pretend account (`?demo=out` shows the sign-in page). Neither is part of the production build.
 
 | Command | What it does |
 |---|---|
 | `npm run dev` | development server |
 | `npm run build` | type check and production build into `dist/` (plus the service worker) |
-| `npm run preview` | serves `dist/` locally, to try the installable/offline version |
+| `npm run preview` | serves `dist/` locally |
 | `npm run lint` · `npm run typecheck` · `npm run test` | the checks that must pass before every commit |
 | `npm run format` | Prettier |
 | `npm run cap:sync` | builds the site and copies it into the Android and iOS projects |
-| `npm run check:offline` | real Chrome: offline start and update without data loss (after `npm run build`) |
-| `npm run check:headers` | real Chrome: the hosting headers (incl. Content-Security-Policy) do not break the built app |
-| `npm run check:a11y` | real Chrome: axe-core accessibility rules on 12 screens (with `npm run dev` running) |
-
-Service workers need `https` or `localhost`, so test offline/installing with `npm run preview` or a hosted
-copy, not by opening `dist/index.html` from the disk.
+| `npm run check:offline` | real Chrome: offline start, self-update and no data loss |
+| `npm run check:headers` | real Chrome: the hosting headers (incl. CSP) do not break the built app |
+| `npm run check:a11y` | real Chrome: axe-core rules (with a dev server running, accounts switched off) |
 
 ## Stack
 
 TypeScript (strict), React 19, Vite 8, `vite-plugin-pwa` (Workbox), IndexedDB through Dexie, React Router (hash
-routing, so any static host works), Vitest + Testing Library. No state library, no UI kit, no chart library.
+routing, so any static host works), Supabase (Postgres and Auth), Vitest + Testing Library, Capacitor for the
+phone apps. No state library, no UI kit, no chart library.
 
-## How the code is organised
+## How it works
 
 ```
-src/core    pure logic, no React, no browser APIs: answer checking, scheduler, Learn engine, quiz,
-            import/export, statistics (fully unit-tested)
-src/db      Dexie schema and repository (the only code that talks to storage)
+src/core    pure logic, no React or browser APIs: answer checking, scheduler, Learn engine, quiz, garden,
+            sync merge rules, shared decks, statistics (unit-tested)
+src/db      Dexie schema and repository (the only code that talks to local storage)
+src/sync    account service and sync loop (Supabase is behind an interface; tests use a fake)
 src/i18n    translations (uk, en) and plural rules
-src/ui      screens, components, study sessions, PWA state
+src/ui      screens, components, study sessions, PWA and account state
+supabase    SQL migrations: tables, row level security, triggers, indexes
 scripts     catalog building from open data, icon generation, real-browser checks
-public      icons, manifest assets, the deck catalog (static JSON files)
-docs        ARCHITECTURE, DESIGN, DATA_SOURCES, HOW_IT_WORKS, IPHONE_TEST
+public      icons and the deck catalog (static JSON files)
 ```
 
-Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the details (layers, algorithms, offline strategy,
-storage and migrations). Documents for the project owner ([JOURNAL.md](JOURNAL.md),
-[docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md), [docs/IPHONE_TEST.md](docs/IPHONE_TEST.md)) are in Ukrainian.
+- **Sync** is offline-first: every record knows when it changed, deletions leave tombstones, and the newer
+  change wins on both the client and the server.
+- **Security** is in the database: row level security (everyone reads shared decks, only the author writes
+  them, your synced records are yours alone), column privileges and triggers for the like counter.
+- **Community search** uses a Postgres full-text index; pages are keyset-based (after the last row), not
+  `OFFSET`.
+
+Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Owner's documents ([JOURNAL.md](JOURNAL.md),
+[docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md), [docs/SUPABASE_SETUP.md](docs/SUPABASE_SETUP.md)) are in
+Ukrainian.
 
 ## What was verified, and what was not
 
-Verified (commands and results are in [JOURNAL.md](JOURNAL.md)):
+Verified on 2026-12-05 (commands and results are in [JOURNAL.md](JOURNAL.md)):
 
-- `npm run lint`, `npm run typecheck`, `npm run test` (281 tests: logic, storage, screens, whole study
-  sessions on an in-memory IndexedDB), `npm run build`; `npm audit` reports 0 vulnerabilities.
-- In headless **Chrome on Windows**, on the production build: the app starts with the server switched off;
-  a catalog page opened earlier is still listed offline; a new version waits for the user and applying it
-  keeps the decks; the hosting headers, including a strict Content-Security-Policy, do not break anything.
-- axe-core: 0 violations on 12 screens at 390 and 820 px. Lighthouse 13.5 (mobile emulation, local build,
-  home screen): Performance 98, Accessibility 100, Best Practices 100, SEO 100. These are lab numbers on a
-  simulated slow phone, not measurements on a real device.
+- `npm run lint`, `npm run typecheck`, `npm run test` (596 tests: logic, storage, sync, screens, whole study
+  sessions) and `npm run build`, locally and in GitHub Actions.
+- In headless Chrome: the built app starts offline, applies a new version by itself and keeps the decks; the
+  hosting headers, including a strict Content-Security-Policy, do not break it.
+- axe-core: no violations on 13 screens at 390 and 820 px (with accounts off). On the newer screens it found two
+  minor label issues, not fixed yet: the like button in the community and the card on the sign-in page.
+- The database rules were checked with a rolled-back SQL script acting as two users.
+- `npm audit` reports 2 high-severity advisories in `react-router` (server rendering and a deserialiser the app
+  does not use); not upgraded yet.
 
-**Not verified** (be sceptical until it is): iPhone and Safari (installing, offline, speech, storage), real
-Android devices, Firefox, screen readers, speech with a real Ukrainian voice, behaviour after months of real
-use. A step-by-step iPhone check is in [docs/IPHONE_TEST.md](docs/IPHONE_TEST.md).
+**Not verified** (be sceptical until it is): iPhone and Safari, real Android devices, Firefox, screen readers,
+speech with a real Ukrainian voice, Google and GitHub sign-in, publishing and liking decks with a real account
+in the hosted app, and months of real use. Lighthouse numbers taken before accounts were added are not repeated.
 
 ## Phone apps (Android, iPhone)
 
-The same code is also packaged as native apps with [Capacitor](https://capacitorjs.com) (`android/`, `ios/`):
+The same code is packaged with [Capacitor](https://capacitorjs.com) (`android/`, `ios/`):
 
-- **Android:** run the "Build Android app" GitHub Actions workflow by hand and download the `.apk`; no Java or
-  Android SDK is needed on your PC. It is a debug build for the owner and friends, not a store release.
-- **iPhone:** the project exists but needs a Mac with Xcode and a paid Apple Developer account to build and
-  install; it has **never been built** (no Mac available). Use the PWA on iPhone meanwhile.
-- In the apps, files are saved through the system share sheet and speech uses the phone's engine.
+- **Android:** run the "Build Android app" GitHub Actions workflow by hand and download the `.apk`. It is a
+  debug build for the owner and friends, not a store release. Sign-in there is by email only.
+- **iPhone:** the project exists but needs a Mac with Xcode and a paid Apple Developer account; it has never
+  been built. Use the PWA meanwhile.
 
-Details, limits and install steps: [docs/NATIVE_APPS.md](docs/NATIVE_APPS.md) (Ukrainian). **Not verified on a
-real phone yet.**
+Details: [docs/NATIVE_APPS.md](docs/NATIVE_APPS.md) (Ukrainian). Not verified on a real phone.
 
 ## Limits
 
-- **No sync between devices** and no accounts; use the backup file to move data. (Planned, not started.)
-- **No notifications** while the app is closed: that needs a server. Where the system allows it, the app
-  icon shows the number of due reviews as of the last time the app ran.
-- If the browser's site data is cleared, the decks are gone. The app asks the browser to keep them and shows
-  whether it agreed; backups are still the real protection.
-- An unfinished Learn or Quiz session is lost if the tab is closed (the browser asks first).
-- The catalog needs the network to add a deck; added decks work offline.
+- Sync times come from each device's clock; a very wrong clock can let an older change win.
+- The backend runs on Supabase's free plan: it sleeps after a week without use, and the built-in mail sends
+  only a few confirmation letters per hour.
+- No notifications while the app is closed.
+- Clearing the browser's site data removes local decks; what was synced comes back after signing in.
 
 ## Content and licences
 
 - **Code:** MIT, see [LICENSE](LICENSE).
 - **Example sentences** in the catalog come from [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR). Each deck has a
   file listing the authors of its sentences, and the app has a "Sources and licences" page. The project is
-  non-commercial; the terms for any commercial use have not been confirmed
+  non-commercial; terms for commercial use have not been confirmed
   ([docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)).
 - **Word translations in the catalog were written by an AI assistant and have not been checked by a human.**
-  Those cards are marked `reviewed: false` and shown as "Not checked" in the app. Tatoeba sentences are
-  contributed by volunteers and vary in quality.
+  Those cards are marked `reviewed: false` and shown as "Not checked" in the app.
 - No third-party dictionaries, other apps' decks or scraped content are included.
 
-## Publishing
+## Hosting
 
-Nothing is published by this repository on its own. Hosting configuration is prepared (`public/_headers`,
-a manual GitHub Pages workflow) and explained in [docs/IPHONE_TEST.md](docs/IPHONE_TEST.md).
+The site is published to GitHub Pages on every push to `main` (`.github/workflows/deploy-pages.yml`); the
+database changes in `supabase/migrations/` are applied by hand
+([docs/SUPABASE_SETUP.md](docs/SUPABASE_SETUP.md)).

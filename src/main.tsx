@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
+import type { AccountClient } from './sync/account';
 import { applyTheme, rememberedTheme } from './ui/theme';
 import './styles/tokens.css';
 import './styles/base.css';
@@ -22,8 +23,17 @@ if (import.meta.env.DEV && new URLSearchParams(location.search).has('seed')) {
   await seedDemoData(getDb());
 }
 
+// A lived-in app with a pretend account, for the README screenshots: `?demo` (signed in) or
+// `?demo=out` (the sign-in page). Removed from builds, like the seed above.
+let demoAccount: AccountClient | undefined;
+const demo = import.meta.env.DEV ? new URLSearchParams(location.search).get('demo') : null;
+if (import.meta.env.DEV && demo !== null) {
+  const [{ setupDemo }, { getDb }] = await Promise.all([import('./dev/demo'), import('./db/db')]);
+  demoAccount = await setupDemo(getDb(), demo !== 'out');
+}
+
 createRoot(root).render(
   <StrictMode>
-    <App />
+    <App account={demoAccount} />
   </StrictMode>,
 );
