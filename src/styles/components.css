@@ -12,7 +12,7 @@
   margin: 0 auto;
   /* the top inset keeps content below the status bar / notch when the app runs full screen */
   padding: calc(var(--space-4) + env(safe-area-inset-top)) var(--space-4)
-    calc(var(--nav-height) + var(--space-6) + var(--nav-safe));
+    calc(var(--nav-height) + var(--nav-gap) + var(--space-6));
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
@@ -128,22 +128,38 @@
   box-shadow: var(--shadow-1);
 }
 
-/* ---------- Navigation: a bar docked to the bottom on phones, a side panel on big screens ---------- */
-/* The bar reaches the very bottom edge, so no page content shows below it. On an iPhone it grows by
-   --nav-safe (most of the home indicator strip); the tabs sit just above the indicator. */
+/* ---------- Navigation: a floating glass pill on phones, a side panel on big screens ---------- */
 .nav {
+  position: fixed;
+  left: var(--space-3);
+  right: var(--space-3);
+  bottom: var(--nav-gap);
+  max-width: calc(var(--content-width) - 2 * var(--space-4));
+  height: var(--nav-height);
+  margin-inline: auto;
+  padding: 5px;
+  background: var(--glass);
+  backdrop-filter: blur(18px) saturate(1.5);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  box-shadow:
+    var(--shadow-float),
+    inset 0 1px 0 var(--glass-rim);
+  z-index: 10;
+}
+
+/* Under and around the floating bar the page fades into its background, so the words scrolling
+   underneath do not show through in the gap below the bar. */
+.app--shell::after {
+  content: '';
   position: fixed;
   left: 0;
   right: 0;
   bottom: 0;
-  height: calc(var(--nav-height) + var(--nav-safe));
-  padding: var(--space-1) var(--space-2) calc(var(--space-1) + var(--nav-safe));
-  background: var(--glass);
-  backdrop-filter: blur(16px) saturate(1.4);
-  border-top: 1px solid var(--color-border);
-  border-radius: 22px 22px 0 0;
-  box-shadow: var(--shadow-float);
-  z-index: 10;
+  height: calc(var(--nav-height) + var(--nav-gap) + var(--space-5));
+  background: linear-gradient(180deg, transparent, var(--color-page) 55%);
+  pointer-events: none;
+  z-index: 9;
 }
 
 .nav__brand {
@@ -152,10 +168,8 @@
 
 .nav__inner {
   height: 100%;
-  max-width: calc(var(--content-width) - 2 * var(--space-4));
-  margin-inline: auto;
   display: flex;
-  gap: var(--space-1);
+  gap: 2px;
 }
 
 /* every tab gets the same width, whatever the length of its label */
@@ -167,8 +181,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1px;
-  border-radius: 18px;
+  gap: 2px;
+  border-radius: 999px; /* the active tab is a pill inside the pill */
   color: var(--color-text-muted);
   text-decoration: none;
   font-size: 0.71875rem;
@@ -233,6 +247,10 @@
 @media (min-width: 960px) {
   .app--shell {
     padding-left: var(--sidebar-width);
+  }
+
+  .app--shell::after {
+    display: none;
   }
 
   .app--shell .app__main {
@@ -956,7 +974,7 @@ textarea.input {
   position: fixed;
   left: var(--space-4);
   right: var(--space-4);
-  bottom: calc(var(--nav-height) + var(--nav-safe) + var(--space-5));
+  bottom: calc(var(--nav-height) + var(--nav-gap) + var(--space-4));
   max-width: calc(var(--content-width) - 2 * var(--space-4));
   margin-inline: auto;
   z-index: 20;
