@@ -34,8 +34,6 @@ export interface PwaState {
   needsIosInstructions: boolean;
   /** Running as an installed app already. */
   installed: boolean;
-  /** `true` when the browser promised not to evict the data, `false` when it may, `null` unknown. */
-  storagePersistent: boolean | null;
   /** Activates the new version and reloads (once); AutoUpdate calls it at a quiet moment. */
   applyUpdate(): void;
   dismissOfflineReady(): void;
@@ -51,7 +49,6 @@ export const INERT_PWA: PwaState = {
   canInstall: false,
   needsIosInstructions: false,
   installed: false,
-  storagePersistent: null,
   applyUpdate: () => undefined,
   dismissOfflineReady: () => undefined,
   install: async () => undefined,
@@ -92,7 +89,6 @@ export function PwaProvider({ children }: { children: ReactNode }) {
   );
   const [installEvent, setInstallEvent] = useState<InstallPromptEvent | null>(null);
   const [installed, setInstalled] = useState(() => isNativeApp() || isStandalone());
-  const [storagePersistent, setStoragePersistent] = useState<boolean | null>(null);
   const updateSW = useRef<(reload?: boolean) => Promise<void>>(async () => undefined);
   const applying = useRef(false);
 
@@ -134,19 +130,14 @@ export function PwaProvider({ children }: { children: ReactNode }) {
   }, []);
 
   // Ask the browser not to evict the database when storage is low. Some browsers grant this
-  // silently, some only for installed apps, some ask the user; the answer is shown in Settings.
+  // silently, some only for installed apps, some ask the user. Synced data comes back after signing in anyway.
   useEffect(() => {
     const storage = navigator.storage;
     if (isNativeApp() || !storage?.persist) return;
-    let cancelled = false;
     storage
       .persisted()
       .then((already) => (already ? true : storage.persist()))
-      .then((granted) => !cancelled && setStoragePersistent(granted))
       .catch(() => undefined);
-    return () => {
-      cancelled = true;
-    };
   }, []);
 
   const install = useCallback(async () => {
@@ -172,7 +163,6 @@ export function PwaProvider({ children }: { children: ReactNode }) {
         !installed &&
         isIosDevice(navigator.userAgent, navigator.platform, navigator.maxTouchPoints),
       installed,
-      storagePersistent,
       applyUpdate: () => {
         if (applying.current) return;
         applying.current = true;
@@ -190,7 +180,6 @@ export function PwaProvider({ children }: { children: ReactNode }) {
       offlineUnavailable,
       installEvent,
       installed,
-      storagePersistent,
       install,
     ],
   );

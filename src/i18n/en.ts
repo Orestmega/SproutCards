@@ -139,10 +139,7 @@ export const en = {
   'settings.diacritics': 'Ignore accents when checking answers',
   'settings.diacriticsHint': 'With this on, "cafe" is accepted for "café".',
   'settings.speech': 'Read words aloud',
-  'settings.data': 'Your data',
-  'settings.dataText':
-    'Everything is stored on this device only. Clearing the browser data deletes your decks, so make a backup now and then.',
-  'settings.backup': 'Backup and import',
+  'settings.about': 'About',
 
   'notFound.title': 'Page not found',
   'notFound.text': 'This page or deck does not exist (maybe it was deleted).',
@@ -312,9 +309,6 @@ export const en = {
   'settings.app.offlineOff':
     'Offline mode is not active yet. It turns on after the app has fully loaded once over a secure (https) connection. Then reload the page.',
   'settings.app.offlineUnavailable': 'This browser cannot run the app offline.',
-  'settings.app.storageOk': 'Your browser has promised to keep your data.',
-  'settings.app.storageRisk':
-    'The browser may delete your data if the device runs low on space. Make backups.',
   'settings.app.reminders':
     'Reminders: a web app cannot send notifications while it is closed. Where the system allows it, the app icon shows how many reviews were due when you last opened SproutCards.',
   'stats.title': 'Progress',
