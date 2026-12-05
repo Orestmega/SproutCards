@@ -174,8 +174,12 @@ describe('shared decks', () => {
     await user.click(
       await screen.findByRole('button', { name: 'Add to my decks' }, { timeout: 10000 }),
     );
+    // the copy opens. Wait for something only the own deck page has: the title "Kitchen" and the
+    // words are on the shared deck page too, so a query could find them there a moment before that
+    // page is replaced, and the element would no longer be in the document (a flaky failure on CI).
+    await waitFor(() => expect(window.location.hash).toMatch(/^#\/decks\//), { timeout: 10000 });
     expect(
-      await screen.findByRole('heading', { name: 'Kitchen', level: 1 }, { timeout: 10000 }),
+      await screen.findByRole('button', { name: 'Share the deck' }, { timeout: 10000 }),
     ).toBeInTheDocument();
     const [deck] = await createRepo(db).listDecks();
     expect(deck?.source).toBe(`community:${id}`);
