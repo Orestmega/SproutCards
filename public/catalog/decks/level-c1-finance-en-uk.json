@@ -1,0 +1,264 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-finance-en-uk",
+  "name": "C1 · Finance and investment",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Money markets and investing.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-finance-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-finance-en-uk-1",
+   "term": "asset",
+   "translations": [
+    "актив"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-2",
+   "term": "liability",
+   "translations": [
+    "зобов'язання",
+    "відповідальність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-3",
+   "term": "portfolio",
+   "translations": [
+    "портфель (інвестиційний)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-4",
+   "term": "dividend",
+   "translations": [
+    "дивіденд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-5",
+   "term": "equity",
+   "translations": [
+    "власний капітал",
+    "акції"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-6",
+   "term": "bond market",
+   "translations": [
+    "ринок облігацій"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-7",
+   "term": "yield",
+   "translations": [
+    "дохідність",
+    "приносити"
+   ],
+   "examples": [
+    {
+     "text": "Nice flowers don't yield good fruits.",
+     "translation": "Гарні квітки не дають добрих плодів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-8",
+   "term": "volatility",
+   "translations": [
+    "волатильність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-9",
+   "term": "hedge",
+   "translations": [
+    "хеджувати",
+    "захист"
+   ],
+   "examples": [
+    {
+     "text": "He jumped over the hedge.",
+     "translation": "Він перестрибнув через паркан."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-10",
+   "term": "speculate",
+   "translations": [
+    "спекулювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-11",
+   "term": "bankruptcy",
+   "translations": [
+    "банкрутство"
+   ],
+   "examples": [
+    {
+     "text": "Under the circumstances, bankruptcy is inevitable.",
+     "translation": "В цих умовах банкрутство невідворотньо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-12",
+   "term": "liquidity",
+   "translations": [
+    "ліквідність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-13",
+   "term": "collateral",
+   "translations": [
+    "застава"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-14",
+   "term": "creditor",
+   "translations": [
+    "кредитор"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-15",
+   "term": "debtor",
+   "translations": [
+    "боржник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-16",
+   "term": "capital",
+   "translations": [
+    "капітал"
+   ],
+   "examples": [
+    {
+     "text": "They visited the capital.",
+     "translation": "Вони побували у столиці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-17",
+   "term": "fiscal",
+   "translations": [
+    "фіскальний",
+    "бюджетний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-18",
+   "term": "monetary",
+   "translations": [
+    "грошовий",
+    "монетарний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-19",
+   "term": "audit",
+   "translations": [
+    "аудит",
+    "перевіряти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-20",
+   "term": "valuation",
+   "translations": [
+    "оцінка вартості"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-21",
+   "term": "diversify",
+   "translations": [
+    "диверсифікувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-finance-en-uk-22",
+   "term": "return on investment",
+   "translations": [
+    "рентабельність інвестицій"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

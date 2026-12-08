@@ -1,0 +1,269 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-urban-en-uk",
+  "name": "B2 · City life",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "The good and bad sides of cities.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-urban-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-urban-en-uk-1",
+   "term": "urban",
+   "translations": [
+    "міський"
+   ],
+   "examples": [
+    {
+     "text": "That's just an urban legend.",
+     "translation": "Це лише міська легенда."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-2",
+   "term": "rural",
+   "translations": [
+    "сільський"
+   ],
+   "examples": [
+    {
+     "text": "Why are people leaving rural areas?",
+     "translation": "Чому люди залишають сільську місцевість?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-3",
+   "term": "inhabitant",
+   "translations": [
+    "мешканець"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-4",
+   "term": "resident",
+   "translations": [
+    "житель"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-5",
+   "term": "commuting",
+   "translations": [
+    "щоденні поїздки на роботу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-6",
+   "term": "congestion",
+   "translations": [
+    "затори",
+    "перевантаженість"
+   ],
+   "examples": [
+    {
+     "text": "Our delay was due to traffic congestion.",
+     "translation": "Наша затримка була викликана дорожною пробкою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-7",
+   "term": "public transport",
+   "translations": [
+    "громадський транспорт"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-8",
+   "term": "infrastructure",
+   "translations": [
+    "інфраструктура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-9",
+   "term": "amenities",
+   "translations": [
+    "зручності",
+    "інфраструктура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-10",
+   "term": "nightlife",
+   "translations": [
+    "нічне життя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-11",
+   "term": "crowded",
+   "translations": [
+    "людний"
+   ],
+   "examples": [
+    {
+     "text": "The train was crowded.",
+     "translation": "Потяг був переповнений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-12",
+   "term": "noise pollution",
+   "translations": [
+    "шумове забруднення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-13",
+   "term": "high-rise",
+   "translations": [
+    "багатоповерховий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-14",
+   "term": "outskirts",
+   "translations": [
+    "околиці"
+   ],
+   "examples": [
+    {
+     "text": "The church sits on the outskirts of town.",
+     "translation": "Церква знаходиться на краю містечка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-15",
+   "term": "slum",
+   "translations": [
+    "нетрі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-16",
+   "term": "council",
+   "translations": [
+    "міська рада"
+   ],
+   "examples": [
+    {
+     "text": "You should run for city council.",
+     "translation": "Тобі слід балотуватися до міської ради."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-17",
+   "term": "pedestrian zone",
+   "translations": [
+    "пішохідна зона"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-18",
+   "term": "cycle lane",
+   "translations": [
+    "велодоріжка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-19",
+   "term": "vibrant",
+   "translations": [
+    "жвавий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-20",
+   "term": "anonymity",
+   "translations": [
+    "анонімність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-21",
+   "term": "cost of housing",
+   "translations": [
+    "вартість житла"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-urban-en-uk-22",
+   "term": "gentrification",
+   "translations": [
+    "джентрифікація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

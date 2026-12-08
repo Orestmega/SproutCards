@@ -1,0 +1,238 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-idioms-en-uk",
+  "name": "C1 · Advanced idioms",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Idioms that sound natural.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-idioms-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-idioms-en-uk-1",
+   "term": "a double-edged sword",
+   "translations": [
+    "палиця з двома кінцями"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-2",
+   "term": "add insult to injury",
+   "translations": [
+    "ще більше нашкодити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-3",
+   "term": "at the drop of a hat",
+   "translations": [
+    "без вагань",
+    "одразу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-4",
+   "term": "barking up the wrong tree",
+   "translations": [
+    "шукати не там"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-5",
+   "term": "bury the hatchet",
+   "translations": [
+    "помиритися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-6",
+   "term": "come full circle",
+   "translations": [
+    "повернутися до початку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-7",
+   "term": "cross that bridge when you come to it",
+   "translations": [
+    "вирішувати проблеми, коли вони постануть"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-8",
+   "term": "get a taste of your own medicine",
+   "translations": [
+    "отримати те саме, що робиш іншим"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-9",
+   "term": "go down in flames",
+   "translations": [
+    "зазнати гучного провалу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-10",
+   "term": "in the nick of time",
+   "translations": [
+    "в останню мить"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-11",
+   "term": "keep at arm's length",
+   "translations": [
+    "тримати на відстані"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-12",
+   "term": "leave no stone unturned",
+   "translations": [
+    "зробити все можливе"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-13",
+   "term": "let sleeping dogs lie",
+   "translations": [
+    "не ворушити минуле"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-14",
+   "term": "move the goalposts",
+   "translations": [
+    "змінювати правила по ходу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-15",
+   "term": "not see the wood for the trees",
+   "translations": [
+    "за деревами не бачити лісу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-16",
+   "term": "read between the lines",
+   "translations": [
+    "читати між рядками"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-17",
+   "term": "steal the show",
+   "translations": [
+    "привернути всю увагу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-18",
+   "term": "the tip of the iceberg",
+   "translations": [
+    "верхівка айсберга"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-19",
+   "term": "turn a blind eye",
+   "translations": [
+    "заплющувати очі на"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-20",
+   "term": "a storm in a teacup",
+   "translations": [
+    "буря в склянці води"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-21",
+   "term": "the elephant in the room",
+   "translations": [
+    "очевидна проблема, про яку мовчать"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-idioms-en-uk-22",
+   "term": "on thin ice",
+   "translations": [
+    "у ризикованому становищі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

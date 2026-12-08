@@ -1,0 +1,259 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-governance-en-uk",
+  "name": "C1 · Government and policy",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "How countries are run.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-governance-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-governance-en-uk-1",
+   "term": "legislation",
+   "translations": [
+    "законодавство"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-2",
+   "term": "legislature",
+   "translations": [
+    "законодавча влада"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-3",
+   "term": "constitution",
+   "translations": [
+    "конституція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-4",
+   "term": "amendment",
+   "translations": [
+    "поправка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-5",
+   "term": "referendum",
+   "translations": [
+    "референдум"
+   ],
+   "examples": [
+    {
+     "text": "Greece cancels the referendum.",
+     "translation": "Греція скасовує референдум."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-6",
+   "term": "coalition",
+   "translations": [
+    "коаліція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-7",
+   "term": "bureaucracy",
+   "translations": [
+    "бюрократія"
+   ],
+   "examples": [
+    {
+     "text": "I hate bureaucracy.",
+     "translation": "Ненавиджу бюрократію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-8",
+   "term": "accountability",
+   "translations": [
+    "підзвітність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-9",
+   "term": "transparency",
+   "translations": [
+    "прозорість"
+   ],
+   "examples": [
+    {
+     "text": "They lack transparency.",
+     "translation": "Їм бракує прозорості."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-10",
+   "term": "corruption",
+   "translations": [
+    "корупція"
+   ],
+   "examples": [
+    {
+     "text": "In my country, politics is synonymous with corruption.",
+     "translation": "У моїй країні політика є синонімом корупції."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-11",
+   "term": "sovereignty",
+   "translations": [
+    "суверенітет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-12",
+   "term": "regime",
+   "translations": [
+    "режим"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-13",
+   "term": "authoritarian",
+   "translations": [
+    "авторитарний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-14",
+   "term": "ballot",
+   "translations": [
+    "бюлетень",
+    "голосування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-15",
+   "term": "constituency",
+   "translations": [
+    "виборчий округ"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-16",
+   "term": "public spending",
+   "translations": [
+    "державні витрати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-17",
+   "term": "austerity",
+   "translations": [
+    "жорстка економія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-18",
+   "term": "subsidy",
+   "translations": [
+    "субсидія"
+   ],
+   "examples": [
+    {
+     "text": "She turned down the subsidy that I offered.",
+     "translation": "Вона відмовилася від грошової допомоги, яку я запропонувала."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-19",
+   "term": "lobby",
+   "translations": [
+    "лобіювати",
+    "лобі"
+   ],
+   "examples": [
+    {
+     "text": "The lobby was empty.",
+     "translation": "Коридор був пустий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-20",
+   "term": "veto",
+   "translations": [
+    "вето"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-governance-en-uk-21",
+   "term": "enact",
+   "translations": [
+    "ухвалювати (закон)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

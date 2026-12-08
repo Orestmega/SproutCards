@@ -1,0 +1,259 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-negotiating-en-uk",
+  "name": "C1 · Negotiating",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Reaching a deal.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-negotiating-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-negotiating-en-uk-1",
+   "term": "leverage",
+   "translations": [
+    "важіль впливу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-2",
+   "term": "bargaining",
+   "translations": [
+    "торг"
+   ],
+   "examples": [
+    {
+     "text": "I like bargaining.",
+     "translation": "Я люблю торгуватися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-3",
+   "term": "concede",
+   "translations": [
+    "поступитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-4",
+   "term": "mediator",
+   "translations": [
+    "посередник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-5",
+   "term": "mediation",
+   "translations": [
+    "посередництво"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-6",
+   "term": "ultimatum",
+   "translations": [
+    "ультиматум"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-7",
+   "term": "stalemate",
+   "translations": [
+    "безвихідь"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-8",
+   "term": "breakthrough in talks",
+   "translations": [
+    "прорив у переговорах"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-9",
+   "term": "non-negotiable",
+   "translations": [
+    "що не обговорюється"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-10",
+   "term": "flexible approach",
+   "translations": [
+    "гнучкий підхід"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-11",
+   "term": "win-win",
+   "translations": [
+    "вигідний обом"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-12",
+   "term": "bottom line",
+   "translations": [
+    "кінцевий результат",
+    "межа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-13",
+   "term": "make an offer",
+   "translations": [
+    "зробити пропозицію"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-14",
+   "term": "reject",
+   "translations": [
+    "відхиляти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-15",
+   "term": "accept",
+   "translations": [
+    "приймати"
+   ],
+   "examples": [
+    {
+     "text": "I don't accept it.",
+     "translation": "Я не приймаю цього."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-16",
+   "term": "commit to",
+   "translations": [
+    "зобов'язатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-17",
+   "term": "reconsider",
+   "translations": [
+    "переглянути"
+   ],
+   "examples": [
+    {
+     "text": "I hope you'll reconsider.",
+     "translation": "Сподіваюсь, що ти роздумаєшся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-18",
+   "term": "persuasion",
+   "translations": [
+    "переконання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-19",
+   "term": "assertive",
+   "translations": [
+    "наполегливий",
+    "впевнений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-20",
+   "term": "diplomatic",
+   "translations": [
+    "дипломатичний"
+   ],
+   "examples": [
+    {
+     "text": "You're diplomatic.",
+     "translation": "Ти дипломатичний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-21",
+   "term": "goodwill",
+   "translations": [
+    "добра воля"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-negotiating-en-uk-22",
+   "term": "reach a settlement",
+   "translations": [
+    "досягти врегулювання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

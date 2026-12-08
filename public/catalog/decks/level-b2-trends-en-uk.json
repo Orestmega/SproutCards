@@ -1,0 +1,299 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-trends-en-uk",
+  "name": "B2 · Describing trends",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Talking about graphs and change.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-trends-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-trends-en-uk-1",
+   "term": "rise",
+   "translations": [
+    "зростання",
+    "зростати"
+   ],
+   "examples": [
+    {
+     "text": "Yeast makes dough rise.",
+     "translation": "Дріджі піднімають тісто."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-2",
+   "term": "fall sharply",
+   "translations": [
+    "різко впасти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-3",
+   "term": "drop",
+   "translations": [
+    "падіння",
+    "падати"
+   ],
+   "examples": [
+    {
+     "text": "If I have time, I'll drop in.",
+     "translation": "Якщо у мене буде час, я зайду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-4",
+   "term": "go up",
+   "translations": [
+    "підніматися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-5",
+   "term": "go down",
+   "translations": [
+    "знижуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-6",
+   "term": "fluctuate",
+   "translations": [
+    "коливатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-7",
+   "term": "remain stable",
+   "translations": [
+    "залишатися стабільним"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-8",
+   "term": "peak",
+   "translations": [
+    "пік",
+    "досягти піку"
+   ],
+   "examples": [
+    {
+     "text": "We've reached the peak.",
+     "translation": "Ми досягли вершини."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-9",
+   "term": "steady",
+   "translations": [
+    "стабільний",
+    "рівномірний"
+   ],
+   "examples": [
+    {
+     "text": "This table isn't steady.",
+     "translation": "Цей стіл хитається."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-10",
+   "term": "gradual",
+   "translations": [
+    "поступовий"
+   ],
+   "examples": [
+    {
+     "text": "It's a gradual thing.",
+     "translation": "Це поступово."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-11",
+   "term": "dramatic",
+   "translations": [
+    "різкий",
+    "драматичний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-12",
+   "term": "slight",
+   "translations": [
+    "незначний"
+   ],
+   "examples": [
+    {
+     "text": "I have a slight fever.",
+     "translation": "У мене невелика температура."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-13",
+   "term": "considerable",
+   "translations": [
+    "значний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-14",
+   "term": "rapid",
+   "translations": [
+    "швидкий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-15",
+   "term": "trend",
+   "translations": [
+    "тенденція"
+   ],
+   "examples": [
+    {
+     "text": "This is a new trend.",
+     "translation": "Це нова тенденція."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-16",
+   "term": "figure",
+   "translations": [
+    "цифра",
+    "показник"
+   ],
+   "examples": [
+    {
+     "text": "I'll figure it out.",
+     "translation": "Я розберуся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-17",
+   "term": "percentage",
+   "translations": [
+    "відсоток"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-18",
+   "term": "proportion",
+   "translations": [
+    "частка",
+    "пропорція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-19",
+   "term": "average",
+   "translations": [
+    "середній"
+   ],
+   "examples": [
+    {
+     "text": "You're average students.",
+     "translation": "Ви середньостатистичні студенти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-20",
+   "term": "graph",
+   "translations": [
+    "графік"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-21",
+   "term": "chart",
+   "translations": [
+    "діаграма"
+   ],
+   "examples": [
+    {
+     "text": "What's this chart?",
+     "translation": "Що це за графік?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-trends-en-uk-22",
+   "term": "double",
+   "translations": [
+    "подвоїтися"
+   ],
+   "examples": [
+    {
+     "text": "I'll double check.",
+     "translation": "Я переперевірю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,301 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-connectors-en-uk",
+  "name": "B1 · Linking words",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Joining ideas in speaking and writing.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-connectors-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-connectors-en-uk-1",
+   "term": "however",
+   "translations": [
+    "однак"
+   ],
+   "examples": [
+    {
+     "text": "However, I could be mistaken.",
+     "translation": "Проте, я можу помилятися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-2",
+   "term": "although",
+   "translations": [
+    "хоча"
+   ],
+   "examples": [
+    {
+     "text": "Although the alarm rang, I failed to wake up.",
+     "translation": "Хоча задзвонив будильник, я не прокинувся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-3",
+   "term": "because of",
+   "translations": [
+    "через (причина)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-4",
+   "term": "therefore",
+   "translations": [
+    "тому"
+   ],
+   "examples": [
+    {
+     "text": "I think therefore I am.",
+     "translation": "Я мислю, отже, я існую."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-5",
+   "term": "instead",
+   "translations": [
+    "натомість"
+   ],
+   "examples": [
+    {
+     "text": "I want time instead of money.",
+     "translation": "Мені потрібний час, а не гроші."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-6",
+   "term": "instead of",
+   "translations": [
+    "замість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-7",
+   "term": "besides",
+   "translations": [
+    "крім того"
+   ],
+   "examples": [
+    {
+     "text": "He has no friends besides me.",
+     "translation": "У нього немає друзів, окрім мене."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-8",
+   "term": "unless",
+   "translations": [
+    "якщо не"
+   ],
+   "examples": [
+    {
+     "text": "I won't go unless I have to.",
+     "translation": "Я не піду, хіба що буду змушений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-9",
+   "term": "while",
+   "translations": [
+    "поки",
+    "тоді як"
+   ],
+   "examples": [
+    {
+     "text": "It's been a while.",
+     "translation": "Давно не бачилися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-10",
+   "term": "as soon as",
+   "translations": [
+    "щойно"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-11",
+   "term": "as long as",
+   "translations": [
+    "за умови що",
+    "поки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-12",
+   "term": "in case",
+   "translations": [
+    "на випадок якщо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-13",
+   "term": "so that",
+   "translations": [
+    "щоб"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-14",
+   "term": "even though",
+   "translations": [
+    "навіть якщо",
+    "хоча"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-15",
+   "term": "despite",
+   "translations": [
+    "незважаючи на"
+   ],
+   "examples": [
+    {
+     "text": "I love him despite his faults.",
+     "translation": "Я кохаю його, незважаючи на його недоліки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-16",
+   "term": "on the other hand",
+   "translations": [
+    "з іншого боку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-17",
+   "term": "for example",
+   "translations": [
+    "наприклад"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-18",
+   "term": "in addition",
+   "translations": [
+    "крім того"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-19",
+   "term": "finally",
+   "translations": [
+    "нарешті",
+    "зрештою"
+   ],
+   "examples": [
+    {
+     "text": "I finally escaped.",
+     "translation": "Врешті-решт, я втік."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-20",
+   "term": "anyway",
+   "translations": [
+    "у будь-якому разі"
+   ],
+   "examples": [
+    {
+     "text": "I love you anyway.",
+     "translation": "Я тебе все одно кохаю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-21",
+   "term": "actually",
+   "translations": [
+    "насправді"
+   ],
+   "examples": [
+    {
+     "text": "I actually did it.",
+     "translation": "Я насправді це зробив."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-connectors-en-uk-22",
+   "term": "otherwise",
+   "translations": [
+    "інакше"
+   ],
+   "examples": [
+    {
+     "text": "I thought otherwise.",
+     "translation": "Я інакше думав."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

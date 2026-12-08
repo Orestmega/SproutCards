@@ -1,0 +1,323 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-conflict-en-uk",
+  "name": "B2 · Relationships and conflict",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Getting on and falling out.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-conflict-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-conflict-en-uk-1",
+   "term": "conflict",
+   "translations": [
+    "конфлікт"
+   ],
+   "examples": [
+    {
+     "text": "It is impossible to resolve the conflict.",
+     "translation": "Неможливо розв'язати конфлікт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-2",
+   "term": "fall out",
+   "translations": [
+    "посваритися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-3",
+   "term": "quarrel",
+   "translations": [
+    "сварка",
+    "сваритися"
+   ],
+   "examples": [
+    {
+     "text": "They fixed up a quarrel.",
+     "translation": "Вони влаштували сварку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-4",
+   "term": "reconcile",
+   "translations": [
+    "помиритися"
+   ],
+   "examples": [
+    {
+     "text": "My mother attempted to reconcile the couple.",
+     "translation": "Моя мама спробувала примирити пару."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-5",
+   "term": "compromise",
+   "translations": [
+    "компроміс"
+   ],
+   "examples": [
+    {
+     "text": "We had to compromise.",
+     "translation": "Ми були змушені піти на компроміс."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-6",
+   "term": "apology",
+   "translations": [
+    "вибачення"
+   ],
+   "examples": [
+    {
+     "text": "He made an apology.",
+     "translation": "Він вибачився."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-7",
+   "term": "forgive",
+   "translations": [
+    "прощати"
+   ],
+   "examples": [
+    {
+     "text": "Please forgive me.",
+     "translation": "Вибачте мене, будь ласка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-8",
+   "term": "blame",
+   "translations": [
+    "звинувачувати",
+    "провина"
+   ],
+   "examples": [
+    {
+     "text": "I don't blame you.",
+     "translation": "Я тебе не звинувачую."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-9",
+   "term": "criticise",
+   "translations": [
+    "критикувати"
+   ],
+   "examples": [
+    {
+     "text": "Sometimes critics don't know what they criticise.",
+     "translation": "Часом критики не знають, що критикують."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-10",
+   "term": "respect",
+   "translations": [
+    "повага",
+    "поважати"
+   ],
+   "examples": [
+    {
+     "text": "Respect your elders.",
+     "translation": "Поважай старших."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-11",
+   "term": "commitment",
+   "translations": [
+    "відданість",
+    "зобов'язання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-12",
+   "term": "betray",
+   "translations": [
+    "зраджувати"
+   ],
+   "examples": [
+    {
+     "text": "I won't betray you.",
+     "translation": "Я тобі не зраджу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-13",
+   "term": "jealousy",
+   "translations": [
+    "ревнощі",
+    "заздрість"
+   ],
+   "examples": [
+    {
+     "text": "Jealousy made him do that.",
+     "translation": "Він зробив це через ревнощі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-14",
+   "term": "tension",
+   "translations": [
+    "напруга"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-15",
+   "term": "resolve",
+   "translations": [
+    "вирішувати (конфлікт)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-16",
+   "term": "misunderstand",
+   "translations": [
+    "неправильно зрозуміти"
+   ],
+   "examples": [
+    {
+     "text": "You misunderstand me!",
+     "translation": "Ти неправильно мене зрозумів!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-17",
+   "term": "take sides",
+   "translations": [
+    "ставати на чийсь бік"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-18",
+   "term": "patience",
+   "translations": [
+    "терпіння"
+   ],
+   "examples": [
+    {
+     "text": "I lost my patience.",
+     "translation": "Я втратив терпіння."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-19",
+   "term": "bond",
+   "translations": [
+    "зв'язок",
+    "узи"
+   ],
+   "examples": [
+    {
+     "text": "What's a covalent bond?",
+     "translation": "Що таке ковалентний зв'язок?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-20",
+   "term": "breakup",
+   "translations": [
+    "розрив (стосунків)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-21",
+   "term": "relationship",
+   "translations": [
+    "стосунки"
+   ],
+   "examples": [
+    {
+     "text": "We have a good relationship.",
+     "translation": "У нас добрі стосунки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-conflict-en-uk-22",
+   "term": "mutual",
+   "translations": [
+    "взаємний"
+   ],
+   "examples": [
+    {
+     "text": "Our love is mutual.",
+     "translation": "Наше кохання взаємне."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

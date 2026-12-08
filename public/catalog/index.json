@@ -867,6 +867,1826 @@
    "file": "decks/level-a2-opposites-en-uk.json",
    "attribution": "attribution/level-a2-opposites-en-uk.tsv",
    "reviewed": false
+  },
+  {
+   "id": "level-b1-office-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · At the office",
+    "uk": "B1 · В офісі"
+   },
+   "description": {
+    "en": "Everyday work words.",
+    "uk": "Слова для щоденної роботи."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 13,
+   "file": "decks/level-b1-office-en-uk.json",
+   "attribution": "attribution/level-b1-office-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-banking-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Banks and payments",
+    "uk": "B1 · Банки й платежі"
+   },
+   "description": {
+    "en": "Accounts, cards and bills.",
+    "uk": "Рахунки, картки й рахунки до сплати."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 15,
+   "file": "decks/level-b1-banking-en-uk.json",
+   "attribution": "attribution/level-b1-banking-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-medicine-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Health and medicine",
+    "uk": "B1 · Здоров'я й медицина"
+   },
+   "description": {
+    "en": "Illness, treatment and staying well.",
+    "uk": "Хвороби, лікування і як бути здоровим."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 15,
+   "file": "decks/level-b1-medicine-en-uk.json",
+   "attribution": "attribution/level-b1-medicine-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-environment-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · The environment",
+    "uk": "B1 · Довкілля"
+   },
+   "description": {
+    "en": "Nature and how we protect it.",
+    "uk": "Природа і як її берегти."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 12,
+   "file": "decks/level-b1-environment-en-uk.json",
+   "attribution": "attribution/level-b1-environment-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-university-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · University",
+    "uk": "B1 · Університет"
+   },
+   "description": {
+    "en": "Studying after school.",
+    "uk": "Навчання після школи."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 14,
+   "file": "decks/level-b1-university-en-uk.json",
+   "attribution": "attribution/level-b1-university-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-news-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · News and media",
+    "uk": "B1 · Новини й медіа"
+   },
+   "description": {
+    "en": "Newspapers, TV and reports.",
+    "uk": "Газети, телебачення й репортажі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 11,
+   "file": "decks/level-b1-news-en-uk.json",
+   "attribution": "attribution/level-b1-news-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-social-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Internet and social media",
+    "uk": "B1 · Інтернет і соцмережі"
+   },
+   "description": {
+    "en": "Life online.",
+    "uk": "Життя онлайн."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 19,
+   "exampleCount": 10,
+   "file": "decks/level-b1-social-en-uk.json",
+   "attribution": "attribution/level-b1-social-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Travel problems",
+    "uk": "B1 · Проблеми в подорожі"
+   },
+   "description": {
+    "en": "When a trip does not go to plan.",
+    "uk": "Коли подорож іде не за планом."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 6,
+   "file": "decks/level-b1-travelproblems-en-uk.json",
+   "attribution": "attribution/level-b1-travelproblems-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-renting-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Renting a home",
+    "uk": "B1 · Оренда житла"
+   },
+   "description": {
+    "en": "Flats, landlords and bills.",
+    "uk": "Квартири, власники й комунальні рахунки."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 10,
+   "file": "decks/level-b1-renting-en-uk.json",
+   "attribution": "attribution/level-b1-renting-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-personality-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Personality",
+    "uk": "B1 · Характер"
+   },
+   "description": {
+    "en": "Describing what people are like.",
+    "uk": "Як описати, яка людина."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 20,
+   "file": "decks/level-b1-personality-en-uk.json",
+   "attribution": "attribution/level-b1-personality-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-emotions-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Feelings and moods",
+    "uk": "B1 · Почуття й настрій"
+   },
+   "description": {
+    "en": "Saying how you feel.",
+    "uk": "Як сказати, що відчуваєш."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 20,
+   "file": "decks/level-b1-emotions-en-uk.json",
+   "attribution": "attribution/level-b1-emotions-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-crime-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Crime",
+    "uk": "B1 · Злочинність"
+   },
+   "description": {
+    "en": "Crimes and the people who deal with them.",
+    "uk": "Злочини й ті, хто з ними має справу."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 17,
+   "file": "decks/level-b1-crime-en-uk.json",
+   "attribution": "attribution/level-b1-crime-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-fitness-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Fitness",
+    "uk": "B1 · Фітнес"
+   },
+   "description": {
+    "en": "Staying fit and active.",
+    "uk": "Як бути у формі й активним."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 12,
+   "file": "decks/level-b1-fitness-en-uk.json",
+   "attribution": "attribution/level-b1-fitness-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-food-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Food and diet",
+    "uk": "B1 · Їжа й харчування"
+   },
+   "description": {
+    "en": "Eating well.",
+    "uk": "Як добре харчуватися."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 12,
+   "file": "decks/level-b1-food-en-uk.json",
+   "attribution": "attribution/level-b1-food-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-consumer-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Buying and selling",
+    "uk": "B1 · Купівля й продаж"
+   },
+   "description": {
+    "en": "Shops, quality and complaints.",
+    "uk": "Магазини, якість і скарги."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 9,
+   "file": "decks/level-b1-consumer-en-uk.json",
+   "attribution": "attribution/level-b1-consumer-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-traffic-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Roads and driving",
+    "uk": "B1 · Дороги й водіння"
+   },
+   "description": {
+    "en": "On the road.",
+    "uk": "На дорозі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 12,
+   "file": "decks/level-b1-traffic-en-uk.json",
+   "attribution": "attribution/level-b1-traffic-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-arts-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Arts and culture",
+    "uk": "B1 · Мистецтво й культура"
+   },
+   "description": {
+    "en": "Museums, books and performances.",
+    "uk": "Музеї, книжки й вистави."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 18,
+   "file": "decks/level-b1-arts-en-uk.json",
+   "attribution": "attribution/level-b1-arts-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-science-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Science",
+    "uk": "B1 · Наука"
+   },
+   "description": {
+    "en": "Discoveries and experiments.",
+    "uk": "Відкриття й експерименти."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 16,
+   "file": "decks/level-b1-science-en-uk.json",
+   "attribution": "attribution/level-b1-science-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Phrasal verbs 1",
+    "uk": "B1 · Фразові дієслова 1"
+   },
+   "description": {
+    "en": "Common verbs with a particle.",
+    "uk": "Поширені дієслова з часткою."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 0,
+   "file": "decks/level-b1-phrasal1-en-uk.json",
+   "attribution": "attribution/level-b1-phrasal1-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Phrasal verbs 2",
+    "uk": "B1 · Фразові дієслова 2"
+   },
+   "description": {
+    "en": "More verbs with a particle.",
+    "uk": "Ще дієслова з часткою."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 0,
+   "file": "decks/level-b1-phrasal2-en-uk.json",
+   "attribution": "attribution/level-b1-phrasal2-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-climate-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Weather and climate",
+    "uk": "B1 · Погода й клімат"
+   },
+   "description": {
+    "en": "Describing the weather.",
+    "uk": "Як описати погоду."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 20,
+   "exampleCount": 17,
+   "file": "decks/level-b1-climate-en-uk.json",
+   "attribution": "attribution/level-b1-climate-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-traditions-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Customs and traditions",
+    "uk": "B1 · Звичаї й традиції"
+   },
+   "description": {
+    "en": "How people mark special days.",
+    "uk": "Як люди відзначають особливі дні."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 11,
+   "file": "decks/level-b1-traditions-en-uk.json",
+   "attribution": "attribution/level-b1-traditions-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-interview-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Job interviews",
+    "uk": "B1 · Співбесіди"
+   },
+   "description": {
+    "en": "Looking for a job.",
+    "uk": "Пошук роботи."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 12,
+   "file": "decks/level-b1-interview-en-uk.json",
+   "attribution": "attribution/level-b1-interview-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-communication-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Communication",
+    "uk": "B1 · Спілкування"
+   },
+   "description": {
+    "en": "Talking, agreeing and disagreeing.",
+    "uk": "Розмова, згода й незгода."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 19,
+   "file": "decks/level-b1-communication-en-uk.json",
+   "attribution": "attribution/level-b1-communication-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-phone-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · On the phone",
+    "uk": "B1 · Телефонна розмова"
+   },
+   "description": {
+    "en": "Calling and leaving messages.",
+    "uk": "Дзвінки й повідомлення."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 9,
+   "file": "decks/level-b1-phone-en-uk.json",
+   "attribution": "attribution/level-b1-phone-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-opinions-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Giving opinions",
+    "uk": "B1 · Висловлення думки"
+   },
+   "description": {
+    "en": "Adjectives for good and bad.",
+    "uk": "Прикметники для оцінки."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 19,
+   "file": "decks/level-b1-opinions-en-uk.json",
+   "attribution": "attribution/level-b1-opinions-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-travel-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Holidays abroad",
+    "uk": "B1 · Відпустка за кордоном"
+   },
+   "description": {
+    "en": "Planning and enjoying a trip.",
+    "uk": "Планування подорожі й відпочинок."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 9,
+   "file": "decks/level-b1-travel-en-uk.json",
+   "attribution": "attribution/level-b1-travel-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-home-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Around the house",
+    "uk": "B1 · По дому"
+   },
+   "description": {
+    "en": "Fixing and improving your home.",
+    "uk": "Ремонт і облаштування дому."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 16,
+   "file": "decks/level-b1-home-en-uk.json",
+   "attribution": "attribution/level-b1-home-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-verbs-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Useful verbs",
+    "uk": "B1 · Корисні дієслова"
+   },
+   "description": {
+    "en": "Verbs you will need every day.",
+    "uk": "Дієслова, які знадобляться щодня."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 20,
+   "file": "decks/level-b1-verbs-en-uk.json",
+   "attribution": "attribution/level-b1-verbs-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b1-connectors-en-uk",
+   "kind": "topic",
+   "level": "B1",
+   "title": {
+    "en": "B1 · Linking words",
+    "uk": "B1 · Слова-зв'язки"
+   },
+   "description": {
+    "en": "Joining ideas in speaking and writing.",
+    "uk": "Як поєднувати думки в мовленні й на письмі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 12,
+   "file": "decks/level-b1-connectors-en-uk.json",
+   "attribution": "attribution/level-b1-connectors-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-business-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Business",
+    "uk": "B2 · Бізнес"
+   },
+   "description": {
+    "en": "Companies, markets and deals.",
+    "uk": "Компанії, ринки й угоди."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 7,
+   "file": "decks/level-b2-business-en-uk.json",
+   "attribution": "attribution/level-b2-business-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-economy-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · The economy",
+    "uk": "B2 · Економіка"
+   },
+   "description": {
+    "en": "Growth, prices and jobs.",
+    "uk": "Зростання, ціни й робочі місця."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 13,
+   "file": "decks/level-b2-economy-en-uk.json",
+   "attribution": "attribution/level-b2-economy-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-politics-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Politics",
+    "uk": "B2 · Політика"
+   },
+   "description": {
+    "en": "Governments and elections.",
+    "uk": "Уряди й вибори."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 17,
+   "file": "decks/level-b2-politics-en-uk.json",
+   "attribution": "attribution/level-b2-politics-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-justice-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Law and justice",
+    "uk": "B2 · Право й правосуддя"
+   },
+   "description": {
+    "en": "Courts, trials and rights.",
+    "uk": "Суди, процеси й права."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 14,
+   "file": "decks/level-b2-justice-en-uk.json",
+   "attribution": "attribution/level-b2-justice-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-ecology-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Environmental issues",
+    "uk": "B2 · Екологічні проблеми"
+   },
+   "description": {
+    "en": "Threats to the planet and solutions.",
+    "uk": "Загрози планеті й рішення."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 5,
+   "file": "decks/level-b2-ecology-en-uk.json",
+   "attribution": "attribution/level-b2-ecology-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-research-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Science and research",
+    "uk": "B2 · Наука й дослідження"
+   },
+   "description": {
+    "en": "How scientists work.",
+    "uk": "Як працюють науковці."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 11,
+   "file": "decks/level-b2-research-en-uk.json",
+   "attribution": "attribution/level-b2-research-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-innovation-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Technology and innovation",
+    "uk": "B2 · Технології й інновації"
+   },
+   "description": {
+    "en": "New devices and ideas.",
+    "uk": "Нові пристрої та ідеї."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 6,
+   "file": "decks/level-b2-innovation-en-uk.json",
+   "attribution": "attribution/level-b2-innovation-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Health and lifestyle",
+    "uk": "B2 · Здоров'я й спосіб життя"
+   },
+   "description": {
+    "en": "Habits that help or harm.",
+    "uk": "Звички, що допомагають чи шкодять."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 6,
+   "file": "decks/level-b2-lifestyle-en-uk.json",
+   "attribution": "attribution/level-b2-lifestyle-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-psychology-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Psychology",
+    "uk": "B2 · Психологія"
+   },
+   "description": {
+    "en": "The mind and behaviour.",
+    "uk": "Розум і поведінка."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 15,
+   "file": "decks/level-b2-psychology-en-uk.json",
+   "attribution": "attribution/level-b2-psychology-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-society-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Society",
+    "uk": "B2 · Суспільство"
+   },
+   "description": {
+    "en": "Social issues and communities.",
+    "uk": "Соціальні проблеми й спільноти."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 13,
+   "file": "decks/level-b2-society-en-uk.json",
+   "attribution": "attribution/level-b2-society-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-education-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Education",
+    "uk": "B2 · Освіта"
+   },
+   "description": {
+    "en": "Schools, learning and exams.",
+    "uk": "Школи, навчання й іспити."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 7,
+   "file": "decks/level-b2-education-en-uk.json",
+   "attribution": "attribution/level-b2-education-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-advertising-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Media and advertising",
+    "uk": "B2 · Медіа й реклама"
+   },
+   "description": {
+    "en": "How brands reach us.",
+    "uk": "Як бренди до нас достукуються."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 7,
+   "file": "decks/level-b2-advertising-en-uk.json",
+   "attribution": "attribution/level-b2-advertising-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-architecture-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Buildings and architecture",
+    "uk": "B2 · Будівлі й архітектура"
+   },
+   "description": {
+    "en": "Describing buildings and cities.",
+    "uk": "Як описати будівлі й міста."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 11,
+   "file": "decks/level-b2-architecture-en-uk.json",
+   "attribution": "attribution/level-b2-architecture-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-tourism-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Tourism",
+    "uk": "B2 · Туризм"
+   },
+   "description": {
+    "en": "Travel as an industry.",
+    "uk": "Подорожі як галузь."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 6,
+   "file": "decks/level-b2-tourism-en-uk.json",
+   "attribution": "attribution/level-b2-tourism-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-career-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Careers",
+    "uk": "B2 · Кар'єра"
+   },
+   "description": {
+    "en": "Building a working life.",
+    "uk": "Як будувати професійне життя."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 6,
+   "file": "decks/level-b2-career-en-uk.json",
+   "attribution": "attribution/level-b2-career-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-conflict-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Relationships and conflict",
+    "uk": "B2 · Стосунки й конфлікти"
+   },
+   "description": {
+    "en": "Getting on and falling out.",
+    "uk": "Порозуміння й сварки."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 16,
+   "file": "decks/level-b2-conflict-en-uk.json",
+   "attribution": "attribution/level-b2-conflict-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-idioms1-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Idioms 1",
+    "uk": "B2 · Ідіоми 1"
+   },
+   "description": {
+    "en": "Everyday English idioms.",
+    "uk": "Поширені англійські ідіоми."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 0,
+   "file": "decks/level-b2-idioms1-en-uk.json",
+   "attribution": "attribution/level-b2-idioms1-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-idioms2-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Idioms 2",
+    "uk": "B2 · Ідіоми 2"
+   },
+   "description": {
+    "en": "More idioms for conversation.",
+    "uk": "Ще ідіоми для розмов."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 0,
+   "file": "decks/level-b2-idioms2-en-uk.json",
+   "attribution": "attribution/level-b2-idioms2-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-phrasal-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Phrasal verbs 3",
+    "uk": "B2 · Фразові дієслова 3"
+   },
+   "description": {
+    "en": "Phrasal verbs for upper-intermediate.",
+    "uk": "Фразові дієслова для вищого середнього рівня."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 0,
+   "file": "decks/level-b2-phrasal-en-uk.json",
+   "attribution": "attribution/level-b2-phrasal-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-collocations-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Make and do",
+    "uk": "B2 · Make і do"
+   },
+   "description": {
+    "en": "Common collocations with make and do.",
+    "uk": "Поширені сполучення з make і do."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 0,
+   "file": "decks/level-b2-collocations-en-uk.json",
+   "attribution": "attribution/level-b2-collocations-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-linking-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Linking ideas",
+    "uk": "B2 · Поєднання думок"
+   },
+   "description": {
+    "en": "Words for essays and discussions.",
+    "uk": "Слова для есе й дискусій."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 4,
+   "file": "decks/level-b2-linking-en-uk.json",
+   "attribution": "attribution/level-b2-linking-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-trends-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Describing trends",
+    "uk": "B2 · Опис тенденцій"
+   },
+   "description": {
+    "en": "Talking about graphs and change.",
+    "uk": "Як говорити про графіки й зміни."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 11,
+   "file": "decks/level-b2-trends-en-uk.json",
+   "attribution": "attribution/level-b2-trends-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-punishment-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Crime and punishment",
+    "uk": "B2 · Злочин і покарання"
+   },
+   "description": {
+    "en": "Serious crimes and the law.",
+    "uk": "Тяжкі злочини й закон."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 12,
+   "file": "decks/level-b2-punishment-en-uk.json",
+   "attribution": "attribution/level-b2-punishment-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-treatment-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Medical treatment",
+    "uk": "B2 · Лікування"
+   },
+   "description": {
+    "en": "Hospitals and treatment.",
+    "uk": "Лікарні й лікування."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 8,
+   "file": "decks/level-b2-treatment-en-uk.json",
+   "attribution": "attribution/level-b2-treatment-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-wildlife-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Nature and wildlife",
+    "uk": "B2 · Природа й дика природа"
+   },
+   "description": {
+    "en": "Animals and their world.",
+    "uk": "Тварини та їхній світ."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 11,
+   "file": "decks/level-b2-wildlife-en-uk.json",
+   "attribution": "attribution/level-b2-wildlife-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-urban-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · City life",
+    "uk": "B2 · Життя в місті"
+   },
+   "description": {
+    "en": "The good and bad sides of cities.",
+    "uk": "Плюси й мінуси міст."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 6,
+   "file": "decks/level-b2-urban-en-uk.json",
+   "attribution": "attribution/level-b2-urban-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-attitudes-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Emotions and attitudes",
+    "uk": "B2 · Емоції й ставлення"
+   },
+   "description": {
+    "en": "Subtler ways to describe feelings.",
+    "uk": "Тонші способи описати почуття."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 15,
+   "file": "decks/level-b2-attitudes-en-uk.json",
+   "attribution": "attribution/level-b2-attitudes-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-argument-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Persuasion and argument",
+    "uk": "B2 · Переконання й аргументи"
+   },
+   "description": {
+    "en": "Making your case.",
+    "uk": "Як відстояти свою позицію."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 16,
+   "file": "decks/level-b2-argument-en-uk.json",
+   "attribution": "attribution/level-b2-argument-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Food and farming",
+    "uk": "B2 · Їжа й сільське господарство"
+   },
+   "description": {
+    "en": "Where our food comes from.",
+    "uk": "Звідки береться наша їжа."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 7,
+   "file": "decks/level-b2-foodindustry-en-uk.json",
+   "attribution": "attribution/level-b2-foodindustry-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk",
+   "kind": "topic",
+   "level": "B2",
+   "title": {
+    "en": "B2 · Discussing and negotiating",
+    "uk": "B2 · Обговорення й переговори"
+   },
+   "description": {
+    "en": "Meetings and reaching agreement.",
+    "uk": "Зустрічі й досягнення згоди."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 9,
+   "file": "decks/level-b2-communicationplus-en-uk.json",
+   "attribution": "attribution/level-b2-communicationplus-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-academic1-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Academic words 1",
+    "uk": "C1 · Академічна лексика 1"
+   },
+   "description": {
+    "en": "Words for reading and writing at university.",
+    "uk": "Слова для читання й письма в університеті."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 15,
+   "file": "decks/level-c1-academic1-en-uk.json",
+   "attribution": "attribution/level-c1-academic1-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-academic2-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Academic words 2",
+    "uk": "C1 · Академічна лексика 2"
+   },
+   "description": {
+    "en": "More words for serious texts.",
+    "uk": "Ще слова для серйозних текстів."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 4,
+   "file": "decks/level-c1-academic2-en-uk.json",
+   "attribution": "attribution/level-c1-academic2-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-academic3-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Academic words 3",
+    "uk": "C1 · Академічна лексика 3"
+   },
+   "description": {
+    "en": "Words for analysis and argument.",
+    "uk": "Слова для аналізу й аргументації."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 9,
+   "file": "decks/level-c1-academic3-en-uk.json",
+   "attribution": "attribution/level-c1-academic3-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Formal verbs",
+    "uk": "C1 · Формальні дієслова"
+   },
+   "description": {
+    "en": "Verbs for formal writing.",
+    "uk": "Дієслова для офіційного письма."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 8,
+   "file": "decks/level-c1-formalverbs-en-uk.json",
+   "attribution": "attribution/level-c1-formalverbs-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-nuanced-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Nuanced adjectives",
+    "uk": "C1 · Прикметники з відтінками"
+   },
+   "description": {
+    "en": "Precise words to describe things.",
+    "uk": "Точні слова для опису."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 6,
+   "file": "decks/level-c1-nuanced-en-uk.json",
+   "attribution": "attribution/level-c1-nuanced-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-abstract-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Abstract nouns",
+    "uk": "C1 · Абстрактні іменники"
+   },
+   "description": {
+    "en": "Ideas, qualities and states.",
+    "uk": "Ідеї, якості й стани."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 10,
+   "file": "decks/level-c1-abstract-en-uk.json",
+   "attribution": "attribution/level-c1-abstract-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-governance-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Government and policy",
+    "uk": "C1 · Державне управління"
+   },
+   "description": {
+    "en": "How countries are run.",
+    "uk": "Як керують країнами."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 6,
+   "file": "decks/level-c1-governance-en-uk.json",
+   "attribution": "attribution/level-c1-governance-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-international-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · International relations",
+    "uk": "C1 · Міжнародні відносини"
+   },
+   "description": {
+    "en": "Countries and diplomacy.",
+    "uk": "Країни й дипломатія."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 9,
+   "file": "decks/level-c1-international-en-uk.json",
+   "attribution": "attribution/level-c1-international-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-finance-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Finance and investment",
+    "uk": "C1 · Фінанси й інвестиції"
+   },
+   "description": {
+    "en": "Money markets and investing.",
+    "uk": "Фінансові ринки й інвестування."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 4,
+   "file": "decks/level-c1-finance-en-uk.json",
+   "attribution": "attribution/level-c1-finance-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Legal language",
+    "uk": "C1 · Юридична мова"
+   },
+   "description": {
+    "en": "Contracts, rights and courts.",
+    "uk": "Договори, права й суди."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 6,
+   "file": "decks/level-c1-lawadvanced-en-uk.json",
+   "attribution": "attribution/level-c1-lawadvanced-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-ethics-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Philosophy and ethics",
+    "uk": "C1 · Філософія й етика"
+   },
+   "description": {
+    "en": "Right, wrong and ideas.",
+    "uk": "Добро, зло та ідеї."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 14,
+   "file": "decks/level-c1-ethics-en-uk.json",
+   "attribution": "attribution/level-c1-ethics-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-method-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · The scientific method",
+    "uk": "C1 · Науковий метод"
+   },
+   "description": {
+    "en": "Testing ideas carefully.",
+    "uk": "Як ретельно перевіряти ідеї."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 2,
+   "file": "decks/level-c1-method-en-uk.json",
+   "attribution": "attribution/level-c1-method-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Medicine in depth",
+    "uk": "C1 · Медицина поглиблено"
+   },
+   "description": {
+    "en": "Words used by doctors and in research.",
+    "uk": "Слова лікарів і медичних досліджень."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 7,
+   "file": "decks/level-c1-medicineplus-en-uk.json",
+   "attribution": "attribution/level-c1-medicineplus-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-sustainability-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Sustainability",
+    "uk": "C1 · Сталий розвиток"
+   },
+   "description": {
+    "en": "Planning for a liveable future.",
+    "uk": "Як планувати придатне для життя майбутнє."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 4,
+   "file": "decks/level-c1-sustainability-en-uk.json",
+   "attribution": "attribution/level-c1-sustainability-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-ai-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Technology and AI",
+    "uk": "C1 · Технології й ШІ"
+   },
+   "description": {
+    "en": "Computing and its effects.",
+    "uk": "Обчислення та їхній вплив."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 3,
+   "file": "decks/level-c1-ai-en-uk.json",
+   "attribution": "attribution/level-c1-ai-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-journalism-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Journalism",
+    "uk": "C1 · Журналістика"
+   },
+   "description": {
+    "en": "Reporting and the press.",
+    "uk": "Репортажі й преса."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 5,
+   "file": "decks/level-c1-journalism-en-uk.json",
+   "attribution": "attribution/level-c1-journalism-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-literature-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Literature and writing",
+    "uk": "C1 · Література й письмо"
+   },
+   "description": {
+    "en": "Talking about books and style.",
+    "uk": "Як говорити про книжки й стиль."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 4,
+   "file": "decks/level-c1-literature-en-uk.json",
+   "attribution": "attribution/level-c1-literature-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-linguistics-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Language and linguistics",
+    "uk": "C1 · Мова й лінгвістика"
+   },
+   "description": {
+    "en": "Words about language itself.",
+    "uk": "Слова про саму мову."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 12,
+   "file": "decks/level-c1-linguistics-en-uk.json",
+   "attribution": "attribution/level-c1-linguistics-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · The mind in depth",
+    "uk": "C1 · Психологія поглиблено"
+   },
+   "description": {
+    "en": "Thinking, feeling and behaviour.",
+    "uk": "Мислення, почуття й поведінка."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 6,
+   "file": "decks/level-c1-psychologyplus-en-uk.json",
+   "attribution": "attribution/level-c1-psychologyplus-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-sociology-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Sociology",
+    "uk": "C1 · Соціологія"
+   },
+   "description": {
+    "en": "How societies work.",
+    "uk": "Як влаштовані суспільства."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 2,
+   "file": "decks/level-c1-sociology-en-uk.json",
+   "attribution": "attribution/level-c1-sociology-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-history-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · History",
+    "uk": "C1 · Історія"
+   },
+   "description": {
+    "en": "The past and how we study it.",
+    "uk": "Минуле і як його вивчають."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 8,
+   "file": "decks/level-c1-history-en-uk.json",
+   "attribution": "attribution/level-c1-history-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Talking about art",
+    "uk": "C1 · Розмова про мистецтво"
+   },
+   "description": {
+    "en": "Describing and judging works of art.",
+    "uk": "Як описувати й оцінювати твори мистецтва."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 6,
+   "file": "decks/level-c1-artcriticism-en-uk.json",
+   "attribution": "attribution/level-c1-artcriticism-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-strategy-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Business strategy",
+    "uk": "C1 · Бізнес-стратегія"
+   },
+   "description": {
+    "en": "Planning how a company grows.",
+    "uk": "Як планувати розвиток компанії."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 3,
+   "file": "decks/level-c1-strategy-en-uk.json",
+   "attribution": "attribution/level-c1-strategy-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-negotiating-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Negotiating",
+    "uk": "C1 · Ведення переговорів"
+   },
+   "description": {
+    "en": "Reaching a deal.",
+    "uk": "Як дійти угоди."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 4,
+   "file": "decks/level-c1-negotiating-en-uk.json",
+   "attribution": "attribution/level-c1-negotiating-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-idioms-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Advanced idioms",
+    "uk": "C1 · Складніші ідіоми"
+   },
+   "description": {
+    "en": "Idioms that sound natural.",
+    "uk": "Ідіоми, що звучать природно."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 0,
+   "file": "decks/level-c1-idioms-en-uk.json",
+   "attribution": "attribution/level-c1-idioms-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-formallinking-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Formal linking",
+    "uk": "C1 · Формальні зв'язки"
+   },
+   "description": {
+    "en": "Connectors for formal writing.",
+    "uk": "Зв'язки для офіційного письма."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 3,
+   "file": "decks/level-c1-formallinking-en-uk.json",
+   "attribution": "attribution/level-c1-formallinking-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-change-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Describing change",
+    "uk": "C1 · Опис змін"
+   },
+   "description": {
+    "en": "Words for how things develop.",
+    "uk": "Слова про те, як усе розвивається."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 3,
+   "file": "decks/level-c1-change-en-uk.json",
+   "attribution": "attribution/level-c1-change-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-hedging-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Emphasis and hedging",
+    "uk": "C1 · Наголос і обережні формулювання"
+   },
+   "description": {
+    "en": "Sounding certain or careful.",
+    "uk": "Як звучати впевнено чи обережно."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 7,
+   "file": "decks/level-c1-hedging-en-uk.json",
+   "attribution": "attribution/level-c1-hedging-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-character-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Character in depth",
+    "uk": "C1 · Характер поглиблено"
+   },
+   "description": {
+    "en": "Precise words about people.",
+    "uk": "Точні слова про людей."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 11,
+   "file": "decks/level-c1-character-en-uk.json",
+   "attribution": "attribution/level-c1-character-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Conflict and peace",
+    "uk": "C1 · Конфлікт і мир"
+   },
+   "description": {
+    "en": "Wars, truces and rebuilding.",
+    "uk": "Війни, перемир'я й відбудова."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 3,
+   "file": "decks/level-c1-diplomacy-en-uk.json",
+   "attribution": "attribution/level-c1-diplomacy-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-c1-economics-en-uk",
+   "kind": "topic",
+   "level": "C1",
+   "title": {
+    "en": "C1 · Economics",
+    "uk": "C1 · Економічна теорія"
+   },
+   "description": {
+    "en": "How economies are studied.",
+    "uk": "Як вивчають економіку."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 2,
+   "file": "decks/level-c1-economics-en-uk.json",
+   "attribution": "attribution/level-c1-economics-en-uk.tsv",
+   "reviewed": false
   }
  ]
 }

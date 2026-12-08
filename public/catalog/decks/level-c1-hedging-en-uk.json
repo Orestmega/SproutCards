@@ -1,0 +1,274 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-hedging-en-uk",
+  "name": "C1 · Emphasis and hedging",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Sounding certain or careful.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-hedging-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-hedging-en-uk-1",
+   "term": "arguably",
+   "translations": [
+    "можна стверджувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-2",
+   "term": "undoubtedly",
+   "translations": [
+    "безсумнівно"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-3",
+   "term": "admittedly",
+   "translations": [
+    "слід визнати"
+   ],
+   "examples": [
+    {
+     "text": "She is a beauty, admittedly, but she has her faults.",
+     "translation": "Звичайно ж вона гарна, але має свої вади."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-4",
+   "term": "evidently",
+   "translations": [
+    "очевидно"
+   ],
+   "examples": [
+    {
+     "text": "Evidently, that's a crime.",
+     "translation": "Очевидно, це злочин."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-5",
+   "term": "seemingly",
+   "translations": [
+    "здавалося б"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-6",
+   "term": "apparently",
+   "translations": [
+    "судячи з усього"
+   ],
+   "examples": [
+    {
+     "text": "Apparently, I was wrong.",
+     "translation": "Певно, я помилився."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-7",
+   "term": "allegedly",
+   "translations": [
+    "нібито"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-8",
+   "term": "supposedly",
+   "translations": [
+    "начебто"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-9",
+   "term": "to some extent",
+   "translations": [
+    "певною мірою"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-10",
+   "term": "by and large",
+   "translations": [
+    "загалом"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-11",
+   "term": "as far as I know",
+   "translations": [
+    "наскільки мені відомо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-12",
+   "term": "it is likely that",
+   "translations": [
+    "імовірно, що"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-13",
+   "term": "tend to",
+   "translations": [
+    "мати схильність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-14",
+   "term": "indeed",
+   "translations": [
+    "справді",
+    "дійсно"
+   ],
+   "examples": [
+    {
+     "text": "It's very sad indeed.",
+     "translation": "Це дуже сумно, насправді."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-15",
+   "term": "particularly",
+   "translations": [
+    "особливо"
+   ],
+   "examples": [
+    {
+     "text": "I'm not particularly worried.",
+     "translation": "Я не особливо хвилююся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-16",
+   "term": "notably",
+   "translations": [
+    "зокрема",
+    "помітно"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-17",
+   "term": "crucially",
+   "translations": [
+    "що важливо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-18",
+   "term": "essentially",
+   "translations": [
+    "по суті"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-19",
+   "term": "virtually",
+   "translations": [
+    "практично"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-20",
+   "term": "somewhat",
+   "translations": [
+    "дещо"
+   ],
+   "examples": [
+    {
+     "text": "I'm somewhat dizzy.",
+     "translation": "У мене невелике запаморочення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-21",
+   "term": "relatively",
+   "translations": [
+    "відносно"
+   ],
+   "examples": [
+    {
+     "text": "It's relatively expensive.",
+     "translation": "Це відносно дорого."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-hedging-en-uk-22",
+   "term": "considerably",
+   "translations": [
+    "значно"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,284 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-communicationplus-en-uk",
+  "name": "B2 · Discussing and negotiating",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Meetings and reaching agreement.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-communicationplus-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-communicationplus-en-uk-1",
+   "term": "negotiation",
+   "translations": [
+    "переговори"
+   ],
+   "examples": [
+    {
+     "text": "The negotiation was successful.",
+     "translation": "Перемови були успішними."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-2",
+   "term": "proposal",
+   "translations": [
+    "пропозиція"
+   ],
+   "examples": [
+    {
+     "text": "I made a proposal.",
+     "translation": "Я зробив пропозицію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-3",
+   "term": "counteroffer",
+   "translations": [
+    "зустрічна пропозиція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-4",
+   "term": "terms",
+   "translations": [
+    "умови"
+   ],
+   "examples": [
+    {
+     "text": "I accept your terms.",
+     "translation": "Я приймаю твої умови."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-5",
+   "term": "agreement",
+   "translations": [
+    "угода",
+    "згода"
+   ],
+   "examples": [
+    {
+     "text": "He nodded in agreement.",
+     "translation": "Він кивнув на знак згоди."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-6",
+   "term": "deadlock",
+   "translations": [
+    "глухий кут"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-7",
+   "term": "concession",
+   "translations": [
+    "поступка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-8",
+   "term": "consensus",
+   "translations": [
+    "консенсус"
+   ],
+   "examples": [
+    {
+     "text": "Can we reach a consensus on this issue?",
+     "translation": "Можемо ми досягти згоди з цього питання?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-9",
+   "term": "clarify",
+   "translations": [
+    "уточнювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-10",
+   "term": "summarise",
+   "translations": [
+    "підсумовувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-11",
+   "term": "interrupt",
+   "translations": [
+    "перебивати"
+   ],
+   "examples": [
+    {
+     "text": "May I interrupt you?",
+     "translation": "Можна тебе перебити?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-12",
+   "term": "raise a point",
+   "translations": [
+    "порушити питання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-13",
+   "term": "come to an agreement",
+   "translations": [
+    "дійти згоди"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-14",
+   "term": "take into account",
+   "translations": [
+    "брати до уваги"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-15",
+   "term": "on behalf of",
+   "translations": [
+    "від імені"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-16",
+   "term": "chair a meeting",
+   "translations": [
+    "головувати на зборах"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-17",
+   "term": "minutes",
+   "translations": [
+    "протокол (зборів)"
+   ],
+   "examples": [
+    {
+     "text": "Give me two minutes.",
+     "translation": "Дай мені дві хвилини."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-18",
+   "term": "follow up",
+   "translations": [
+    "продовжити",
+    "нагадати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-19",
+   "term": "feedback",
+   "translations": [
+    "зворотний зв'язок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-20",
+   "term": "brainstorm",
+   "translations": [
+    "мозковий штурм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-21",
+   "term": "convey",
+   "translations": [
+    "передавати (думку)"
+   ],
+   "examples": [
+    {
+     "text": "I want to convey my sympathy.",
+     "translation": "Я хочу висловити своє співчуття."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-communicationplus-en-uk-22",
+   "term": "articulate",
+   "translations": [
+    "чітко висловлювати"
+   ],
+   "examples": [
+    {
+     "text": "You're articulate.",
+     "translation": "Ти добре висловлюєшся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

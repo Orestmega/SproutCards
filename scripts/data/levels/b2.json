@@ -1,0 +1,400 @@
+{
+  "level": "B2",
+  "decks": {
+    "business": {
+      "en": "Business",
+      "uk": "Бізнес",
+      "about": { "en": "Companies, markets and deals.", "uk": "Компанії, ринки й угоди." },
+      "words": [
+        "profit|прибуток", "loss|збиток", "revenue|виручка; дохід", "turnover|оборот", "market share|частка ринку",
+        "competitor|конкурент", "competition|конкуренція", "supplier|постачальник", "brand awareness|впізнаваність бренду",
+        "launch|запуск; запускати", "merger|злиття (компаній)", "takeover|поглинання", "shareholder|акціонер",
+        "headquarters|штаб-квартира", "branch|філія", "entrepreneur|підприємець", "start-up|стартап",
+        "invest in|інвестувати в", "deal|угода", "sales figures|показники продажів", "target|ціль; цільовий",
+        "outsource|передавати на аутсорс"
+      ]
+    },
+    "economy": {
+      "en": "The economy",
+      "uk": "Економіка",
+      "about": { "en": "Growth, prices and jobs.", "uk": "Зростання, ціни й робочі місця." },
+      "words": [
+        "economy|економіка", "economic|економічний", "inflation|інфляція", "recession|рецесія; спад",
+        "growth|зростання", "unemployment|безробіття", "wage|заробітна плата (погодинна)", "cost of living|вартість життя",
+        "demand|попит", "supply|пропозиція; постачання", "export|експорт; експортувати", "import|імпорт; імпортувати",
+        "trade|торгівля; торгувати", "currency exchange|обмін валют", "stock market|фондовий ринок",
+        "interest rate|процентна ставка", "taxpayer|платник податків", "poverty|бідність", "wealth|багатство",
+        "afford to|мати змогу (фінансово)", "boom|бум; піднесення", "decline|спад; занепадати"
+      ]
+    },
+    "politics": {
+      "en": "Politics",
+      "uk": "Політика",
+      "about": { "en": "Governments and elections.", "uk": "Уряди й вибори." },
+      "words": [
+        "government|уряд", "election|вибори", "vote|голосувати; голос", "voter|виборець",
+        "candidate for office|кандидат на посаду", "party|партія", "parliament|парламент", "minister|міністр",
+        "president|президент", "prime minister|прем'єр-міністр", "policy|політика (курс)", "campaign|кампанія",
+        "democracy|демократія", "citizen|громадянин", "rights|права", "opposition|опозиція",
+        "reform|реформа", "debate|дебати; обговорювати", "majority|більшість", "minority|меншість",
+        "elect|обирати", "protest|протест; протестувати"
+      ]
+    },
+    "justice": {
+      "en": "Law and justice",
+      "uk": "Право й правосуддя",
+      "about": { "en": "Courts, trials and rights.", "uk": "Суди, процеси й права." },
+      "words": [
+        "trial|судовий процес", "jury|присяжні", "lawyer's fee|гонорар адвоката", "defendant|відповідач; підсудний",
+        "prosecute|притягати до суду", "sentence|вирок; засудити", "verdict|вердикт", "appeal|апеляція; оскаржувати",
+        "convict|засудити; засуджений", "accuse|звинувачувати", "charge|звинувачення; висунути обвинувачення",
+        "legal|законний; правовий", "lawsuit|позов", "sue|подати до суду", "rule|правило; ухвалювати",
+        "obey|підкорятися", "break the law|порушити закон", "punishment|покарання", "justice|справедливість; правосуддя",
+        "testify|давати свідчення", "release|звільнити (з-під варти)", "bail|застава"
+      ]
+    },
+    "ecology": {
+      "en": "Environmental issues",
+      "uk": "Екологічні проблеми",
+      "about": { "en": "Threats to the planet and solutions.", "uk": "Загрози планеті й рішення." },
+      "words": [
+        "emissions|викиди", "greenhouse gas|парниковий газ", "fossil fuels|викопне паливо", "renewable|відновлюваний",
+        "sustainable|сталий", "deforestation|вирубка лісів", "extinction|вимирання", "habitat|середовище існування",
+        "biodiversity|біорізноманіття", "conservation|збереження (природи)", "ecosystem|екосистема",
+        "contaminate|забруднювати", "toxic|токсичний", "landfill|звалище", "carbon footprint|вуглецевий слід",
+        "climate crisis|кліматична криза", "sea level|рівень моря", "wildfire|лісова пожежа", "ban|заборона; забороняти",
+        "eco-friendly|екологічний", "environmentalist|еколог (активіст)", "depletion|виснаження"
+      ]
+    },
+    "research": {
+      "en": "Science and research",
+      "uk": "Наука й дослідження",
+      "about": { "en": "How scientists work.", "uk": "Як працюють науковці." },
+      "words": [
+        "hypothesis|гіпотеза", "analysis|аналіз", "analyse|аналізувати", "evidence-based|доказовий",
+        "sample|зразок; вибірка", "survey|опитування", "findings|результати (дослідження)", "conclusion|висновок",
+        "observe|спостерігати", "observation|спостереження", "method|метод", "variable|змінна",
+        "accurate|точний", "reliable data|надійні дані", "breakthrough|прорив", "researcher|дослідник",
+        "journal|журнал (науковий)", "peer review|рецензування", "funding|фінансування", "trial run|пробний запуск",
+        "investigate|досліджувати; розслідувати", "significant|значущий"
+      ]
+    },
+    "innovation": {
+      "en": "Technology and innovation",
+      "uk": "Технології й інновації",
+      "about": { "en": "New devices and ideas.", "uk": "Нові пристрої та ідеї." },
+      "words": [
+        "device|пристрій", "gadget|ґаджет", "software|програмне забезпечення", "hardware|апаратне забезпечення",
+        "artificial intelligence|штучний інтелект", "robot|робот", "automation|автоматизація", "virtual reality|віртуальна реальність",
+        "digital|цифровий", "wireless|бездротовий", "network|мережа", "data storage|зберігання даних",
+        "cloud computing|хмарні обчислення", "cybersecurity|кібербезпека", "hacker|хакер", "user-friendly|зручний для користувача",
+        "cutting-edge|передовий", "obsolete|застарілий", "innovative|інноваційний", "breakthrough technology|проривна технологія",
+        "prototype|прототип", "develop|розробляти"
+      ]
+    },
+    "lifestyle": {
+      "en": "Health and lifestyle",
+      "uk": "Здоров'я й спосіб життя",
+      "about": { "en": "Habits that help or harm.", "uk": "Звички, що допомагають чи шкодять." },
+      "words": [
+        "habit|звичка", "addiction|залежність", "addicted|залежний", "obesity|ожиріння", "sedentary|малорухливий",
+        "well-being|добробут; самопочуття", "insomnia|безсоння", "burnout|вигорання", "work-life balance|баланс роботи й життя",
+        "moderation|поміркованість", "nutritious|поживний", "processed food|оброблені продукти", "sugar intake|споживання цукру",
+        "give up smoking|кинути палити", "cut back|скоротити", "life expectancy|очікувана тривалість життя",
+        "prevention|запобігання; профілактика", "immune system|імунна система", "hydrated|зволожений (організм)",
+        "mindfulness|усвідомленість", "routine check|плановий огляд", "harmful|шкідливий"
+      ]
+    },
+    "psychology": {
+      "en": "Psychology",
+      "uk": "Психологія",
+      "about": { "en": "The mind and behaviour.", "uk": "Розум і поведінка." },
+      "words": [
+        "behaviour|поведінка", "personality trait|риса характеру", "motivation|мотивація", "self-esteem|самооцінка",
+        "confidence|впевненість", "anxiety|тривожність", "depression|депресія", "therapy|терапія",
+        "therapist|терапевт (психолог)", "memory|пам'ять", "perception|сприйняття", "subconscious|підсвідомість",
+        "instinct|інстинкт", "reaction|реакція", "cope with|справлятися з", "overcome|долати",
+        "phobia|фобія", "emotional|емоційний", "rational|раціональний", "attitude|ставлення",
+        "peer pressure|тиск однолітків", "trauma|травма (психологічна)"
+      ]
+    },
+    "society": {
+      "en": "Society",
+      "uk": "Суспільство",
+      "about": { "en": "Social issues and communities.", "uk": "Соціальні проблеми й спільноти." },
+      "words": [
+        "community|спільнота; громада", "inequality|нерівність", "equality|рівність", "discrimination|дискримінація",
+        "racism|расизм", "gender|ґендер; стать", "homeless|безпритульний", "charity|благодійність; благодійна організація",
+        "volunteer|волонтер; зголошуватися", "welfare|соціальне забезпечення", "immigrant|іммігрант",
+        "refugee|біженець", "population|населення", "elderly people|літні люди", "youth|молодь",
+        "social class|соціальний клас", "integrate|інтегруватися", "tolerance|толерантність", "prejudice|упередження",
+        "poverty line|межа бідності", "lifestyle choice|вибір способу життя", "urbanisation|урбанізація"
+      ]
+    },
+    "education": {
+      "en": "Education",
+      "uk": "Освіта",
+      "about": { "en": "Schools, learning and exams.", "uk": "Школи, навчання й іспити." },
+      "words": [
+        "curriculum|навчальна програма", "syllabus|програма курсу", "assessment|оцінювання", "assignment|завдання",
+        "coursework|курсова робота", "qualification exam|кваліфікаційний іспит", "primary school|початкова школа",
+        "secondary school|середня школа", "state school|державна школа", "private school|приватна школа",
+        "academic|академічний", "literacy|грамотність", "distance learning|дистанційне навчання", "attendance|відвідуваність",
+        "discipline|дисципліна", "graduate from|закінчити (навчальний заклад)", "drop out|кинути навчання",
+        "rote learning|зубріння", "critical thinking|критичне мислення", "mentor|наставник", "lifelong learning|навчання впродовж життя",
+        "gifted|обдарований"
+      ]
+    },
+    "advertising": {
+      "en": "Media and advertising",
+      "uk": "Медіа й реклама",
+      "about": { "en": "How brands reach us.", "uk": "Як бренди до нас достукуються." },
+      "words": [
+        "commercial|рекламний ролик", "slogan|гасло", "logo|логотип", "sponsor|спонсор; спонсорувати",
+        "campaign budget|бюджет кампанії", "target audience|цільова аудиторія", "consumerism|споживацтво",
+        "persuasive|переконливий", "misleading|оманливий", "billboard|білборд", "influencer|інфлюенсер",
+        "endorse|рекламувати; схвалювати", "publicity|розголос; реклама", "press release|прес-реліз",
+        "coverage|висвітлення (в медіа)", "censorship|цензура", "bias|упередженість", "media outlet|медіа (видання)",
+        "tabloid|таблоїд", "viewer|глядач", "ratings|рейтинги", "promote|просувати"
+      ]
+    },
+    "architecture": {
+      "en": "Buildings and architecture",
+      "uk": "Будівлі й архітектура",
+      "about": { "en": "Describing buildings and cities.", "uk": "Як описати будівлі й міста." },
+      "words": [
+        "architect|архітектор", "architecture|архітектура", "skyscraper|хмарочос", "facade|фасад",
+        "column|колона", "arch|арка", "dome|купол", "construction|будівництво", "design|дизайн; проєктувати",
+        "structure|споруда; структура", "foundation|фундамент", "storey|поверх", "renovate|реконструювати",
+        "restore|реставрувати", "landmark|орієнтир; пам'ятка", "historic|історичний", "contemporary|сучасний",
+        "residential|житловий", "industrial|промисловий", "urban planning|містобудування", "cathedral|собор",
+        "glass tower|скляна вежа"
+      ]
+    },
+    "tourism": {
+      "en": "Tourism",
+      "uk": "Туризм",
+      "about": { "en": "Travel as an industry.", "uk": "Подорожі як галузь." },
+      "words": [
+        "tourism|туризм", "tour operator|туроператор", "guided tour|екскурсія з гідом", "ecotourism|екотуризм",
+        "mass tourism|масовий туризм", "off the beaten track|подалі від туристичних маршрутів", "hospitality|гостинність",
+        "seasonal work|сезонна робота", "overcrowded|переповнений", "picturesque|мальовничий", "breathtaking|захопливий",
+        "unspoilt|незіпсований (про природу)", "remote|віддалений", "cruise|круїз", "voyage|морська подорож",
+        "landscape|ландшафт", "travel blogger|тревел-блогер", "peak season|пік сезону", "budget airline|лоукост",
+        "visa requirements|візові вимоги", "cultural exchange|культурний обмін", "wanderlust|жага мандрів"
+      ]
+    },
+    "career": {
+      "en": "Careers",
+      "uk": "Кар'єра",
+      "about": { "en": "Building a working life.", "uk": "Як будувати професійне життя." },
+      "words": [
+        "career path|кар'єрний шлях", "profession|професія", "professional|професійний; фахівець",
+        "workload|навантаження", "job satisfaction|задоволення від роботи", "job security|стабільність роботи",
+        "self-employed|самозайнятий", "freelance|фриланс; фрилансер", "resign|звільнитися (за власним бажанням)",
+        "redundant|скорочений (з роботи)", "appraisal|оцінка роботи", "deadline pressure|тиск дедлайнів",
+        "teamwork|командна робота", "leadership|лідерство", "networking|налагодження зв'язків", "recruit|наймати; рекрутер",
+        "headhunter|хедхантер", "flexible hours|гнучкий графік", "remote work|віддалена робота", "commission|комісія (винагорода)",
+        "ladder|кар'єрна драбина", "colleague support|підтримка колег"
+      ]
+    },
+    "conflict": {
+      "en": "Relationships and conflict",
+      "uk": "Стосунки й конфлікти",
+      "about": { "en": "Getting on and falling out.", "uk": "Порозуміння й сварки." },
+      "words": [
+        "conflict|конфлікт", "fall out|посваритися", "quarrel|сварка; сваритися", "reconcile|помиритися",
+        "compromise|компроміс", "apology|вибачення", "forgive|прощати", "blame|звинувачувати; провина",
+        "criticise|критикувати", "respect|повага; поважати", "commitment|відданість; зобов'язання",
+        "betray|зраджувати", "jealousy|ревнощі; заздрість", "tension|напруга", "resolve|вирішувати (конфлікт)",
+        "misunderstand|неправильно зрозуміти", "take sides|ставати на чийсь бік", "patience|терпіння",
+        "bond|зв'язок; узи", "breakup|розрив (стосунків)", "relationship|стосунки", "mutual|взаємний"
+      ]
+    },
+    "idioms1": {
+      "en": "Idioms 1",
+      "uk": "Ідіоми 1",
+      "about": { "en": "Everyday English idioms.", "uk": "Поширені англійські ідіоми." },
+      "words": [
+        "a piece of cake|простіше простого", "break the ice|розтопити лід (почати розмову)", "under the weather|нездужати",
+        "hit the books|сісти за книжки", "on cloud nine|на сьомому небі", "cost an arm and a leg|коштувати шалені гроші",
+        "once in a blue moon|дуже рідко", "call it a day|на сьогодні досить", "spill the beans|вибовкати секрет",
+        "the last straw|остання крапля", "a blessing in disguise|не було б щастя, та нещастя допомогло",
+        "get cold feet|злякатися в останню мить", "let the cat out of the bag|видати таємницю",
+        "in hot water|у халепі", "keep an eye on|наглядати за", "over the moon|невимовно щасливий",
+        "pull someone's leg|розігрувати когось", "see eye to eye|дотримуватися однієї думки",
+        "a drop in the ocean|крапля в морі", "by heart|напам'ять", "out of the blue|як грім серед ясного неба",
+        "no pain, no gain|без праці нема вигоди"
+      ]
+    },
+    "idioms2": {
+      "en": "Idioms 2",
+      "uk": "Ідіоми 2",
+      "about": { "en": "More idioms for conversation.", "uk": "Ще ідіоми для розмов." },
+      "words": [
+        "beat around the bush|ходити манівцями", "bite off more than you can chew|братися за непосильне",
+        "burn the midnight oil|працювати до пізньої ночі", "cut corners|халтурити; економити на якості",
+        "go the extra mile|докласти додаткових зусиль", "hit the nail on the head|влучити в саму точку",
+        "jump on the bandwagon|приєднатися до модного", "kill two birds with one stone|убити двох зайців",
+        "miss the boat|проґавити нагоду", "on the fence|вагатися", "sit on the fence|займати нейтральну позицію",
+        "speak of the devil|про вовка помовка", "take it with a pinch of salt|ставитися скептично",
+        "the ball is in your court|тепер твій хід", "throw in the towel|здатися", "up in the air|невирішений",
+        "a long shot|малоймовірна спроба", "back to square one|повернутися на початок", "face the music|відповідати за наслідки",
+        "get the hang of|набити руку", "in the long run|зрештою; у довгостроковій перспективі",
+        "rule of thumb|практичне правило"
+      ]
+    },
+    "phrasal": {
+      "en": "Phrasal verbs 3",
+      "uk": "Фразові дієслова 3",
+      "about": { "en": "Phrasal verbs for upper-intermediate.", "uk": "Фразові дієслова для вищого середнього рівня." },
+      "words": [
+        "account for|пояснювати; становити", "back up|підтримати; зробити резервну копію", "bring about|спричинити",
+        "carry out|виконати; провести", "come up with|придумати", "count on|розраховувати на", "draw up|скласти (документ)",
+        "fall behind|відставати", "figure out|з'ясувати", "get away with|уникнути покарання за",
+        "go ahead|почати; продовжувати", "hand in|здати (роботу)", "look into|розглянути; дослідити", "make out|розібрати; розгледіти",
+        "pass away|померти", "point out|зазначити", "rule out|виключити", "set up|заснувати; налаштувати",
+        "stand for|означати; підтримувати", "take over|перейняти; поглинути", "turn out|виявитися", "wear out|зношуватися; виснажувати"
+      ]
+    },
+    "collocations": {
+      "en": "Make and do",
+      "uk": "Make і do",
+      "about": { "en": "Common collocations with make and do.", "uk": "Поширені сполучення з make і do." },
+      "words": [
+        "make a decision|ухвалити рішення", "make an effort|докласти зусиль", "make progress|робити поступ",
+        "make a mistake|зробити помилку", "make money|заробляти гроші", "make a difference|мати значення; змінити на краще",
+        "make sense|мати сенс", "make an excuse|вигадувати виправдання", "make a complaint|подати скаргу",
+        "make arrangements|домовлятися; організовувати", "make friends|заводити друзів", "make room|звільнити місце",
+        "do business|вести справи", "do research|проводити дослідження", "do your best|старатися щосили",
+        "do harm|шкодити", "do a favour|зробити послугу", "do damage|завдати шкоди", "do the shopping|робити покупки",
+        "do without|обходитися без", "do well|досягати успіху", "do exercise|робити вправи"
+      ]
+    },
+    "linking": {
+      "en": "Linking ideas",
+      "uk": "Поєднання думок",
+      "about": { "en": "Words for essays and discussions.", "uk": "Слова для есе й дискусій." },
+      "words": [
+        "moreover|більше того", "furthermore|крім того", "nevertheless|проте", "whereas|тоді як",
+        "consequently|отже; внаслідок", "as a result|у результаті", "in contrast|на відміну від цього",
+        "on the contrary|навпаки", "in spite of|незважаючи на", "due to|через; завдяки", "owing to|через; внаслідок",
+        "regarding|щодо", "in terms of|з погляду", "as well as|а також", "apart from|окрім",
+        "in conclusion|на завершення", "to sum up|підсумовуючи", "firstly|по-перше", "in other words|іншими словами",
+        "for instance|наприклад", "provided that|за умови що", "whereby|за допомогою чого; згідно з яким"
+      ]
+    },
+    "trends": {
+      "en": "Describing trends",
+      "uk": "Опис тенденцій",
+      "about": { "en": "Talking about graphs and change.", "uk": "Як говорити про графіки й зміни." },
+      "words": [
+        "rise|зростання; зростати", "fall sharply|різко впасти", "drop|падіння; падати", "go up|підніматися",
+        "go down|знижуватися", "fluctuate|коливатися", "remain stable|залишатися стабільним", "peak|пік; досягти піку",
+        "steady|стабільний; рівномірний", "gradual|поступовий", "dramatic|різкий; драматичний", "slight|незначний",
+        "considerable|значний", "rapid|швидкий", "trend|тенденція", "figure|цифра; показник", "percentage|відсоток",
+        "proportion|частка; пропорція", "average|середній", "graph|графік", "chart|діаграма", "double|подвоїтися"
+      ]
+    },
+    "punishment": {
+      "en": "Crime and punishment",
+      "uk": "Злочин і покарання",
+      "about": { "en": "Serious crimes and the law.", "uk": "Тяжкі злочини й закон." },
+      "words": [
+        "fraud|шахрайство", "bribery|хабарництво", "bribe|хабар", "smuggling|контрабанда", "kidnap|викрасти (людину)",
+        "hijack|захопити (транспорт)", "assault|напад", "arson|підпал", "offence|правопорушення", "offender|правопорушник",
+        "custody|ув'язнення; опіка", "life sentence|довічне ув'язнення", "community service|громадські роботи",
+        "deterrent|стримувальний засіб", "rehabilitation|реабілітація", "crime rate|рівень злочинності", "investigation|розслідування",
+        "forensic|криміналістичний", "alibi|алібі", "confess|зізнатися", "plead guilty|визнати провину", "parole|умовно-дострокове звільнення"
+      ]
+    },
+    "treatment": {
+      "en": "Medical treatment",
+      "uk": "Лікування",
+      "about": { "en": "Hospitals and treatment.", "uk": "Лікарні й лікування." },
+      "words": [
+        "diagnosis|діагноз", "diagnose|діагностувати", "specialist|фахівець", "surgeon|хірург", "ward|палата",
+        "intensive care|реанімація", "transplant|трансплантація", "anaesthetic|анестезія; знеболювальне", "stitches|шви",
+        "X-ray|рентген", "scan|сканування; обстеження", "chronic|хронічний", "acute|гострий (стан)", "contagious|заразний",
+        "symptoms appear|з'являються симптоми", "dose|доза", "painkiller|знеболювальне", "antibiotic|антибіотик",
+        "recovery|одужання", "rehabilitation centre|реабілітаційний центр", "first aid|перша допомога", "consult|консультуватися"
+      ]
+    },
+    "wildlife": {
+      "en": "Nature and wildlife",
+      "uk": "Природа й дика природа",
+      "about": { "en": "Animals and their world.", "uk": "Тварини та їхній світ." },
+      "words": [
+        "wildlife|дика природа", "mammal|ссавець", "reptile|плазун", "predator|хижак", "prey|здобич",
+        "herd|стадо", "flock|зграя (птахів); отара", "nest|гніздо", "migrate|мігрувати", "hibernate|впадати в сплячку",
+        "breed|розмножуватися; порода", "feather|перо", "fur|хутро", "claw|кіготь", "tail|хвіст", "wing|крило",
+        "beak|дзьоб", "hunt|полювати", "tame|приручений; приручати", "poaching|браконьєрство", "rare species|рідкісний вид",
+        "coral reef|кораловий риф"
+      ]
+    },
+    "urban": {
+      "en": "City life",
+      "uk": "Життя в місті",
+      "about": { "en": "The good and bad sides of cities.", "uk": "Плюси й мінуси міст." },
+      "words": [
+        "urban|міський", "rural|сільський", "inhabitant|мешканець", "resident|житель", "commuting|щоденні поїздки на роботу",
+        "congestion|затори; перевантаженість", "public transport|громадський транспорт", "infrastructure|інфраструктура",
+        "amenities|зручності; інфраструктура", "nightlife|нічне життя", "crowded|людний", "noise pollution|шумове забруднення",
+        "high-rise|багатоповерховий", "outskirts|околиці", "slum|нетрі", "council|міська рада", "pedestrian zone|пішохідна зона",
+        "cycle lane|велодоріжка", "vibrant|жвавий", "anonymity|анонімність", "cost of housing|вартість житла", "gentrification|джентрифікація"
+      ]
+    },
+    "attitudes": {
+      "en": "Emotions and attitudes",
+      "uk": "Емоції й ставлення",
+      "about": { "en": "Subtler ways to describe feelings.", "uk": "Тонші способи описати почуття." },
+      "words": [
+        "enthusiastic|сповнений ентузіазму", "reluctant|неохочий", "optimistic|оптимістичний", "pessimistic|песимістичний",
+        "frustrated|розчарований; знервований", "overwhelmed|приголомшений; перевантажений", "indifferent|байдужий",
+        "sympathetic|співчутливий", "suspicious|підозріливий", "hesitant|нерішучий", "determined|рішучий",
+        "furious|розлючений", "thrilled|у захваті", "devastated|спустошений (горем)", "content|задоволений",
+        "bitter|озлоблений; гіркий", "nostalgic|ностальгійний", "insecure|невпевнений", "resentful|ображений",
+        "passionate|пристрасний", "sceptical|скептичний", "apathetic|апатичний"
+      ]
+    },
+    "argument": {
+      "en": "Persuasion and argument",
+      "uk": "Переконання й аргументи",
+      "about": { "en": "Making your case.", "uk": "Як відстояти свою позицію." },
+      "words": [
+        "claim|твердження; стверджувати", "argue that|стверджувати, що", "convince|переконувати", "justify|виправдовувати; обґрунтовувати",
+        "counterargument|контраргумент", "objection|заперечення", "assumption|припущення", "issue|питання; проблема",
+        "valid|слушний; дійсний", "pros and cons|за і проти", "advantage|перевага", "disadvantage|недолік",
+        "drawback|недолік", "benefit|користь", "outweigh|переважати", "support a view|підтримувати думку",
+        "emphasise|наголошувати", "admit|визнавати", "deny|заперечувати", "contradict|суперечити",
+        "point|аргумент; пункт", "debatable|дискусійний"
+      ]
+    },
+    "foodindustry": {
+      "en": "Food and farming",
+      "uk": "Їжа й сільське господарство",
+      "about": { "en": "Where our food comes from.", "uk": "Звідки береться наша їжа." },
+      "words": [
+        "agriculture|сільське господарство", "crop|урожай; культура", "harvest|збирати врожай; урожай", "livestock|худоба",
+        "fertiliser|добриво", "pesticide|пестицид", "organic farming|органічне землеробство", "genetically modified|генетично модифікований",
+        "food chain|харчовий ланцюг", "food waste|харчові відходи", "shortage|нестача", "famine|голод (масовий)",
+        "self-sufficient|самодостатній", "irrigation|зрошення", "grain|зерно", "dairy farm|молочна ферма",
+        "free-range|вільного вигулу", "supply chain|ланцюг постачання", "processing|переробка", "label|етикетка; маркувати",
+        "additive|харчова добавка", "preservative|консервант"
+      ]
+    },
+    "communicationplus": {
+      "en": "Discussing and negotiating",
+      "uk": "Обговорення й переговори",
+      "about": { "en": "Meetings and reaching agreement.", "uk": "Зустрічі й досягнення згоди." },
+      "words": [
+        "negotiation|переговори", "proposal|пропозиція", "counteroffer|зустрічна пропозиція", "terms|умови",
+        "agreement|угода; згода", "deadlock|глухий кут", "concession|поступка", "consensus|консенсус",
+        "clarify|уточнювати", "summarise|підсумовувати", "interrupt|перебивати", "raise a point|порушити питання",
+        "come to an agreement|дійти згоди", "take into account|брати до уваги", "on behalf of|від імені",
+        "chair a meeting|головувати на зборах", "minutes|протокол (зборів)", "follow up|продовжити; нагадати",
+        "feedback|зворотний зв'язок", "brainstorm|мозковий штурм", "convey|передавати (думку)", "articulate|чітко висловлювати"
+      ]
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-argument-en-uk",
+  "name": "B2 · Persuasion and argument",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Making your case.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-argument-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-argument-en-uk-1",
+   "term": "claim",
+   "translations": [
+    "твердження",
+    "стверджувати"
+   ],
+   "examples": [
+    {
+     "text": "Where do I claim my baggage?",
+     "translation": "Де можна отримати багаж?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-2",
+   "term": "argue that",
+   "translations": [
+    "стверджувати, що"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-3",
+   "term": "convince",
+   "translations": [
+    "переконувати"
+   ],
+   "examples": [
+    {
+     "text": "How can I convince you?",
+     "translation": "Як я можу тебе переконати?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-4",
+   "term": "justify",
+   "translations": [
+    "виправдовувати",
+    "обґрунтовувати"
+   ],
+   "examples": [
+    {
+     "text": "Does the end justify the means?",
+     "translation": "Чи мета виправдовує засоби?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-5",
+   "term": "counterargument",
+   "translations": [
+    "контраргумент"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-6",
+   "term": "objection",
+   "translations": [
+    "заперечення"
+   ],
+   "examples": [
+    {
+     "text": "She had no objection.",
+     "translation": "Вона не заперечувала."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-7",
+   "term": "assumption",
+   "translations": [
+    "припущення"
+   ],
+   "examples": [
+    {
+     "text": "What an insidious assumption!",
+     "translation": "Яке підступне припущення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-8",
+   "term": "issue",
+   "translations": [
+    "питання",
+    "проблема"
+   ],
+   "examples": [
+    {
+     "text": "It's not an issue.",
+     "translation": "Це не проблема."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-9",
+   "term": "valid",
+   "translations": [
+    "слушний",
+    "дійсний"
+   ],
+   "examples": [
+    {
+     "text": "This offer is valid for five days.",
+     "translation": "Ця пропозиція дійсна п'ять днів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-10",
+   "term": "pros and cons",
+   "translations": [
+    "за і проти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-11",
+   "term": "advantage",
+   "translations": [
+    "перевага"
+   ],
+   "examples": [
+    {
+     "text": "We have one advantage.",
+     "translation": "Ми маємо одну перевагу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-12",
+   "term": "disadvantage",
+   "translations": [
+    "недолік"
+   ],
+   "examples": [
+    {
+     "text": "Predictability is a disadvantage of normality.",
+     "translation": "Передбачуваність - вада нормального."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-13",
+   "term": "drawback",
+   "translations": [
+    "недолік"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-14",
+   "term": "benefit",
+   "translations": [
+    "користь"
+   ],
+   "examples": [
+    {
+     "text": "How does this benefit us?",
+     "translation": "Яка нам з цього користь?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-15",
+   "term": "outweigh",
+   "translations": [
+    "переважати"
+   ],
+   "examples": [
+    {
+     "text": "The advantages far outweigh the disadvantages.",
+     "translation": "Переваг значно більше, ніж недоліків."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-16",
+   "term": "support a view",
+   "translations": [
+    "підтримувати думку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-17",
+   "term": "emphasise",
+   "translations": [
+    "наголошувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-18",
+   "term": "admit",
+   "translations": [
+    "визнавати"
+   ],
+   "examples": [
+    {
+     "text": "Come on, admit it.",
+     "translation": "Ну ж бо, визнай це."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-19",
+   "term": "deny",
+   "translations": [
+    "заперечувати"
+   ],
+   "examples": [
+    {
+     "text": "I don't deny that.",
+     "translation": "Я цього не заперечую."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-20",
+   "term": "contradict",
+   "translations": [
+    "суперечити"
+   ],
+   "examples": [
+    {
+     "text": "Allow me to contradict you.",
+     "translation": "Дозвольте мені вам заперечити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-21",
+   "term": "point",
+   "translations": [
+    "аргумент",
+    "пункт"
+   ],
+   "examples": [
+    {
+     "text": "What's your point?",
+     "translation": "До чого це ти?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-argument-en-uk-22",
+   "term": "debatable",
+   "translations": [
+    "дискусійний"
+   ],
+   "examples": [
+    {
+     "text": "That is debatable.",
+     "translation": "Це сумнівно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

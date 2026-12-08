@@ -1,0 +1,244 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-phrasal1-en-uk",
+  "name": "B1 · Phrasal verbs 1",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Common verbs with a particle.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-phrasal1-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-phrasal1-en-uk-1",
+   "term": "look for",
+   "translations": [
+    "шукати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-2",
+   "term": "look after",
+   "translations": [
+    "доглядати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-3",
+   "term": "look forward to",
+   "translations": [
+    "з нетерпінням чекати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-4",
+   "term": "find out",
+   "translations": [
+    "дізнатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-5",
+   "term": "give up",
+   "translations": [
+    "кинути",
+    "здатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-6",
+   "term": "turn on",
+   "translations": [
+    "увімкнути"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-7",
+   "term": "turn off",
+   "translations": [
+    "вимкнути"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-8",
+   "term": "turn up",
+   "translations": [
+    "прийти",
+    "з'явитися",
+    "зробити гучніше"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-9",
+   "term": "turn down",
+   "translations": [
+    "відмовити",
+    "зробити тихіше"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-10",
+   "term": "put on",
+   "translations": [
+    "вдягнути"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-11",
+   "term": "take off",
+   "translations": [
+    "зняти",
+    "злетіти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-12",
+   "term": "pick up",
+   "translations": [
+    "підняти",
+    "забрати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-13",
+   "term": "set off",
+   "translations": [
+    "вирушити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-14",
+   "term": "run out of",
+   "translations": [
+    "закінчитися (про запас)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-15",
+   "term": "carry on",
+   "translations": [
+    "продовжувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-16",
+   "term": "fill in",
+   "translations": [
+    "заповнити (бланк)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-17",
+   "term": "come back",
+   "translations": [
+    "повернутися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-18",
+   "term": "go on",
+   "translations": [
+    "тривати",
+    "продовжувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-19",
+   "term": "grow up",
+   "translations": [
+    "вирости"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-20",
+   "term": "check up on",
+   "translations": [
+    "перевіряти (когось)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-21",
+   "term": "hang up",
+   "translations": [
+    "покласти слухавку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal1-en-uk-22",
+   "term": "sit down",
+   "translations": [
+    "сісти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

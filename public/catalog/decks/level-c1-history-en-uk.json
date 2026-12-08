@@ -1,0 +1,279 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-history-en-uk",
+  "name": "C1 · History",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "The past and how we study it.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-history-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-history-en-uk-1",
+   "term": "era",
+   "translations": [
+    "епоха"
+   ],
+   "examples": [
+    {
+     "text": "It was a different era.",
+     "translation": "Це була інша епоха."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-2",
+   "term": "empire",
+   "translations": [
+    "імперія"
+   ],
+   "examples": [
+    {
+     "text": "It's the end of an empire.",
+     "translation": "Це кінець імперії."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-3",
+   "term": "dynasty",
+   "translations": [
+    "династія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-4",
+   "term": "monarchy",
+   "translations": [
+    "монархія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-5",
+   "term": "revolution",
+   "translations": [
+    "революція"
+   ],
+   "examples": [
+    {
+     "text": "He played an active part in the revolution.",
+     "translation": "Він брав активну участь у революції."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-6",
+   "term": "civilisation",
+   "translations": [
+    "цивілізація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-7",
+   "term": "medieval",
+   "translations": [
+    "середньовічний"
+   ],
+   "examples": [
+    {
+     "text": "I specialize in medieval history.",
+     "translation": "Я спеціалізуюсь на історії середніх віків."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-8",
+   "term": "colony",
+   "translations": [
+    "колонія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-9",
+   "term": "independence",
+   "translations": [
+    "незалежність"
+   ],
+   "examples": [
+    {
+     "text": "People voted for independence.",
+     "translation": "Народ проголосував за незалежність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-10",
+   "term": "archive",
+   "translations": [
+    "архів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-11",
+   "term": "archaeology",
+   "translations": [
+    "археологія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-12",
+   "term": "artefact",
+   "translations": [
+    "артефакт"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-13",
+   "term": "chronicle",
+   "translations": [
+    "хроніка",
+    "літопис"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-14",
+   "term": "decade",
+   "translations": [
+    "десятиліття"
+   ],
+   "examples": [
+    {
+     "text": "Marc is one of the architects who have shaped this decade.",
+     "translation": "Марк є одним з тих архітекторів, які стали знаковими у цьому десятилітті."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-15",
+   "term": "century",
+   "translations": [
+    "століття"
+   ],
+   "examples": [
+    {
+     "text": "A century is one hundred years.",
+     "translation": "Вік — це сто років."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-16",
+   "term": "reign",
+   "translations": [
+    "правління",
+    "правити"
+   ],
+   "examples": [
+    {
+     "text": "His reign was short, but bloody.",
+     "translation": "Її панування було недовгим, але кривавим."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-17",
+   "term": "conquest",
+   "translations": [
+    "завоювання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-18",
+   "term": "uprising",
+   "translations": [
+    "повстання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-19",
+   "term": "legacy",
+   "translations": [
+    "спадщина"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-20",
+   "term": "prehistoric",
+   "translations": [
+    "доісторичний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-21",
+   "term": "turning point",
+   "translations": [
+    "поворотний момент"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-history-en-uk-22",
+   "term": "historian",
+   "translations": [
+    "історик"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

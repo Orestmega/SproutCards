@@ -179,11 +179,11 @@ describe('buildExampleCandidates / chooseUnused', () => {
     expect(list.map((p) => p.en.id)).toEqual(['1', '2']);
   });
 
-  it('prefers a sentence nobody used, falls back to the best one when all are used', () => {
+  it('prefers a sentence nobody used, and gives none when all are used', () => {
     const list = buildExampleCandidates([a, b]).get('weather');
     expect(chooseUnused(list, new Set())?.en.id).toBe('1');
     expect(chooseUnused(list, new Set(['1']))?.en.id).toBe('2');
-    expect(chooseUnused(list, new Set(['1', '2']))?.en.id).toBe('1');
+    expect(chooseUnused(list, new Set(['1', '2']))).toBeNull();
     expect(chooseUnused(undefined, new Set())).toBeNull();
   });
 });

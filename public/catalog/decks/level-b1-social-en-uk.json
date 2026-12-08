@@ -1,0 +1,259 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-social-en-uk",
+  "name": "B1 · Internet and social media",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Life online.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-social-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-social-en-uk-1",
+   "term": "social media",
+   "translations": [
+    "соцмережі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-2",
+   "term": "comment",
+   "translations": [
+    "коментар",
+    "коментувати"
+   ],
+   "examples": [
+    {
+     "text": "I have no comment.",
+     "translation": "Я не маю коментарів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-3",
+   "term": "follower",
+   "translations": [
+    "підписник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-4",
+   "term": "share a post",
+   "translations": [
+    "поширити допис"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-5",
+   "term": "profile",
+   "translations": [
+    "профіль"
+   ],
+   "examples": [
+    {
+     "text": "I try to keep a low profile.",
+     "translation": "Я намагаюся не світитися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-6",
+   "term": "account settings",
+   "translations": [
+    "налаштування акаунта"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-7",
+   "term": "log in",
+   "translations": [
+    "увійти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-8",
+   "term": "log out",
+   "translations": [
+    "вийти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-9",
+   "term": "sign up",
+   "translations": [
+    "зареєструватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-10",
+   "term": "username",
+   "translations": [
+    "ім'я користувача"
+   ],
+   "examples": [
+    {
+     "text": "I forgot my username.",
+     "translation": "Я забув своє ім'я користувача."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-11",
+   "term": "search engine",
+   "translations": [
+    "пошукова система"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-12",
+   "term": "link",
+   "translations": [
+    "посилання"
+   ],
+   "examples": [
+    {
+     "text": "Thanks for the link!",
+     "translation": "Дякую за посилання!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-13",
+   "term": "browser",
+   "translations": [
+    "браузер"
+   ],
+   "examples": [
+    {
+     "text": "No browser is safe.",
+     "translation": "Жоден оглядач не є безпечним."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-14",
+   "term": "subscribe",
+   "translations": [
+    "підписатися"
+   ],
+   "examples": [
+    {
+     "text": "Subscribe to the channel!",
+     "translation": "Підпишись на канал!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-15",
+   "term": "notification",
+   "translations": [
+    "сповіщення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-16",
+   "term": "privacy",
+   "translations": [
+    "приватність"
+   ],
+   "examples": [
+    {
+     "text": "Please respect my privacy.",
+     "translation": "Поважайте моє приватне життя, будь ласка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-17",
+   "term": "update",
+   "translations": [
+    "оновлення",
+    "оновлювати"
+   ],
+   "examples": [
+    {
+     "text": "Update your software.",
+     "translation": "Оновіть своє програмне забезпечення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-18",
+   "term": "viral",
+   "translations": [
+    "вірусний (популярний)"
+   ],
+   "examples": [
+    {
+     "text": "The video went viral.",
+     "translation": "Відео стало вірусним."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-social-en-uk-19",
+   "term": "blog",
+   "translations": [
+    "блог"
+   ],
+   "examples": [
+    {
+     "text": "She's a blog addict.",
+     "translation": "У неї залежність від ведення блогу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

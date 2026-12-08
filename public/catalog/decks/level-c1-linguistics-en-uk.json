@@ -1,0 +1,298 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-linguistics-en-uk",
+  "name": "C1 · Language and linguistics",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Words about language itself.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-linguistics-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-linguistics-en-uk-1",
+   "term": "linguistics",
+   "translations": [
+    "лінгвістика"
+   ],
+   "examples": [
+    {
+     "text": "It's a branch of linguistics.",
+     "translation": "Це галузь лінгвістики."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-2",
+   "term": "grammar rule",
+   "translations": [
+    "граматичне правило"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-3",
+   "term": "vocabulary",
+   "translations": [
+    "лексика",
+    "словниковий запас"
+   ],
+   "examples": [
+    {
+     "text": "The best way to learn new vocabulary is through reading.",
+     "translation": "Найкращий спосіб вивчати нові слова — читання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-4",
+   "term": "pronunciation",
+   "translations": [
+    "вимова"
+   ],
+   "examples": [
+    {
+     "text": "You have good pronunciation.",
+     "translation": "У тебе добра вимова."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-5",
+   "term": "accent",
+   "translations": [
+    "акцент"
+   ],
+   "examples": [
+    {
+     "text": "I love his accent.",
+     "translation": "Я обожнюю його акцент."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-6",
+   "term": "dialect",
+   "translations": [
+    "діалект"
+   ],
+   "examples": [
+    {
+     "text": "What is a dialect?",
+     "translation": "Що таке діалект?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-7",
+   "term": "fluent",
+   "translations": [
+    "вільний (про мову)"
+   ],
+   "examples": [
+    {
+     "text": "Which languages are you fluent in?",
+     "translation": "Якими мовами ти говориш вільно?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-8",
+   "term": "fluency",
+   "translations": [
+    "вільне володіння"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-9",
+   "term": "native speaker",
+   "translations": [
+    "носій мови"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-10",
+   "term": "bilingual",
+   "translations": [
+    "двомовний"
+   ],
+   "examples": [
+    {
+     "text": "Are you bilingual?",
+     "translation": "Ти двомовний?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-11",
+   "term": "syllable",
+   "translations": [
+    "склад"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-12",
+   "term": "vowel",
+   "translations": [
+    "голосний"
+   ],
+   "examples": [
+    {
+     "text": "A schwa represents a neutral vowel.",
+     "translation": "Знаком \"шва\" позначають нейтральний голосний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-13",
+   "term": "consonant",
+   "translations": [
+    "приголосний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-14",
+   "term": "idiom",
+   "translations": [
+    "ідіома"
+   ],
+   "examples": [
+    {
+     "text": "It's a common idiom.",
+     "translation": "Це розповсюджена ідіома."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-15",
+   "term": "slang",
+   "translations": [
+    "сленг"
+   ],
+   "examples": [
+    {
+     "text": "It's fun to learn slang words in foreign languages.",
+     "translation": "Прикольно вчити сленг в іноземних мовах."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-16",
+   "term": "jargon",
+   "translations": [
+    "жаргон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-17",
+   "term": "etymology",
+   "translations": [
+    "етимологія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-18",
+   "term": "synonym",
+   "translations": [
+    "синонім"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-19",
+   "term": "antonym",
+   "translations": [
+    "антонім"
+   ],
+   "examples": [
+    {
+     "text": "The word \"literally\" is an auto-antonym.",
+     "translation": "Слово \"буквально\" - автоантонім."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-20",
+   "term": "literal",
+   "translations": [
+    "буквальний"
+   ],
+   "examples": [
+    {
+     "text": "He explained the literal meaning of the phrase.",
+     "translation": "Він пояснив буквальне значення речення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-21",
+   "term": "figurative",
+   "translations": [
+    "переносний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-linguistics-en-uk-22",
+   "term": "mother tongue",
+   "translations": [
+    "рідна мова"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

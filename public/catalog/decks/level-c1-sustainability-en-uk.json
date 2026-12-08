@@ -1,0 +1,260 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-sustainability-en-uk",
+  "name": "C1 · Sustainability",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Planning for a liveable future.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-sustainability-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-sustainability-en-uk-1",
+   "term": "sustainability",
+   "translations": [
+    "сталість",
+    "сталий розвиток"
+   ],
+   "examples": [
+    {
+     "text": "Bicycles are tools for urban sustainability.",
+     "translation": "Велосипеди — інструменти для сталого розвитку міст."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-2",
+   "term": "carbon neutral",
+   "translations": [
+    "вуглецево нейтральний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-3",
+   "term": "net zero",
+   "translations": [
+    "нульові викиди"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-4",
+   "term": "offset",
+   "translations": [
+    "компенсувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-5",
+   "term": "circular economy",
+   "translations": [
+    "циркулярна економіка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-6",
+   "term": "biodegradable",
+   "translations": [
+    "біорозкладний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-7",
+   "term": "resource depletion",
+   "translations": [
+    "виснаження ресурсів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-8",
+   "term": "mitigation",
+   "translations": [
+    "пом'якшення (наслідків)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-9",
+   "term": "adaptation",
+   "translations": [
+    "адаптація"
+   ],
+   "examples": [
+    {
+     "text": "Evolution is adaptation.",
+     "translation": "Еволюція — це адаптація."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-10",
+   "term": "geothermal",
+   "translations": [
+    "геотермальний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-11",
+   "term": "hydroelectric",
+   "translations": [
+    "гідроелектричний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-12",
+   "term": "emission targets",
+   "translations": [
+    "цілі щодо викидів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-13",
+   "term": "environmental impact",
+   "translations": [
+    "вплив на довкілля"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-14",
+   "term": "conserve",
+   "translations": [
+    "зберігати",
+    "заощаджувати"
+   ],
+   "examples": [
+    {
+     "text": "We've got to conserve water.",
+     "translation": "Нам потрібно берегти воду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-15",
+   "term": "degradation",
+   "translations": [
+    "деградація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-16",
+   "term": "desertification",
+   "translations": [
+    "опустелювання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-17",
+   "term": "overfishing",
+   "translations": [
+    "надмірний вилов риби"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-18",
+   "term": "reforestation",
+   "translations": [
+    "відновлення лісів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-19",
+   "term": "green energy",
+   "translations": [
+    "зелена енергетика"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-20",
+   "term": "sustainably sourced",
+   "translations": [
+    "з відповідальних джерел"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-21",
+   "term": "ecological",
+   "translations": [
+    "екологічний"
+   ],
+   "examples": [
+    {
+     "text": "Permaculture is a branch of ecological design.",
+     "translation": "Пермакультура - це напрям екологічного дизайну."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sustainability-en-uk-22",
+   "term": "regulation",
+   "translations": [
+    "регулювання",
+    "правило"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,260 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-career-en-uk",
+  "name": "B2 · Careers",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Building a working life.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-career-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-career-en-uk-1",
+   "term": "career path",
+   "translations": [
+    "кар'єрний шлях"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-2",
+   "term": "profession",
+   "translations": [
+    "професія"
+   ],
+   "examples": [
+    {
+     "text": "What is your profession?",
+     "translation": "Яка в тебе професія?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-3",
+   "term": "professional",
+   "translations": [
+    "професійний",
+    "фахівець"
+   ],
+   "examples": [
+    {
+     "text": "I'm a professional.",
+     "translation": "Я професіонал."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-4",
+   "term": "workload",
+   "translations": [
+    "навантаження"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-5",
+   "term": "job satisfaction",
+   "translations": [
+    "задоволення від роботи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-6",
+   "term": "job security",
+   "translations": [
+    "стабільність роботи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-7",
+   "term": "self-employed",
+   "translations": [
+    "самозайнятий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-8",
+   "term": "freelance",
+   "translations": [
+    "фриланс",
+    "фрилансер"
+   ],
+   "examples": [
+    {
+     "text": "We're freelance journalists.",
+     "translation": "Ми журналісти-фрілансери."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-9",
+   "term": "resign",
+   "translations": [
+    "звільнитися (за власним бажанням)"
+   ],
+   "examples": [
+    {
+     "text": "I chose to resign.",
+     "translation": "Я вирішив подати у відставку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-10",
+   "term": "redundant",
+   "translations": [
+    "скорочений (з роботи)"
+   ],
+   "examples": [
+    {
+     "text": "He's been made redundant.",
+     "translation": "Його скоротили."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-11",
+   "term": "appraisal",
+   "translations": [
+    "оцінка роботи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-12",
+   "term": "deadline pressure",
+   "translations": [
+    "тиск дедлайнів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-13",
+   "term": "teamwork",
+   "translations": [
+    "командна робота"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-14",
+   "term": "leadership",
+   "translations": [
+    "лідерство"
+   ],
+   "examples": [
+    {
+     "text": "How are you perceived by the leadership?",
+     "translation": "Як тебе сприймає керівництво?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-15",
+   "term": "networking",
+   "translations": [
+    "налагодження зв'язків"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-16",
+   "term": "recruit",
+   "translations": [
+    "наймати",
+    "рекрутер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-17",
+   "term": "headhunter",
+   "translations": [
+    "хедхантер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-18",
+   "term": "flexible hours",
+   "translations": [
+    "гнучкий графік"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-19",
+   "term": "remote work",
+   "translations": [
+    "віддалена робота"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-20",
+   "term": "commission",
+   "translations": [
+    "комісія (винагорода)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-career-en-uk-21",
+   "term": "colleague support",
+   "translations": [
+    "підтримка колег"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,272 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-medicineplus-en-uk",
+  "name": "C1 · Medicine in depth",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Words used by doctors and in research.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-medicineplus-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-medicineplus-en-uk-1",
+   "term": "prognosis",
+   "translations": [
+    "прогноз (перебігу хвороби)"
+   ],
+   "examples": [
+    {
+     "text": "What's the prognosis?",
+     "translation": "Який прогноз?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-2",
+   "term": "pathology",
+   "translations": [
+    "патологія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-3",
+   "term": "immunity",
+   "translations": [
+    "імунітет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-4",
+   "term": "epidemic",
+   "translations": [
+    "епідемія"
+   ],
+   "examples": [
+    {
+     "text": "We have an epidemic.",
+     "translation": "У нас епідемія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-5",
+   "term": "pandemic",
+   "translations": [
+    "пандемія"
+   ],
+   "examples": [
+    {
+     "text": "The pandemic is not over.",
+     "translation": "Пандемія не закінчена."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-6",
+   "term": "outbreak",
+   "translations": [
+    "спалах (хвороби)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-7",
+   "term": "mortality",
+   "translations": [
+    "смертність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-8",
+   "term": "morbidity",
+   "translations": [
+    "захворюваність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-9",
+   "term": "benign",
+   "translations": [
+    "доброякісний"
+   ],
+   "examples": [
+    {
+     "text": "The tumor was benign.",
+     "translation": "Пухлина була доброякісною."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-10",
+   "term": "malignant",
+   "translations": [
+    "злоякісний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-11",
+   "term": "tumour",
+   "translations": [
+    "пухлина"
+   ],
+   "examples": [
+    {
+     "text": "The tumour was benign.",
+     "translation": "Пухлина була доброякісною."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-12",
+   "term": "inflammation",
+   "translations": [
+    "запалення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-13",
+   "term": "chronic pain",
+   "translations": [
+    "хронічний біль"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-14",
+   "term": "remission",
+   "translations": [
+    "ремісія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-15",
+   "term": "relapse",
+   "translations": [
+    "рецидив"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-16",
+   "term": "genetic",
+   "translations": [
+    "генетичний"
+   ],
+   "examples": [
+    {
+     "text": "There seems to be some genetic problem with this animal.",
+     "translation": "Схоже, що у цієї тварини є якісь генетичні порушення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-17",
+   "term": "hereditary",
+   "translations": [
+    "спадковий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-18",
+   "term": "clinical trial",
+   "translations": [
+    "клінічне випробування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-19",
+   "term": "therapeutic",
+   "translations": [
+    "терапевтичний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-20",
+   "term": "palliative",
+   "translations": [
+    "паліативний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-21",
+   "term": "dementia",
+   "translations": [
+    "деменція"
+   ],
+   "examples": [
+    {
+     "text": "Multilingualism may prevent dementia.",
+     "translation": "Багатомовність може запобігти деменції."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-medicineplus-en-uk-22",
+   "term": "metabolism",
+   "translations": [
+    "метаболізм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

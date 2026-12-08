@@ -1,0 +1,305 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-climate-en-uk",
+  "name": "B1 · Weather and climate",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Describing the weather.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-climate-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-climate-en-uk-1",
+   "term": "forecast",
+   "translations": [
+    "прогноз"
+   ],
+   "examples": [
+    {
+     "text": "What's the forecast?",
+     "translation": "Який прогноз?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-2",
+   "term": "sunny",
+   "translations": [
+    "сонячний"
+   ],
+   "examples": [
+    {
+     "text": "It is sunny today.",
+     "translation": "Сьогодні сонячно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-3",
+   "term": "cloudy",
+   "translations": [
+    "хмарний"
+   ],
+   "examples": [
+    {
+     "text": "It will be cloudy.",
+     "translation": "Буде хмарно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-4",
+   "term": "foggy",
+   "translations": [
+    "туманний"
+   ],
+   "examples": [
+    {
+     "text": "Outside it's foggy.",
+     "translation": "Надворі туман."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-5",
+   "term": "fog",
+   "translations": [
+    "туман"
+   ],
+   "examples": [
+    {
+     "text": "We got lost in the fog.",
+     "translation": "Ми заблукали в тумані."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-6",
+   "term": "windy",
+   "translations": [
+    "вітряний"
+   ],
+   "examples": [
+    {
+     "text": "It is windy today.",
+     "translation": "Сьогодні вітряно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-7",
+   "term": "stormy",
+   "translations": [
+    "бурхливий",
+    "грозовий"
+   ],
+   "examples": [
+    {
+     "text": "It's hard to fall asleep on stormy summer nights.",
+     "translation": "В горобині ночі тяжко заснути."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-8",
+   "term": "thunder",
+   "translations": [
+    "грім"
+   ],
+   "examples": [
+    {
+     "text": "Lightning precedes thunder.",
+     "translation": "Грім лунає після блискавки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-9",
+   "term": "lightning",
+   "translations": [
+    "блискавка"
+   ],
+   "examples": [
+    {
+     "text": "The lightning flashed.",
+     "translation": "Блиснула блискавка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-10",
+   "term": "heavy rain",
+   "translations": [
+    "сильний дощ"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-11",
+   "term": "frost",
+   "translations": [
+    "мороз",
+    "іній"
+   ],
+   "examples": [
+    {
+     "text": "The frost was such that the birds fell on the fly.",
+     "translation": "Було так зимно що замерзлі птахи падали просто з неба."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-12",
+   "term": "ice",
+   "translations": [
+    "лід"
+   ],
+   "examples": [
+    {
+     "text": "I have an ice bag.",
+     "translation": "В мене є пакет льоду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-13",
+   "term": "freezing",
+   "translations": [
+    "морозний",
+    "дуже холодний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-14",
+   "term": "humid",
+   "translations": [
+    "вологий"
+   ],
+   "examples": [
+    {
+     "text": "The air was humid.",
+     "translation": "Повітря було вологе."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-15",
+   "term": "heatwave",
+   "translations": [
+    "спека"
+   ],
+   "examples": [
+    {
+     "text": "The little dog drank all of his water during the heatwave.",
+     "translation": "Маленький собачка випив усю свою воду під час спекотного сезону."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-16",
+   "term": "climate",
+   "translations": [
+    "клімат"
+   ],
+   "examples": [
+    {
+     "text": "Has the climate changed?",
+     "translation": "Клімат змінився?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-17",
+   "term": "tropical",
+   "translations": [
+    "тропічний"
+   ],
+   "examples": [
+    {
+     "text": "I need an expert on tropical plants.",
+     "translation": "Мені потрібен експерт з тропічних рослин."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-18",
+   "term": "pour down",
+   "translations": [
+    "лити як з відра"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-19",
+   "term": "melt",
+   "translations": [
+    "танути"
+   ],
+   "examples": [
+    {
+     "text": "Snow has begun to melt.",
+     "translation": "Сніг почав танути."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-climate-en-uk-20",
+   "term": "rainbow",
+   "translations": [
+    "веселка"
+   ],
+   "examples": [
+    {
+     "text": "The rainbow is colorful.",
+     "translation": "Веселка різнобарвна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

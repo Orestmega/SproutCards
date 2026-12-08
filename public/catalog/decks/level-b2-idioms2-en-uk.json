@@ -1,0 +1,239 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-idioms2-en-uk",
+  "name": "B2 · Idioms 2",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "More idioms for conversation.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-idioms2-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-idioms2-en-uk-1",
+   "term": "beat around the bush",
+   "translations": [
+    "ходити манівцями"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-2",
+   "term": "bite off more than you can chew",
+   "translations": [
+    "братися за непосильне"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-3",
+   "term": "burn the midnight oil",
+   "translations": [
+    "працювати до пізньої ночі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-4",
+   "term": "cut corners",
+   "translations": [
+    "халтурити",
+    "економити на якості"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-5",
+   "term": "go the extra mile",
+   "translations": [
+    "докласти додаткових зусиль"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-6",
+   "term": "hit the nail on the head",
+   "translations": [
+    "влучити в саму точку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-7",
+   "term": "jump on the bandwagon",
+   "translations": [
+    "приєднатися до модного"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-8",
+   "term": "kill two birds with one stone",
+   "translations": [
+    "убити двох зайців"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-9",
+   "term": "miss the boat",
+   "translations": [
+    "проґавити нагоду"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-10",
+   "term": "on the fence",
+   "translations": [
+    "вагатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-11",
+   "term": "sit on the fence",
+   "translations": [
+    "займати нейтральну позицію"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-12",
+   "term": "speak of the devil",
+   "translations": [
+    "про вовка помовка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-13",
+   "term": "take it with a pinch of salt",
+   "translations": [
+    "ставитися скептично"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-14",
+   "term": "the ball is in your court",
+   "translations": [
+    "тепер твій хід"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-15",
+   "term": "throw in the towel",
+   "translations": [
+    "здатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-16",
+   "term": "up in the air",
+   "translations": [
+    "невирішений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-17",
+   "term": "a long shot",
+   "translations": [
+    "малоймовірна спроба"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-18",
+   "term": "back to square one",
+   "translations": [
+    "повернутися на початок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-19",
+   "term": "face the music",
+   "translations": [
+    "відповідати за наслідки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-20",
+   "term": "get the hang of",
+   "translations": [
+    "набити руку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-21",
+   "term": "in the long run",
+   "translations": [
+    "зрештою",
+    "у довгостроковій перспективі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms2-en-uk-22",
+   "term": "rule of thumb",
+   "translations": [
+    "практичне правило"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

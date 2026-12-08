@@ -1,0 +1,249 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-economics-en-uk",
+  "name": "C1 · Economics",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "How economies are studied.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-economics-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-economics-en-uk-1",
+   "term": "macroeconomics",
+   "translations": [
+    "макроекономіка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-2",
+   "term": "microeconomics",
+   "translations": [
+    "мікроекономіка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-3",
+   "term": "gross domestic product",
+   "translations": [
+    "валовий внутрішній продукт"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-4",
+   "term": "deflation",
+   "translations": [
+    "дефляція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-5",
+   "term": "stagnation",
+   "translations": [
+    "стагнація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-6",
+   "term": "monopoly",
+   "translations": [
+    "монополія"
+   ],
+   "examples": [
+    {
+     "text": "Nobody has a monopoly on truth.",
+     "translation": "Ніхто не має монополії на правду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-7",
+   "term": "free market",
+   "translations": [
+    "вільний ринок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-8",
+   "term": "incentive",
+   "translations": [
+    "стимул"
+   ],
+   "examples": [
+    {
+     "text": "The workers have no incentive to work harder.",
+     "translation": "У робітників немає стимулів, щоб працювати наполегливіше."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-9",
+   "term": "scarcity",
+   "translations": [
+    "дефіцит",
+    "рідкісність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-10",
+   "term": "opportunity cost",
+   "translations": [
+    "альтернативна вартість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-11",
+   "term": "equilibrium",
+   "translations": [
+    "рівновага"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-12",
+   "term": "elasticity",
+   "translations": [
+    "еластичність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-13",
+   "term": "purchasing power",
+   "translations": [
+    "купівельна спроможність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-14",
+   "term": "tariff",
+   "translations": [
+    "тариф (мито)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-15",
+   "term": "protectionism",
+   "translations": [
+    "протекціонізм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-16",
+   "term": "globalisation",
+   "translations": [
+    "глобалізація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-17",
+   "term": "deficit",
+   "translations": [
+    "дефіцит (бюджету)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-18",
+   "term": "surplus",
+   "translations": [
+    "профіцит",
+    "надлишок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-19",
+   "term": "privatisation",
+   "translations": [
+    "приватизація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-20",
+   "term": "nationalise",
+   "translations": [
+    "націоналізувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-21",
+   "term": "labour market",
+   "translations": [
+    "ринок праці"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-economics-en-uk-22",
+   "term": "productivity growth",
+   "translations": [
+    "зростання продуктивності"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

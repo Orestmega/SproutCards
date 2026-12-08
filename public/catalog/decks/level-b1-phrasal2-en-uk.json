@@ -1,0 +1,243 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-phrasal2-en-uk",
+  "name": "B1 · Phrasal verbs 2",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "More verbs with a particle.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-phrasal2-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-phrasal2-en-uk-1",
+   "term": "break up",
+   "translations": [
+    "розійтися",
+    "розлучитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-2",
+   "term": "bring up",
+   "translations": [
+    "виховувати",
+    "порушити (тему)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-3",
+   "term": "call back",
+   "translations": [
+    "передзвонити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-4",
+   "term": "come across",
+   "translations": [
+    "натрапити на"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-5",
+   "term": "cut down on",
+   "translations": [
+    "скоротити (споживання)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-6",
+   "term": "drop off",
+   "translations": [
+    "підвезти",
+    "залишити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-7",
+   "term": "end up",
+   "translations": [
+    "зрештою опинитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-8",
+   "term": "get over",
+   "translations": [
+    "оговтатися від"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-9",
+   "term": "get along with",
+   "translations": [
+    "ладнати з"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-10",
+   "term": "go through",
+   "translations": [
+    "пройти через",
+    "переглянути"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-11",
+   "term": "hold on",
+   "translations": [
+    "зачекати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-12",
+   "term": "keep up with",
+   "translations": [
+    "не відставати від"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-13",
+   "term": "let down",
+   "translations": [
+    "підвести (когось)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-14",
+   "term": "make up",
+   "translations": [
+    "вигадати",
+    "помиритися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-15",
+   "term": "put off",
+   "translations": [
+    "відкласти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-16",
+   "term": "put up with",
+   "translations": [
+    "терпіти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-17",
+   "term": "run into",
+   "translations": [
+    "випадково зустріти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-18",
+   "term": "show off",
+   "translations": [
+    "хизуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-19",
+   "term": "sort out",
+   "translations": [
+    "владнати",
+    "розібратися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-20",
+   "term": "take up",
+   "translations": [
+    "почати займатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-21",
+   "term": "work out how",
+   "translations": [
+    "з'ясувати як"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phrasal2-en-uk-22",
+   "term": "write down",
+   "translations": [
+    "записати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

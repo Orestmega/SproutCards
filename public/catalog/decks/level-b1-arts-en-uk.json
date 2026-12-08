@@ -1,0 +1,320 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-arts-en-uk",
+  "name": "B1 · Arts and culture",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Museums, books and performances.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-arts-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-arts-en-uk-1",
+   "term": "exhibition",
+   "translations": [
+    "виставка"
+   ],
+   "examples": [
+    {
+     "text": "The exhibition is already open.",
+     "translation": "Виставка вже відкрита."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-2",
+   "term": "painter",
+   "translations": [
+    "художник"
+   ],
+   "examples": [
+    {
+     "text": "My wish is to be a painter.",
+     "translation": "Я сподіваюся стати художником."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-3",
+   "term": "sculpture",
+   "translations": [
+    "скульптура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-4",
+   "term": "portrait",
+   "translations": [
+    "портрет"
+   ],
+   "examples": [
+    {
+     "text": "Do you see the portrait?",
+     "translation": "Ти бачиш портрет?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-5",
+   "term": "novel",
+   "translations": [
+    "роман"
+   ],
+   "examples": [
+    {
+     "text": "What a novel idea!",
+     "translation": "Яка новітня ідея!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-6",
+   "term": "poem",
+   "translations": [
+    "вірш"
+   ],
+   "examples": [
+    {
+     "text": "Who's that poem by?",
+     "translation": "Хто написав цього вірша?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-7",
+   "term": "poet",
+   "translations": [
+    "поет"
+   ],
+   "examples": [
+    {
+     "text": "The poet writes poems.",
+     "translation": "Поет пише вірші."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-8",
+   "term": "author",
+   "translations": [
+    "автор"
+   ],
+   "examples": [
+    {
+     "text": "Who is your favorite author?",
+     "translation": "Хто твій улюблений автор?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-9",
+   "term": "performance",
+   "translations": [
+    "вистава",
+    "виконання"
+   ],
+   "examples": [
+    {
+     "text": "Has the performance started yet?",
+     "translation": "Вистава вже почалася?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-10",
+   "term": "orchestra",
+   "translations": [
+    "оркестр"
+   ],
+   "examples": [
+    {
+     "text": "The orchestra played well.",
+     "translation": "Оркестр грав добре."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-11",
+   "term": "opera",
+   "translations": [
+    "опера"
+   ],
+   "examples": [
+    {
+     "text": "I don't get opera.",
+     "translation": "Я не розумію оперу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-12",
+   "term": "ballet",
+   "translations": [
+    "балет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-13",
+   "term": "culture",
+   "translations": [
+    "культура"
+   ],
+   "examples": [
+    {
+     "text": "No culture is perfect.",
+     "translation": "Жодна культура не ідеальна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-14",
+   "term": "masterpiece",
+   "translations": [
+    "шедевр"
+   ],
+   "examples": [
+    {
+     "text": "This is a true masterpiece.",
+     "translation": "Це справжній шедевр."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-15",
+   "term": "review",
+   "translations": [
+    "рецензія",
+    "відгук"
+   ],
+   "examples": [
+    {
+     "text": "You can leave a review.",
+     "translation": "Ви можете залишити відгук."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-16",
+   "term": "critic",
+   "translations": [
+    "критик"
+   ],
+   "examples": [
+    {
+     "text": "Everybody's a critic.",
+     "translation": "Критикувати може кожен."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-17",
+   "term": "plot",
+   "translations": [
+    "сюжет"
+   ],
+   "examples": [
+    {
+     "text": "The plot thickens.",
+     "translation": "Інтрига набирає оберти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-18",
+   "term": "character",
+   "translations": [
+    "персонаж"
+   ],
+   "examples": [
+    {
+     "text": "He's a strange character.",
+     "translation": "Він дивакуватий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-19",
+   "term": "scene",
+   "translations": [
+    "сцена",
+    "епізод"
+   ],
+   "examples": [
+    {
+     "text": "Don't make a scene.",
+     "translation": "Не влаштовуй сцени."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-20",
+   "term": "rehearsal",
+   "translations": [
+    "репетиція"
+   ],
+   "examples": [
+    {
+     "text": "Rehearsal is no fun.",
+     "translation": "Репетиції - це не весело."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-arts-en-uk-21",
+   "term": "applause",
+   "translations": [
+    "оплески"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,249 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-sociology-en-uk",
+  "name": "C1 · Sociology",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "How societies work.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-sociology-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-sociology-en-uk-1",
+   "term": "social mobility",
+   "translations": [
+    "соціальна мобільність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-2",
+   "term": "stratification",
+   "translations": [
+    "розшарування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-3",
+   "term": "marginalised",
+   "translations": [
+    "маргіналізований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-4",
+   "term": "stereotype",
+   "translations": [
+    "стереотип"
+   ],
+   "examples": [
+    {
+     "text": "It's an old stereotype.",
+     "translation": "Це старий стереотип."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-5",
+   "term": "norm",
+   "translations": [
+    "норма"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-6",
+   "term": "deviance",
+   "translations": [
+    "відхилення від норми"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-7",
+   "term": "socialisation",
+   "translations": [
+    "соціалізація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-8",
+   "term": "demographic",
+   "translations": [
+    "демографічний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-9",
+   "term": "affluent",
+   "translations": [
+    "заможний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-10",
+   "term": "deprivation",
+   "translations": [
+    "позбавлення",
+    "злидні"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-11",
+   "term": "exclusion",
+   "translations": [
+    "виключення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-12",
+   "term": "inclusion",
+   "translations": [
+    "інклюзія",
+    "включення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-13",
+   "term": "multicultural",
+   "translations": [
+    "багатокультурний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-14",
+   "term": "assimilation",
+   "translations": [
+    "асиміляція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-15",
+   "term": "ethnicity",
+   "translations": [
+    "етнічна приналежність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-16",
+   "term": "kinship",
+   "translations": [
+    "спорідненість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-17",
+   "term": "patriarchy",
+   "translations": [
+    "патріархат"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-18",
+   "term": "civic",
+   "translations": [
+    "громадянський"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-19",
+   "term": "grassroots",
+   "translations": [
+    "низовий (рух)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-20",
+   "term": "upbringing",
+   "translations": [
+    "виховання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-21",
+   "term": "secular",
+   "translations": [
+    "світський"
+   ],
+   "examples": [
+    {
+     "text": "Christmas isn't a secular holiday.",
+     "translation": "Різдво — не світське свято."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-sociology-en-uk-22",
+   "term": "collective",
+   "translations": [
+    "колективний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

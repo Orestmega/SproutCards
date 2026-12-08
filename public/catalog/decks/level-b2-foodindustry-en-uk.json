@@ -1,0 +1,275 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-foodindustry-en-uk",
+  "name": "B2 · Food and farming",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Where our food comes from.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-foodindustry-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-foodindustry-en-uk-1",
+   "term": "agriculture",
+   "translations": [
+    "сільське господарство"
+   ],
+   "examples": [
+    {
+     "text": "He is studying agriculture.",
+     "translation": "Він вивчає сільське господарство."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-2",
+   "term": "crop",
+   "translations": [
+    "урожай",
+    "культура"
+   ],
+   "examples": [
+    {
+     "text": "We had a bumper crop this year.",
+     "translation": "Ми мали цього року величезний врожай."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-3",
+   "term": "harvest",
+   "translations": [
+    "збирати врожай",
+    "урожай"
+   ],
+   "examples": [
+    {
+     "text": "Hail destroyed the harvest.",
+     "translation": "Град знищив урожай."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-4",
+   "term": "livestock",
+   "translations": [
+    "худоба"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-5",
+   "term": "fertiliser",
+   "translations": [
+    "добриво"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-6",
+   "term": "pesticide",
+   "translations": [
+    "пестицид"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-7",
+   "term": "organic farming",
+   "translations": [
+    "органічне землеробство"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-8",
+   "term": "genetically modified",
+   "translations": [
+    "генетично модифікований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-9",
+   "term": "food chain",
+   "translations": [
+    "харчовий ланцюг"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-10",
+   "term": "food waste",
+   "translations": [
+    "харчові відходи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-11",
+   "term": "shortage",
+   "translations": [
+    "нестача"
+   ],
+   "examples": [
+    {
+     "text": "There's no shortage of possible suspects.",
+     "translation": "Потенційних підозрюваних не бракує."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-12",
+   "term": "famine",
+   "translations": [
+    "голод (масовий)"
+   ],
+   "examples": [
+    {
+     "text": "Famine stared us in the face.",
+     "translation": "Нам загрожував голод."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-13",
+   "term": "self-sufficient",
+   "translations": [
+    "самодостатній"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-14",
+   "term": "irrigation",
+   "translations": [
+    "зрошення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-15",
+   "term": "grain",
+   "translations": [
+    "зерно"
+   ],
+   "examples": [
+    {
+     "text": "Rye was called the grain of poverty.",
+     "translation": "Жито називали зерном злидарів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-16",
+   "term": "dairy farm",
+   "translations": [
+    "молочна ферма"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-17",
+   "term": "free-range",
+   "translations": [
+    "вільного вигулу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-18",
+   "term": "supply chain",
+   "translations": [
+    "ланцюг постачання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-19",
+   "term": "processing",
+   "translations": [
+    "переробка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-20",
+   "term": "label",
+   "translations": [
+    "етикетка",
+    "маркувати"
+   ],
+   "examples": [
+    {
+     "text": "There's a label on the jar.",
+     "translation": "На банці є етикетка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-21",
+   "term": "additive",
+   "translations": [
+    "харчова добавка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-foodindustry-en-uk-22",
+   "term": "preservative",
+   "translations": [
+    "консервант"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

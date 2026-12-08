@@ -1,0 +1,265 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-business-en-uk",
+  "name": "B2 · Business",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Companies, markets and deals.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-business-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-business-en-uk-1",
+   "term": "profit",
+   "translations": [
+    "прибуток"
+   ],
+   "examples": [
+    {
+     "text": "Profit is better than fame.",
+     "translation": "Вигода краще ніж слава."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-2",
+   "term": "loss",
+   "translations": [
+    "збиток"
+   ],
+   "examples": [
+    {
+     "text": "That's a big loss.",
+     "translation": "Це величезна втрата."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-3",
+   "term": "revenue",
+   "translations": [
+    "виручка",
+    "дохід"
+   ],
+   "examples": [
+    {
+     "text": "His revenue doubled after retirement.",
+     "translation": "Його дохід подвоївся після того, як він вийшов на пенсію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-4",
+   "term": "turnover",
+   "translations": [
+    "оборот"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-5",
+   "term": "market share",
+   "translations": [
+    "частка ринку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-6",
+   "term": "competitor",
+   "translations": [
+    "конкурент"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-7",
+   "term": "competition",
+   "translations": [
+    "конкуренція"
+   ],
+   "examples": [
+    {
+     "text": "Who won the competition?",
+     "translation": "Хто виграв змагання?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-8",
+   "term": "supplier",
+   "translations": [
+    "постачальник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-9",
+   "term": "brand awareness",
+   "translations": [
+    "впізнаваність бренду"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-10",
+   "term": "launch",
+   "translations": [
+    "запуск",
+    "запускати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-11",
+   "term": "merger",
+   "translations": [
+    "злиття (компаній)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-12",
+   "term": "takeover",
+   "translations": [
+    "поглинання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-13",
+   "term": "shareholder",
+   "translations": [
+    "акціонер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-14",
+   "term": "headquarters",
+   "translations": [
+    "штаб-квартира"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-15",
+   "term": "entrepreneur",
+   "translations": [
+    "підприємець"
+   ],
+   "examples": [
+    {
+     "text": "I am an entrepreneur.",
+     "translation": "Я підприємець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-16",
+   "term": "start-up",
+   "translations": [
+    "стартап"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-17",
+   "term": "invest in",
+   "translations": [
+    "інвестувати в"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-18",
+   "term": "deal",
+   "translations": [
+    "угода"
+   ],
+   "examples": [
+    {
+     "text": "Deal us the cards.",
+     "translation": "Роздай нам картки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-19",
+   "term": "sales figures",
+   "translations": [
+    "показники продажів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-20",
+   "term": "target",
+   "translations": [
+    "ціль",
+    "цільовий"
+   ],
+   "examples": [
+    {
+     "text": "Which is your target?",
+     "translation": "Яка твоя мета?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-business-en-uk-21",
+   "term": "outsource",
+   "translations": [
+    "передавати на аутсорс"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

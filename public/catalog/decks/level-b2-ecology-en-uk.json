@@ -1,0 +1,263 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-ecology-en-uk",
+  "name": "B2 · Environmental issues",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Threats to the planet and solutions.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-ecology-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-ecology-en-uk-1",
+   "term": "emissions",
+   "translations": [
+    "викиди"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-2",
+   "term": "greenhouse gas",
+   "translations": [
+    "парниковий газ"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-3",
+   "term": "fossil fuels",
+   "translations": [
+    "викопне паливо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-4",
+   "term": "renewable",
+   "translations": [
+    "відновлюваний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-5",
+   "term": "sustainable",
+   "translations": [
+    "сталий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-6",
+   "term": "deforestation",
+   "translations": [
+    "вирубка лісів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-7",
+   "term": "extinction",
+   "translations": [
+    "вимирання"
+   ],
+   "examples": [
+    {
+     "text": "Many species of insects are on the verge of extinction.",
+     "translation": "Багато видів комах знаходяться на межі зникнення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-8",
+   "term": "habitat",
+   "translations": [
+    "середовище існування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-9",
+   "term": "biodiversity",
+   "translations": [
+    "біорізноманіття"
+   ],
+   "examples": [
+    {
+     "text": "The loss of biodiversity is accelerating.",
+     "translation": "Втрата біорізноманіття прискорюється."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-10",
+   "term": "conservation",
+   "translations": [
+    "збереження (природи)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-11",
+   "term": "ecosystem",
+   "translations": [
+    "екосистема"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-12",
+   "term": "contaminate",
+   "translations": [
+    "забруднювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-13",
+   "term": "toxic",
+   "translations": [
+    "токсичний"
+   ],
+   "examples": [
+    {
+     "text": "Chauvinism is toxic.",
+     "translation": "Шовінізм токсичний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-14",
+   "term": "landfill",
+   "translations": [
+    "звалище"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-15",
+   "term": "carbon footprint",
+   "translations": [
+    "вуглецевий слід"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-16",
+   "term": "climate crisis",
+   "translations": [
+    "кліматична криза"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-17",
+   "term": "sea level",
+   "translations": [
+    "рівень моря"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-18",
+   "term": "wildfire",
+   "translations": [
+    "лісова пожежа"
+   ],
+   "examples": [
+    {
+     "text": "The news spread like wildfire.",
+     "translation": "Новина поширилася як лісова пожежа."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-19",
+   "term": "ban",
+   "translations": [
+    "заборона",
+    "забороняти"
+   ],
+   "examples": [
+    {
+     "text": "Fascists ban books.",
+     "translation": "Фашисти забороняють книжки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-20",
+   "term": "eco-friendly",
+   "translations": [
+    "екологічний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-21",
+   "term": "environmentalist",
+   "translations": [
+    "еколог (активіст)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-ecology-en-uk-22",
+   "term": "depletion",
+   "translations": [
+    "виснаження"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

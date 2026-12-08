@@ -1,0 +1,271 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-lawadvanced-en-uk",
+  "name": "C1 · Legal language",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Contracts, rights and courts.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-lawadvanced-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-lawadvanced-en-uk-1",
+   "term": "clause",
+   "translations": [
+    "пункт (договору)"
+   ],
+   "examples": [
+    {
+     "text": "That's a clause, not a phrase.",
+     "translation": "Це мовний зворот, а не речення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-2",
+   "term": "breach",
+   "translations": [
+    "порушення",
+    "порушувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-3",
+   "term": "liable",
+   "translations": [
+    "відповідальний (юридично)"
+   ],
+   "examples": [
+    {
+     "text": "These articles are liable to duty.",
+     "translation": "Дані предмети підлягають обкладанню митом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-4",
+   "term": "plaintiff",
+   "translations": [
+    "позивач"
+   ],
+   "examples": [
+    {
+     "text": "Who is the plaintiff in this trial?",
+     "translation": "Хто позивач на цьому процесі?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-5",
+   "term": "litigation",
+   "translations": [
+    "судовий розгляд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-6",
+   "term": "settlement",
+   "translations": [
+    "врегулювання",
+    "мирова угода"
+   ],
+   "examples": [
+    {
+     "text": "The settlement is a matter of time.",
+     "translation": "Врегулювання - це справа часу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-7",
+   "term": "precedent",
+   "translations": [
+    "прецедент"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-8",
+   "term": "jurisdiction",
+   "translations": [
+    "юрисдикція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-9",
+   "term": "statute",
+   "translations": [
+    "закон",
+    "статут"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-10",
+   "term": "legally binding",
+   "translations": [
+    "юридично обов'язковий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-11",
+   "term": "null and void",
+   "translations": [
+    "недійсний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-12",
+   "term": "intellectual property",
+   "translations": [
+    "інтелектуальна власність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-13",
+   "term": "copyright",
+   "translations": [
+    "авторське право"
+   ],
+   "examples": [
+    {
+     "text": "I don't believe in copyright.",
+     "translation": "Я не вірю в авторське право."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-14",
+   "term": "patent",
+   "translations": [
+    "патент"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-15",
+   "term": "trademark",
+   "translations": [
+    "торговельна марка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-16",
+   "term": "waiver",
+   "translations": [
+    "відмова (від права)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-17",
+   "term": "indemnity",
+   "translations": [
+    "відшкодування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-18",
+   "term": "arbitration",
+   "translations": [
+    "арбітраж"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-19",
+   "term": "testimony",
+   "translations": [
+    "свідчення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-20",
+   "term": "acquittal",
+   "translations": [
+    "виправдання (судом)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-21",
+   "term": "plea",
+   "translations": [
+    "заява (підсудного)",
+    "благання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-lawadvanced-en-uk-22",
+   "term": "enforce",
+   "translations": [
+    "забезпечувати виконання"
+   ],
+   "examples": [
+    {
+     "text": "I enforce the rules even though I don't agree with them all.",
+     "translation": "Я слідкую за дотриманням правил, навіть коли я не згоден з ними всіма."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,284 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-consumer-en-uk",
+  "name": "B1 · Buying and selling",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Shops, quality and complaints.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-consumer-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-consumer-en-uk-1",
+   "term": "product",
+   "translations": [
+    "продукт",
+    "товар"
+   ],
+   "examples": [
+    {
+     "text": "It is a brand new product.",
+     "translation": "Це абсолютно новий продукт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-2",
+   "term": "goods",
+   "translations": [
+    "товари"
+   ],
+   "examples": [
+    {
+     "text": "Don't touch the goods.",
+     "translation": "Не чіпайте руками товар!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-3",
+   "term": "quality",
+   "translations": [
+    "якість"
+   ],
+   "examples": [
+    {
+     "text": "We improved the quality.",
+     "translation": "Ми підвищили якість."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-4",
+   "term": "guarantee",
+   "translations": [
+    "гарантія"
+   ],
+   "examples": [
+    {
+     "text": "You've got my personal guarantee.",
+     "translation": "Ти отримав мої персональні гарантії."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-5",
+   "term": "second-hand",
+   "translations": [
+    "вживаний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-6",
+   "term": "deliver",
+   "translations": [
+    "доставляти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-7",
+   "term": "delivery",
+   "translations": [
+    "доставка"
+   ],
+   "examples": [
+    {
+     "text": "Is the delivery free?",
+     "translation": "Доставка безкоштовна?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-8",
+   "term": "order online",
+   "translations": [
+    "замовити онлайн"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-9",
+   "term": "exchange",
+   "translations": [
+    "обмінювати",
+    "обмін"
+   ],
+   "examples": [
+    {
+     "text": "What is the exchange rate?",
+     "translation": "Який курс обміну?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-10",
+   "term": "faulty",
+   "translations": [
+    "несправний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-11",
+   "term": "packaging",
+   "translations": [
+    "упаковка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-12",
+   "term": "advertisement",
+   "translations": [
+    "реклама"
+   ],
+   "examples": [
+    {
+     "text": "A resume is just an advertisement.",
+     "translation": "Резюме — це лише реклама."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-13",
+   "term": "consumer",
+   "translations": [
+    "споживач"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-14",
+   "term": "value for money",
+   "translations": [
+    "вигідна ціна (за якість)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-15",
+   "term": "special offer",
+   "translations": [
+    "спецпропозиція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-16",
+   "term": "out of stock",
+   "translations": [
+    "немає в наявності"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-17",
+   "term": "in stock",
+   "translations": [
+    "є в наявності"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-18",
+   "term": "compare",
+   "translations": [
+    "порівнювати"
+   ],
+   "examples": [
+    {
+     "text": "Compare the facts.",
+     "translation": "Порівняй факти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-19",
+   "term": "retailer",
+   "translations": [
+    "роздрібний продавець"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-20",
+   "term": "owner",
+   "translations": [
+    "власник"
+   ],
+   "examples": [
+    {
+     "text": "I'm not the owner.",
+     "translation": "Я не господар."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-21",
+   "term": "manufacturer",
+   "translations": [
+    "виробник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-consumer-en-uk-22",
+   "term": "auction",
+   "translations": [
+    "аукціон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

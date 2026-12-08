@@ -1,0 +1,283 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-international-en-uk",
+  "name": "C1 · International relations",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Countries and diplomacy.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-international-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-international-en-uk-1",
+   "term": "diplomacy",
+   "translations": [
+    "дипломатія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-2",
+   "term": "diplomat",
+   "translations": [
+    "дипломат"
+   ],
+   "examples": [
+    {
+     "text": "He has spent most of his working life as a diplomat.",
+     "translation": "Більшу частину своєї кар’єри він був дипломатом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-3",
+   "term": "ambassador",
+   "translations": [
+    "посол"
+   ],
+   "examples": [
+    {
+     "text": "The ambassador returned.",
+     "translation": "Посол повернувся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-4",
+   "term": "treaty",
+   "translations": [
+    "договір (міжнародний)"
+   ],
+   "examples": [
+    {
+     "text": "This treaty ensures peace.",
+     "translation": "Цей договір забезпечує мир."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-5",
+   "term": "alliance",
+   "translations": [
+    "альянс"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-6",
+   "term": "sanctions",
+   "translations": [
+    "санкції"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-7",
+   "term": "ceasefire",
+   "translations": [
+    "припинення вогню"
+   ],
+   "examples": [
+    {
+     "text": "A ceasefire was declared.",
+     "translation": "Було оголошено припинення вогню."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-8",
+   "term": "negotiations",
+   "translations": [
+    "переговори"
+   ],
+   "examples": [
+    {
+     "text": "The negotiations have ended.",
+     "translation": "Переговори закінчилися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-9",
+   "term": "summit",
+   "translations": [
+    "саміт"
+   ],
+   "examples": [
+    {
+     "text": "We hope to reach the summit before it gets dark.",
+     "translation": "Ми сподіваємося піднятися на вершину, поки не стало темно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-10",
+   "term": "humanitarian aid",
+   "translations": [
+    "гуманітарна допомога"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-11",
+   "term": "foreign policy",
+   "translations": [
+    "зовнішня політика"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-12",
+   "term": "territory",
+   "translations": [
+    "територія"
+   ],
+   "examples": [
+    {
+     "text": "Expand your territory.",
+     "translation": "Розширте вашу територію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-13",
+   "term": "annex",
+   "translations": [
+    "анексувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-14",
+   "term": "occupation",
+   "translations": [
+    "окупація"
+   ],
+   "examples": [
+    {
+     "text": "What's your occupation?",
+     "translation": "Яка твоя професія?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-15",
+   "term": "invasion",
+   "translations": [
+    "вторгнення"
+   ],
+   "examples": [
+    {
+     "text": "It's a fort built to defend the town from invasion.",
+     "translation": "Це форт, що був збудований для захисту міста від вторгнення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-16",
+   "term": "sovereign state",
+   "translations": [
+    "суверенна держава"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-17",
+   "term": "peacekeeping",
+   "translations": [
+    "миротворчий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-18",
+   "term": "superpower",
+   "translations": [
+    "наддержава"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-19",
+   "term": "bilateral",
+   "translations": [
+    "двосторонній"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-20",
+   "term": "multilateral",
+   "translations": [
+    "багатосторонній"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-21",
+   "term": "envoy",
+   "translations": [
+    "посланець",
+    "спецпредставник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-international-en-uk-22",
+   "term": "escalation",
+   "translations": [
+    "ескалація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

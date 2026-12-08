@@ -1,0 +1,340 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-personality-en-uk",
+  "name": "B1 · Personality",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Describing what people are like.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-personality-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-personality-en-uk-1",
+   "term": "generous",
+   "translations": [
+    "щедрий"
+   ],
+   "examples": [
+    {
+     "text": "You're very generous.",
+     "translation": "Ти дуже щедрий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-2",
+   "term": "selfish",
+   "translations": [
+    "егоїстичний"
+   ],
+   "examples": [
+    {
+     "text": "You're so selfish.",
+     "translation": "Ти такий егоїст."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-3",
+   "term": "reliable",
+   "translations": [
+    "надійний"
+   ],
+   "examples": [
+    {
+     "text": "Is this list reliable?",
+     "translation": "Цей перелік надійний?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-4",
+   "term": "confident",
+   "translations": [
+    "упевнений"
+   ],
+   "examples": [
+    {
+     "text": "I'm not so confident.",
+     "translation": "Я не такий впевнений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-5",
+   "term": "ambitious",
+   "translations": [
+    "амбітний"
+   ],
+   "examples": [
+    {
+     "text": "Boys, be ambitious.",
+     "translation": "Хлопці, будьте амбіційними."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-6",
+   "term": "creative",
+   "translations": [
+    "творчий"
+   ],
+   "examples": [
+    {
+     "text": "Let's be creative.",
+     "translation": "Проявімо креативність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-7",
+   "term": "sensible",
+   "translations": [
+    "розсудливий"
+   ],
+   "examples": [
+    {
+     "text": "That sounds sensible.",
+     "translation": "Звучить резонно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-8",
+   "term": "sensitive",
+   "translations": [
+    "чутливий"
+   ],
+   "examples": [
+    {
+     "text": "He is too sensitive.",
+     "translation": "Він занадто чутливий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-9",
+   "term": "stubborn",
+   "translations": [
+    "упертий"
+   ],
+   "examples": [
+    {
+     "text": "I'm quite stubborn.",
+     "translation": "Я доволі впертий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-10",
+   "term": "moody",
+   "translations": [
+    "мінливий (про настрій)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-11",
+   "term": "cheerful",
+   "translations": [
+    "життєрадісний"
+   ],
+   "examples": [
+    {
+     "text": "He is always cheerful.",
+     "translation": "Він завжди веселий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-12",
+   "term": "easy-going",
+   "translations": [
+    "легкий у спілкуванні"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-13",
+   "term": "outgoing",
+   "translations": [
+    "товариський"
+   ],
+   "examples": [
+    {
+     "text": "I'm very outgoing.",
+     "translation": "Я дуже товариський."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-14",
+   "term": "talkative",
+   "translations": [
+    "балакучий"
+   ],
+   "examples": [
+    {
+     "text": "He was not very talkative.",
+     "translation": "Він був не дуже балакучий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-15",
+   "term": "mean",
+   "translations": [
+    "скупий",
+    "злий"
+   ],
+   "examples": [
+    {
+     "text": "What does it mean?",
+     "translation": "Що це означає?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-16",
+   "term": "arrogant",
+   "translations": [
+    "зарозумілий"
+   ],
+   "examples": [
+    {
+     "text": "You’re so arrogant.",
+     "translation": "Ти такий пихатий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-17",
+   "term": "loyal",
+   "translations": [
+    "вірний",
+    "відданий"
+   ],
+   "examples": [
+    {
+     "text": "Dogs are loyal animals.",
+     "translation": "Собаки — вірні тварини."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-18",
+   "term": "modest",
+   "translations": [
+    "скромний"
+   ],
+   "examples": [
+    {
+     "text": "Don't be too modest.",
+     "translation": "Не будьте надто скромними."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-19",
+   "term": "responsible",
+   "translations": [
+    "відповідальний"
+   ],
+   "examples": [
+    {
+     "text": "I felt responsible.",
+     "translation": "Я відчував відповідальність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-20",
+   "term": "organised",
+   "translations": [
+    "організований"
+   ],
+   "examples": [
+    {
+     "text": "Religion is just organised superstition with a bestseller.",
+     "translation": "Релігія — це просто забобони, за якими стоїть організаця та бестселер."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-21",
+   "term": "curious",
+   "translations": [
+    "допитливий"
+   ],
+   "examples": [
+    {
+     "text": "I was just curious.",
+     "translation": "Мені лише було цікаво."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-personality-en-uk-22",
+   "term": "thoughtful",
+   "translations": [
+    "уважний",
+    "турботливий"
+   ],
+   "examples": [
+    {
+     "text": "That's very thoughtful.",
+     "translation": "Це дуже кмітливо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

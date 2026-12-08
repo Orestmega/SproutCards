@@ -267,11 +267,14 @@ export function buildExampleCandidates(
   return byWord;
 }
 
-/** First candidate not in `used`; if all are used, the best one anyway (an example is better than none). */
+/**
+ * First candidate not in `used`; none if all are used: one sentence on two cards would teach two words with
+ * the same example (the catalog test forbids it).
+ */
 export function chooseUnused(
   candidates: readonly SentencePair[] | undefined,
   used: ReadonlySet<string>,
 ): SentencePair | null {
   if (!candidates || candidates.length === 0) return null;
-  return candidates.find((p) => !used.has(p.en.id)) ?? (candidates[0] as SentencePair);
+  return candidates.find((p) => !used.has(p.en.id)) ?? null;
 }

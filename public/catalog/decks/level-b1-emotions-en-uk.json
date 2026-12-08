@@ -1,0 +1,339 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-emotions-en-uk",
+  "name": "B1 · Feelings and moods",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Saying how you feel.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-emotions-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-emotions-en-uk-1",
+   "term": "embarrassed",
+   "translations": [
+    "збентежений"
+   ],
+   "examples": [
+    {
+     "text": "I was embarrassed.",
+     "translation": "Я був збентежений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-2",
+   "term": "disappointed",
+   "translations": [
+    "розчарований"
+   ],
+   "examples": [
+    {
+     "text": "I am disappointed.",
+     "translation": "Я розчарований."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-3",
+   "term": "relieved",
+   "translations": [
+    "той, кому полегшало"
+   ],
+   "examples": [
+    {
+     "text": "I felt very relieved when I heard the news.",
+     "translation": "Я відчув полегшення, коли почув новину."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-4",
+   "term": "annoyed",
+   "translations": [
+    "роздратований"
+   ],
+   "examples": [
+    {
+     "text": "Are you annoyed by that?",
+     "translation": "Тебе це дратує?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-5",
+   "term": "upset",
+   "translations": [
+    "засмучений"
+   ],
+   "examples": [
+    {
+     "text": "I was pretty upset.",
+     "translation": "Я був досить-таки засмученим."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-6",
+   "term": "jealous",
+   "translations": [
+    "ревнивий",
+    "заздрісний"
+   ],
+   "examples": [
+    {
+     "text": "They were jealous.",
+     "translation": "Вони ревнували."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-7",
+   "term": "grateful",
+   "translations": [
+    "вдячний"
+   ],
+   "examples": [
+    {
+     "text": "We're very grateful.",
+     "translation": "Ми дуже вдячні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-8",
+   "term": "confused",
+   "translations": [
+    "розгублений"
+   ],
+   "examples": [
+    {
+     "text": "You were confused.",
+     "translation": "Ти був збентежений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-9",
+   "term": "frightened",
+   "translations": [
+    "наляканий"
+   ],
+   "examples": [
+    {
+     "text": "Are you frightened?",
+     "translation": "Тобі страшно?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-10",
+   "term": "delighted",
+   "translations": [
+    "у захваті"
+   ],
+   "examples": [
+    {
+     "text": "Delighted to meet you.",
+     "translation": "Приємно познайомитися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-11",
+   "term": "satisfied",
+   "translations": [
+    "задоволений"
+   ],
+   "examples": [
+    {
+     "text": "I'm not satisfied.",
+     "translation": "Я не задоволений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-12",
+   "term": "anxious",
+   "translations": [
+    "тривожний"
+   ],
+   "examples": [
+    {
+     "text": "Aren't you anxious?",
+     "translation": "Хіба ти не занепокоєний?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-13",
+   "term": "stressed",
+   "translations": [
+    "у стресі"
+   ],
+   "examples": [
+    {
+     "text": "He stressed the convenient aspects of city life.",
+     "translation": "Він наголосив на зручностях життя в місті."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-14",
+   "term": "exhausted",
+   "translations": [
+    "виснажений"
+   ],
+   "examples": [
+    {
+     "text": "I was so exhausted.",
+     "translation": "Я був такий змучений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-15",
+   "term": "homesick",
+   "translations": [
+    "той, хто сумує за домом"
+   ],
+   "examples": [
+    {
+     "text": "He must be homesick.",
+     "translation": "Він, мабуть, сумує за батьківщиною."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-16",
+   "term": "fed up",
+   "translations": [
+    "якому набридло"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-17",
+   "term": "ashamed",
+   "translations": [
+    "якому соромно"
+   ],
+   "examples": [
+    {
+     "text": "I'm ashamed of you.",
+     "translation": "Мені соромно за тебе."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-18",
+   "term": "amazed",
+   "translations": [
+    "вражений"
+   ],
+   "examples": [
+    {
+     "text": "I was amazed to learn I'd won.",
+     "translation": "Я був вражений дізнатися, що я виграв."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-19",
+   "term": "mood",
+   "translations": [
+    "настрій"
+   ],
+   "examples": [
+    {
+     "text": "He's in a bad mood.",
+     "translation": "Він не в гуморі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-20",
+   "term": "feeling",
+   "translations": [
+    "почуття"
+   ],
+   "examples": [
+    {
+     "text": "I'm feeling tired.",
+     "translation": "Я відчуваю, що втомився."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-21",
+   "term": "emotion",
+   "translations": [
+    "емоція"
+   ],
+   "examples": [
+    {
+     "text": "Man is a creature of emotion.",
+     "translation": "Людина - емоційна істота."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-emotions-en-uk-22",
+   "term": "cheer up",
+   "translations": [
+    "підбадьоритися",
+    "підбадьорити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,315 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-politics-en-uk",
+  "name": "B2 · Politics",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Governments and elections.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-politics-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-politics-en-uk-1",
+   "term": "government",
+   "translations": [
+    "уряд"
+   ],
+   "examples": [
+    {
+     "text": "This government is corrupt.",
+     "translation": "Цей уряд корумпований."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-2",
+   "term": "election",
+   "translations": [
+    "вибори"
+   ],
+   "examples": [
+    {
+     "text": "I won the election.",
+     "translation": "Я переміг на виборах."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-3",
+   "term": "vote",
+   "translations": [
+    "голосувати",
+    "голос"
+   ],
+   "examples": [
+    {
+     "text": "Let's take a vote.",
+     "translation": "Проголосуймо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-4",
+   "term": "voter",
+   "translations": [
+    "виборець"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-5",
+   "term": "candidate for office",
+   "translations": [
+    "кандидат на посаду"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-6",
+   "term": "parliament",
+   "translations": [
+    "парламент"
+   ],
+   "examples": [
+    {
+     "text": "Parliament was dissolved.",
+     "translation": "Парламент було розпущено."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-7",
+   "term": "minister",
+   "translations": [
+    "міністр"
+   ],
+   "examples": [
+    {
+     "text": "He is studying to be a minister.",
+     "translation": "Він вчиться, щоб стати священником."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-8",
+   "term": "president",
+   "translations": [
+    "президент"
+   ],
+   "examples": [
+    {
+     "text": "He was elected president.",
+     "translation": "Його обрали президентом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-9",
+   "term": "prime minister",
+   "translations": [
+    "прем'єр-міністр"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-10",
+   "term": "policy",
+   "translations": [
+    "політика (курс)"
+   ],
+   "examples": [
+    {
+     "text": "That's our policy.",
+     "translation": "Це наша політика."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-11",
+   "term": "campaign",
+   "translations": [
+    "кампанія"
+   ],
+   "examples": [
+    {
+     "text": "Lo, we have conceived a great campaign.",
+     "translation": "Ось задумали ми похід великий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-12",
+   "term": "democracy",
+   "translations": [
+    "демократія"
+   ],
+   "examples": [
+    {
+     "text": "What is democracy?",
+     "translation": "Що таке демократія?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-13",
+   "term": "citizen",
+   "translations": [
+    "громадянин"
+   ],
+   "examples": [
+    {
+     "text": "Every citizen ought to help them.",
+     "translation": "Кожен громадянин має допомогти їм."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-14",
+   "term": "rights",
+   "translations": [
+    "права"
+   ],
+   "examples": [
+    {
+     "text": "You know your rights.",
+     "translation": "Ти знаєш свої права."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-15",
+   "term": "opposition",
+   "translations": [
+    "опозиція"
+   ],
+   "examples": [
+    {
+     "text": "Algeria's opposition is so fragmented.",
+     "translation": "Опозиція Алжиру така роздробена."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-16",
+   "term": "reform",
+   "translations": [
+    "реформа"
+   ],
+   "examples": [
+    {
+     "text": "How much do you know about health-care reform?",
+     "translation": "Чи багато ви знаєте про медичну реформу?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-17",
+   "term": "debate",
+   "translations": [
+    "дебати",
+    "обговорювати"
+   ],
+   "examples": [
+    {
+     "text": "It's not up for debate.",
+     "translation": "Це не обговорюється."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-18",
+   "term": "majority",
+   "translations": [
+    "більшість"
+   ],
+   "examples": [
+    {
+     "text": "What does the majority think?",
+     "translation": "Що думає більшість?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-19",
+   "term": "minority",
+   "translations": [
+    "меншість"
+   ],
+   "examples": [
+    {
+     "text": "We're in the minority.",
+     "translation": "Ми в меншості."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-20",
+   "term": "elect",
+   "translations": [
+    "обирати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-politics-en-uk-21",
+   "term": "protest",
+   "translations": [
+    "протест",
+    "протестувати"
+   ],
+   "examples": [
+    {
+     "text": "She didn't protest.",
+     "translation": "Вона не заперечувала."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

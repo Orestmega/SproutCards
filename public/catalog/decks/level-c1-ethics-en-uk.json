@@ -1,0 +1,310 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-ethics-en-uk",
+  "name": "C1 · Philosophy and ethics",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Right, wrong and ideas.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-ethics-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-ethics-en-uk-1",
+   "term": "ethics",
+   "translations": [
+    "етика"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-2",
+   "term": "ethical",
+   "translations": [
+    "етичний"
+   ],
+   "examples": [
+    {
+     "text": "Is animal research ethical?",
+     "translation": "Чи є дослідження на тваринах етичними?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-3",
+   "term": "moral",
+   "translations": [
+    "мораль",
+    "моральний"
+   ],
+   "examples": [
+    {
+     "text": "It was a moral victory.",
+     "translation": "Це була моральна перемога."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-4",
+   "term": "morality",
+   "translations": [
+    "моральність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-5",
+   "term": "dilemma",
+   "translations": [
+    "дилема"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-6",
+   "term": "virtue",
+   "translations": [
+    "чеснота"
+   ],
+   "examples": [
+    {
+     "text": "Kindness is a virtue.",
+     "translation": "Доброта є чеснотою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-7",
+   "term": "conscience",
+   "translations": [
+    "сумління"
+   ],
+   "examples": [
+    {
+     "text": "I'm your conscience.",
+     "translation": "Я твоя совість."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-8",
+   "term": "free will",
+   "translations": [
+    "свобода волі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-9",
+   "term": "existence",
+   "translations": [
+    "існування"
+   ],
+   "examples": [
+    {
+     "text": "I thank you for your existence.",
+     "translation": "Дякую тобі за те, що ти є."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-10",
+   "term": "reality",
+   "translations": [
+    "реальність"
+   ],
+   "examples": [
+    {
+     "text": "That's the reality.",
+     "translation": "Така реальність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-11",
+   "term": "logic",
+   "translations": [
+    "логіка"
+   ],
+   "examples": [
+    {
+     "text": "Your logic escapes me.",
+     "translation": "Я не розумію твоєї логіки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-12",
+   "term": "reasoning",
+   "translations": [
+    "міркування"
+   ],
+   "examples": [
+    {
+     "text": "I was completely taken aback by her reasoning.",
+     "translation": "Я був абсолютно приголомшений з її міркувань."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-13",
+   "term": "belief",
+   "translations": [
+    "переконання",
+    "віра"
+   ],
+   "examples": [
+    {
+     "text": "My belief is that you are right.",
+     "translation": "Я вважаю, що правда твоя."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-14",
+   "term": "doctrine",
+   "translations": [
+    "доктрина"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-15",
+   "term": "ideology",
+   "translations": [
+    "ідеологія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-16",
+   "term": "utilitarian",
+   "translations": [
+    "утилітарний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-17",
+   "term": "relativism",
+   "translations": [
+    "релятивізм"
+   ],
+   "examples": [
+    {
+     "text": "What do you mean by cultural relativism?",
+     "translation": "Що ти маєш на увазі під культурним релятивізмом?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-18",
+   "term": "metaphysics",
+   "translations": [
+    "метафізика"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-19",
+   "term": "philosopher",
+   "translations": [
+    "філософ"
+   ],
+   "examples": [
+    {
+     "text": "Sam is a philosopher, isn't he?",
+     "translation": "Сем філософ, чи не так?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-20",
+   "term": "contemplate",
+   "translations": [
+    "розмірковувати"
+   ],
+   "examples": [
+    {
+     "text": "When I contemplate the sea, I feel calm.",
+     "translation": "Коли я споглядаю море, я відчуваю спокій."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-21",
+   "term": "rationale",
+   "translations": [
+    "обґрунтування",
+    "логіка"
+   ],
+   "examples": [
+    {
+     "text": "The rationale is simple.",
+     "translation": "Обгрунтування просте."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ethics-en-uk-22",
+   "term": "inherently",
+   "translations": [
+    "за своєю суттю"
+   ],
+   "examples": [
+    {
+     "text": "People are inherently good.",
+     "translation": "Люди природньо хороші."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

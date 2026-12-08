@@ -1,0 +1,300 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-fitness-en-uk",
+  "name": "B1 · Fitness",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Staying fit and active.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-fitness-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-fitness-en-uk-1",
+   "term": "work out",
+   "translations": [
+    "тренуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-2",
+   "term": "workout",
+   "translations": [
+    "тренування"
+   ],
+   "examples": [
+    {
+     "text": "What's your favorite song to workout to?",
+     "translation": "Під яку пісню тобі найбільше подобається тренуватись?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-3",
+   "term": "warm up",
+   "translations": [
+    "розминатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-4",
+   "term": "stretch",
+   "translations": [
+    "розтягуватися"
+   ],
+   "examples": [
+    {
+     "text": "Stretch out your arms.",
+     "translation": "Витягніть руки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-5",
+   "term": "muscle",
+   "translations": [
+    "м'яз"
+   ],
+   "examples": [
+    {
+     "text": "The cat didn't move a muscle.",
+     "translation": "Кіт не поворухнув жодним м'язом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-6",
+   "term": "jog",
+   "translations": [
+    "бігати підтюпцем"
+   ],
+   "examples": [
+    {
+     "text": "I jog twice a week.",
+     "translation": "У мене пробіжка двічі на тиждень."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-7",
+   "term": "yoga",
+   "translations": [
+    "йога"
+   ],
+   "examples": [
+    {
+     "text": "I should start doing yoga.",
+     "translation": "Мені слід почати займатися йогою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-8",
+   "term": "weights",
+   "translations": [
+    "гантелі",
+    "обтяження"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-9",
+   "term": "push-up",
+   "translations": [
+    "віджимання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-10",
+   "term": "sit-up",
+   "translations": [
+    "прес (вправа)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-11",
+   "term": "step",
+   "translations": [
+    "крок"
+   ],
+   "examples": [
+    {
+     "text": "Please step aside.",
+     "translation": "Будь ласка, відійди вбік."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-12",
+   "term": "fitness",
+   "translations": [
+    "фізична форма"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-13",
+   "term": "personal trainer",
+   "translations": [
+    "персональний тренер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-14",
+   "term": "membership",
+   "translations": [
+    "членство",
+    "абонемент"
+   ],
+   "examples": [
+    {
+     "text": "How much is the annual membership fee?",
+     "translation": "Скільки коштує абонемент на рік?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-15",
+   "term": "sweat",
+   "translations": [
+    "пітніти",
+    "піт"
+   ],
+   "examples": [
+    {
+     "text": "Why is sweat salty?",
+     "translation": "Чому піт солоний?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-16",
+   "term": "energetic",
+   "translations": [
+    "енергійний"
+   ],
+   "examples": [
+    {
+     "text": "Kate is very energetic.",
+     "translation": "Кейт дуже енергійна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-17",
+   "term": "out of breath",
+   "translations": [
+    "задиханий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-18",
+   "term": "stamina",
+   "translations": [
+    "витривалість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-19",
+   "term": "flexible",
+   "translations": [
+    "гнучкий"
+   ],
+   "examples": [
+    {
+     "text": "We're very flexible.",
+     "translation": "Ми дуже гнучкі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-20",
+   "term": "active",
+   "translations": [
+    "активний"
+   ],
+   "examples": [
+    {
+     "text": "My mother is active.",
+     "translation": "Моя мама активна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-21",
+   "term": "lifestyle",
+   "translations": [
+    "спосіб життя"
+   ],
+   "examples": [
+    {
+     "text": "Veganism is an alternative lifestyle.",
+     "translation": "Веганство — це альтернативний спосіб життя."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-fitness-en-uk-22",
+   "term": "in shape",
+   "translations": [
+    "у формі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

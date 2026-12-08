@@ -1,0 +1,313 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-university-en-uk",
+  "name": "B1 · University",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Studying after school.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-university-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-university-en-uk-1",
+   "term": "degree",
+   "translations": [
+    "ступінь (освітній)"
+   ],
+   "examples": [
+    {
+     "text": "I took my degree in biology.",
+     "translation": "Я отримав науковий ступінь з біології."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-2",
+   "term": "course",
+   "translations": [
+    "курс"
+   ],
+   "examples": [
+    {
+     "text": "Oh, no, of course!",
+     "translation": "О, звісно ні!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-3",
+   "term": "lecture",
+   "translations": [
+    "лекція"
+   ],
+   "examples": [
+    {
+     "text": "The lecture was boring.",
+     "translation": "Лекція була нудна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-4",
+   "term": "lecturer",
+   "translations": [
+    "викладач"
+   ],
+   "examples": [
+    {
+     "text": "The lecturer spoke on pollution problems.",
+     "translation": "Лектор розповідав про проблеми забруднення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-5",
+   "term": "professor",
+   "translations": [
+    "професор"
+   ],
+   "examples": [
+    {
+     "text": "She's a professor.",
+     "translation": "Вона вчитель."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-6",
+   "term": "tutor",
+   "translations": [
+    "репетитор",
+    "куратор"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-7",
+   "term": "seminar",
+   "translations": [
+    "семінар"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-8",
+   "term": "essay",
+   "translations": [
+    "есе",
+    "твір"
+   ],
+   "examples": [
+    {
+     "text": "This essay is too long.",
+     "translation": "Цей твір задовгий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-9",
+   "term": "research",
+   "translations": [
+    "дослідження"
+   ],
+   "examples": [
+    {
+     "text": "I applaud this research.",
+     "translation": "Я аплодую цьому дослідженню."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-10",
+   "term": "graduate",
+   "translations": [
+    "випускник",
+    "закінчити (виш)"
+   ],
+   "examples": [
+    {
+     "text": "If you fail this class, you won't be able to graduate.",
+     "translation": "Якщо ти не здаш цей предмет, ти не зможеш закінчити університет."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-11",
+   "term": "bachelor's degree",
+   "translations": [
+    "ступінь бакалавра"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-12",
+   "term": "master's degree",
+   "translations": [
+    "ступінь магістра"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-13",
+   "term": "scholarship",
+   "translations": [
+    "стипендія (грант)"
+   ],
+   "examples": [
+    {
+     "text": "He studied on a scholarship.",
+     "translation": "Він навчався на стипендію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-14",
+   "term": "tuition fees",
+   "translations": [
+    "плата за навчання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-15",
+   "term": "campus",
+   "translations": [
+    "кампус"
+   ],
+   "examples": [
+    {
+     "text": "Could you show me the campus?",
+     "translation": "Чи не могли б ви показати мені кампус?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-16",
+   "term": "dormitory",
+   "translations": [
+    "гуртожиток"
+   ],
+   "examples": [
+    {
+     "text": "This is a dormitory.",
+     "translation": "Це гуртожиток."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-17",
+   "term": "term",
+   "translations": [
+    "семестр",
+    "термін"
+   ],
+   "examples": [
+    {
+     "text": "\"The accused\" is a legal term.",
+     "translation": "«Обвинувачений» – це юридичний термін."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-18",
+   "term": "apply",
+   "translations": [
+    "подавати заяву"
+   ],
+   "examples": [
+    {
+     "text": "How does this apply?",
+     "translation": "Яке це має значення?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-19",
+   "term": "enrol",
+   "translations": [
+    "вступати",
+    "записуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-20",
+   "term": "revise",
+   "translations": [
+    "повторювати (до іспиту)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-21",
+   "term": "certificate",
+   "translations": [
+    "сертифікат",
+    "свідоцтво"
+   ],
+   "examples": [
+    {
+     "text": "Let me see your health insurance certificate.",
+     "translation": "Дозвольте подивитися вашу картку медичного страхування."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-university-en-uk-22",
+   "term": "deadline extension",
+   "translations": [
+    "продовження терміну"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

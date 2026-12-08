@@ -1,0 +1,283 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-news-en-uk",
+  "name": "B1 · News and media",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Newspapers, TV and reports.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-news-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-news-en-uk-1",
+   "term": "newspaper",
+   "translations": [
+    "газета"
+   ],
+   "examples": [
+    {
+     "text": "I bought a newspaper.",
+     "translation": "Я купив газету."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-2",
+   "term": "magazine",
+   "translations": [
+    "журнал"
+   ],
+   "examples": [
+    {
+     "text": "Where's my magazine?",
+     "translation": "Де мій журнал?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-3",
+   "term": "article",
+   "translations": [
+    "стаття"
+   ],
+   "examples": [
+    {
+     "text": "I hate that article.",
+     "translation": "Я ненавиджу цю статтю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-4",
+   "term": "headline",
+   "translations": [
+    "заголовок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-5",
+   "term": "reporter",
+   "translations": [
+    "репортер"
+   ],
+   "examples": [
+    {
+     "text": "The reporter criticized the politician.",
+     "translation": "Журналіст розкритикував політика."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-6",
+   "term": "broadcast",
+   "translations": [
+    "трансляція",
+    "транслювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-7",
+   "term": "channel",
+   "translations": [
+    "канал"
+   ],
+   "examples": [
+    {
+     "text": "Change the channel.",
+     "translation": "Переключи канал."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-8",
+   "term": "interview",
+   "translations": [
+    "інтерв'ю"
+   ],
+   "examples": [
+    {
+     "text": "How was your interview?",
+     "translation": "Як пройшла співбесіда?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-9",
+   "term": "the news",
+   "translations": [
+    "новини"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-10",
+   "term": "weather forecast",
+   "translations": [
+    "прогноз погоди"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-11",
+   "term": "advert",
+   "translations": [
+    "реклама (оголошення)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-12",
+   "term": "journalist's source",
+   "translations": [
+    "джерело журналіста"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-13",
+   "term": "editor",
+   "translations": [
+    "редактор"
+   ],
+   "examples": [
+    {
+     "text": "The editor is on vacation.",
+     "translation": "Редактор у відпустці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-14",
+   "term": "publish",
+   "translations": [
+    "публікувати"
+   ],
+   "examples": [
+    {
+     "text": "They refused to publish my book.",
+     "translation": "Вони відмовилися публікувати мою книжку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-15",
+   "term": "front page",
+   "translations": [
+    "перша шпальта"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-16",
+   "term": "presenter",
+   "translations": [
+    "ведучий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-17",
+   "term": "documentary",
+   "translations": [
+    "документальний фільм"
+   ],
+   "examples": [
+    {
+     "text": "I watched a documentary.",
+     "translation": "Я дивився документальний фільм."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-18",
+   "term": "current affairs",
+   "translations": [
+    "поточні події"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-19",
+   "term": "rumour",
+   "translations": [
+    "чутка"
+   ],
+   "examples": [
+    {
+     "text": "It's just a rumour.",
+     "translation": "Це просто чутки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-20",
+   "term": "fake news",
+   "translations": [
+    "фейкові новини"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-news-en-uk-21",
+   "term": "event",
+   "translations": [
+    "подія"
+   ],
+   "examples": [
+    {
+     "text": "I postponed the event.",
+     "translation": "Я відклав цю подію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

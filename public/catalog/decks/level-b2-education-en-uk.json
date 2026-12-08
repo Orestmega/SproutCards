@@ -1,0 +1,272 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-education-en-uk",
+  "name": "B2 · Education",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Schools, learning and exams.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-education-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-education-en-uk-1",
+   "term": "curriculum",
+   "translations": [
+    "навчальна програма"
+   ],
+   "examples": [
+    {
+     "text": "The curriculum is outdated.",
+     "translation": "Навчальна програма вже застаріла."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-2",
+   "term": "syllabus",
+   "translations": [
+    "програма курсу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-3",
+   "term": "assessment",
+   "translations": [
+    "оцінювання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-4",
+   "term": "assignment",
+   "translations": [
+    "завдання"
+   ],
+   "examples": [
+    {
+     "text": "We've received our first assignment.",
+     "translation": "Ми отримали наше перше завдання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-5",
+   "term": "coursework",
+   "translations": [
+    "курсова робота"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-6",
+   "term": "qualification exam",
+   "translations": [
+    "кваліфікаційний іспит"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-7",
+   "term": "primary school",
+   "translations": [
+    "початкова школа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-8",
+   "term": "secondary school",
+   "translations": [
+    "середня школа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-9",
+   "term": "state school",
+   "translations": [
+    "державна школа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-10",
+   "term": "private school",
+   "translations": [
+    "приватна школа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-11",
+   "term": "academic",
+   "translations": [
+    "академічний"
+   ],
+   "examples": [
+    {
+     "text": "It's an academic question.",
+     "translation": "Це академічне питання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-12",
+   "term": "literacy",
+   "translations": [
+    "грамотність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-13",
+   "term": "distance learning",
+   "translations": [
+    "дистанційне навчання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-14",
+   "term": "attendance",
+   "translations": [
+    "відвідуваність"
+   ],
+   "examples": [
+    {
+     "text": "Attendance is compulsory for all members.",
+     "translation": "Присутність усіх членів обов'язкова."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-15",
+   "term": "discipline",
+   "translations": [
+    "дисципліна"
+   ],
+   "examples": [
+    {
+     "text": "He needs discipline.",
+     "translation": "Йому потрібна дисципліна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-16",
+   "term": "graduate from",
+   "translations": [
+    "закінчити (навчальний заклад)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-17",
+   "term": "drop out",
+   "translations": [
+    "кинути навчання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-18",
+   "term": "rote learning",
+   "translations": [
+    "зубріння"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-19",
+   "term": "critical thinking",
+   "translations": [
+    "критичне мислення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-20",
+   "term": "mentor",
+   "translations": [
+    "наставник"
+   ],
+   "examples": [
+    {
+     "text": "I had a good mentor.",
+     "translation": "У мене був добрий вчитель."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-21",
+   "term": "lifelong learning",
+   "translations": [
+    "навчання впродовж життя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-education-en-uk-22",
+   "term": "gifted",
+   "translations": [
+    "обдарований"
+   ],
+   "examples": [
+    {
+     "text": "You're really gifted.",
+     "translation": "Ти дуже талановитий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

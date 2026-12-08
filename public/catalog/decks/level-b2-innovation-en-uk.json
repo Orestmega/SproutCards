@@ -1,0 +1,267 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-innovation-en-uk",
+  "name": "B2 · Technology and innovation",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "New devices and ideas.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-innovation-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-innovation-en-uk-1",
+   "term": "device",
+   "translations": [
+    "пристрій"
+   ],
+   "examples": [
+    {
+     "text": "The device is portable.",
+     "translation": "Цей девайс мобільний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-2",
+   "term": "gadget",
+   "translations": [
+    "ґаджет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-3",
+   "term": "software",
+   "translations": [
+    "програмне забезпечення"
+   ],
+   "examples": [
+    {
+     "text": "Can you update the software?",
+     "translation": "Ти не міг би оновити програмне забезпечення?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-4",
+   "term": "hardware",
+   "translations": [
+    "апаратне забезпечення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-5",
+   "term": "artificial intelligence",
+   "translations": [
+    "штучний інтелект"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-6",
+   "term": "robot",
+   "translations": [
+    "робот"
+   ],
+   "examples": [
+    {
+     "text": "I wish I were a robot.",
+     "translation": "Хотів би я бути роботом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-7",
+   "term": "automation",
+   "translations": [
+    "автоматизація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-8",
+   "term": "virtual reality",
+   "translations": [
+    "віртуальна реальність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-9",
+   "term": "digital",
+   "translations": [
+    "цифровий"
+   ],
+   "examples": [
+    {
+     "text": "Your watch is digital.",
+     "translation": "У тебе цифровий годинник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-10",
+   "term": "wireless",
+   "translations": [
+    "бездротовий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-11",
+   "term": "network",
+   "translations": [
+    "мережа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-12",
+   "term": "data storage",
+   "translations": [
+    "зберігання даних"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-13",
+   "term": "cloud computing",
+   "translations": [
+    "хмарні обчислення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-14",
+   "term": "cybersecurity",
+   "translations": [
+    "кібербезпека"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-15",
+   "term": "hacker",
+   "translations": [
+    "хакер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-16",
+   "term": "user-friendly",
+   "translations": [
+    "зручний для користувача"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-17",
+   "term": "cutting-edge",
+   "translations": [
+    "передовий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-18",
+   "term": "obsolete",
+   "translations": [
+    "застарілий"
+   ],
+   "examples": [
+    {
+     "text": "That's an obsolete model.",
+     "translation": "Це застаріла модель."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-19",
+   "term": "innovative",
+   "translations": [
+    "інноваційний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-20",
+   "term": "breakthrough technology",
+   "translations": [
+    "проривна технологія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-21",
+   "term": "prototype",
+   "translations": [
+    "прототип"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-innovation-en-uk-22",
+   "term": "develop",
+   "translations": [
+    "розробляти"
+   ],
+   "examples": [
+    {
+     "text": "Trade helps nations develop.",
+     "translation": "Торгівля допомагає народам розвиватися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

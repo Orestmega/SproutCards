@@ -1,0 +1,341 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-verbs-en-uk",
+  "name": "B1 · Useful verbs",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Verbs you will need every day.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-verbs-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-verbs-en-uk-1",
+   "term": "allow",
+   "translations": [
+    "дозволяти"
+   ],
+   "examples": [
+    {
+     "text": "We won't allow it.",
+     "translation": "Ми цього не дозволимо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-2",
+   "term": "avoid",
+   "translations": [
+    "уникати"
+   ],
+   "examples": [
+    {
+     "text": "You can't avoid it.",
+     "translation": "Ви не можете уникнути цього."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-3",
+   "term": "include",
+   "translations": [
+    "включати"
+   ],
+   "examples": [
+    {
+     "text": "Prices don't include tax.",
+     "translation": "Ціни не включають податок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-4",
+   "term": "involve",
+   "translations": [
+    "залучати",
+    "передбачати"
+   ],
+   "examples": [
+    {
+     "text": "Does it involve me?",
+     "translation": "Це мене стосується?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-5",
+   "term": "manage",
+   "translations": [
+    "впоратися",
+    "керувати"
+   ],
+   "examples": [
+    {
+     "text": "I can manage the rest.",
+     "translation": "З рештою я впораюся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-6",
+   "term": "notice",
+   "translations": [
+    "помічати"
+   ],
+   "examples": [
+    {
+     "text": "I didn't notice it.",
+     "translation": "Я цього не помітив."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-7",
+   "term": "prefer",
+   "translations": [
+    "віддавати перевагу"
+   ],
+   "examples": [
+    {
+     "text": "I prefer fish to meat.",
+     "translation": "Я більше люблю рибу, ніж м'ясо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-8",
+   "term": "prepare",
+   "translations": [
+    "готувати",
+    "готуватися"
+   ],
+   "examples": [
+    {
+     "text": "You should prepare.",
+     "translation": "Ти маєш приготуватися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-9",
+   "term": "pretend",
+   "translations": [
+    "вдавати"
+   ],
+   "examples": [
+    {
+     "text": "Pretend you're me.",
+     "translation": "Зроби вигляд, що ти — це я."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-10",
+   "term": "realise",
+   "translations": [
+    "усвідомлювати"
+   ],
+   "examples": [
+    {
+     "text": "Do you realise what you've just said?",
+     "translation": "Ви усвідомлюєте, що ви щойно сказали?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-11",
+   "term": "recognise",
+   "translations": [
+    "впізнавати"
+   ],
+   "examples": [
+    {
+     "text": "Don't you recognise me?",
+     "translation": "Ти мене не впізнаєш?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-12",
+   "term": "refuse",
+   "translations": [
+    "відмовлятися"
+   ],
+   "examples": [
+    {
+     "text": "I couldn't refuse.",
+     "translation": "Я не могла відмовити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-13",
+   "term": "seem",
+   "translations": [
+    "здаватися"
+   ],
+   "examples": [
+    {
+     "text": "I seem to be lost.",
+     "translation": "Я, здається, заблукав."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-14",
+   "term": "succeed",
+   "translations": [
+    "досягати успіху"
+   ],
+   "examples": [
+    {
+     "text": "I hope to succeed.",
+     "translation": "Сподіваюся, у мене вийде."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-15",
+   "term": "suppose",
+   "translations": [
+    "припускати"
+   ],
+   "examples": [
+    {
+     "text": "No, I suppose not.",
+     "translation": "Ні, мабуть що ні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-16",
+   "term": "expect",
+   "translations": [
+    "очікувати"
+   ],
+   "examples": [
+    {
+     "text": "I expect your help.",
+     "translation": "Я очікую, що ти мені допоможеш."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-17",
+   "term": "deal with",
+   "translations": [
+    "мати справу з"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-18",
+   "term": "decide",
+   "translations": [
+    "вирішувати"
+   ],
+   "examples": [
+    {
+     "text": "We let fate decide.",
+     "translation": "Ми дозволили долі вирішувати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-19",
+   "term": "depend on",
+   "translations": [
+    "залежати від"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-20",
+   "term": "improve",
+   "translations": [
+    "покращувати"
+   ],
+   "examples": [
+    {
+     "text": "Spices improve dishes.",
+     "translation": "Приправи покращують смак."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-21",
+   "term": "increase",
+   "translations": [
+    "збільшувати"
+   ],
+   "examples": [
+    {
+     "text": "We'll increase the rent next month.",
+     "translation": "Наступного місяця ми збільшимо орендну плату."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-verbs-en-uk-22",
+   "term": "reach",
+   "translations": [
+    "досягати",
+    "дотягнутися"
+   ],
+   "examples": [
+    {
+     "text": "How can I reach you?",
+     "translation": "Як мені з тобою зв'язатися?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

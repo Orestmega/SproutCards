@@ -1,0 +1,261 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-linking-en-uk",
+  "name": "B2 · Linking ideas",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Words for essays and discussions.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-linking-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-linking-en-uk-1",
+   "term": "moreover",
+   "translations": [
+    "більше того"
+   ],
+   "examples": [
+    {
+     "text": "Moreover, I can fly.",
+     "translation": "Більше того, я можу літати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-2",
+   "term": "furthermore",
+   "translations": [
+    "крім того"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-3",
+   "term": "nevertheless",
+   "translations": [
+    "проте"
+   ],
+   "examples": [
+    {
+     "text": "Nevertheless, I'm immensely proud.",
+     "translation": "Проте, я надзвичайно гордий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-4",
+   "term": "whereas",
+   "translations": [
+    "тоді як"
+   ],
+   "examples": [
+    {
+     "text": "I am poor, whereas my brothers are very rich.",
+     "translation": "Я бідний, у той час як мої брати дуже багаті."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-5",
+   "term": "consequently",
+   "translations": [
+    "отже",
+    "внаслідок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-6",
+   "term": "as a result",
+   "translations": [
+    "у результаті"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-7",
+   "term": "in contrast",
+   "translations": [
+    "на відміну від цього"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-8",
+   "term": "on the contrary",
+   "translations": [
+    "навпаки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-9",
+   "term": "in spite of",
+   "translations": [
+    "незважаючи на"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-10",
+   "term": "due to",
+   "translations": [
+    "через",
+    "завдяки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-11",
+   "term": "owing to",
+   "translations": [
+    "через",
+    "внаслідок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-12",
+   "term": "regarding",
+   "translations": [
+    "щодо"
+   ],
+   "examples": [
+    {
+     "text": "Do you have anything to say regarding this?",
+     "translation": "У Вас є що сказати щодо цього?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-13",
+   "term": "in terms of",
+   "translations": [
+    "з погляду"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-14",
+   "term": "as well as",
+   "translations": [
+    "а також"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-15",
+   "term": "apart from",
+   "translations": [
+    "окрім"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-16",
+   "term": "in conclusion",
+   "translations": [
+    "на завершення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-17",
+   "term": "to sum up",
+   "translations": [
+    "підсумовуючи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-18",
+   "term": "firstly",
+   "translations": [
+    "по-перше"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-19",
+   "term": "in other words",
+   "translations": [
+    "іншими словами"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-20",
+   "term": "for instance",
+   "translations": [
+    "наприклад"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-21",
+   "term": "provided that",
+   "translations": [
+    "за умови що"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-linking-en-uk-22",
+   "term": "whereby",
+   "translations": [
+    "за допомогою чого",
+    "згідно з яким"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

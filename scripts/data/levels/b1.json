@@ -1,0 +1,404 @@
+{
+  "level": "B1",
+  "decks": {
+    "office": {
+      "en": "At the office",
+      "uk": "В офісі",
+      "about": { "en": "Everyday work words.", "uk": "Слова для щоденної роботи." },
+      "words": [
+        "deadline|кінцевий термін", "department|відділ", "employee|працівник", "employer|роботодавець",
+        "staff|персонал", "client|клієнт", "contract|контракт; договір", "agenda|порядок денний",
+        "report|звіт", "presentation|презентація", "schedule a meeting|призначити зустріч",
+        "attend|відвідувати; бути присутнім", "colleague's desk|робоче місце колеги", "overtime|понаднормова робота",
+        "shift|зміна (робоча)", "promotion|підвищення (на посаді)", "pay rise|підвищення зарплати",
+        "part-time|неповний робочий день", "full-time|повний робочий день", "retire|виходити на пенсію",
+        "responsible for|відповідальний за", "in charge of|керує; відповідає за"
+      ]
+    },
+    "banking": {
+      "en": "Banks and payments",
+      "uk": "Банки й платежі",
+      "about": { "en": "Accounts, cards and bills.", "uk": "Рахунки, картки й рахунки до сплати." },
+      "words": [
+        "bank account|банківський рахунок", "savings|заощадження", "loan|позика; кредит",
+        "interest|відсотки (банківські)", "debt|борг", "budget|бюджет", "income|дохід",
+        "expenses|витрати", "transfer|переказ; переказувати", "withdraw|знімати (гроші)",
+        "deposit|депозит; вносити гроші", "balance|залишок (на рахунку)", "bill|рахунок (до сплати)",
+        "fee|плата; збір", "tax|податок", "invest|інвестувати", "mortgage|іпотека",
+        "PIN|ПІН-код", "contactless|безконтактний", "exchange rate|обмінний курс",
+        "salary slip|розрахунковий листок", "waste money|марнувати гроші"
+      ]
+    },
+    "medicine": {
+      "en": "Health and medicine",
+      "uk": "Здоров'я й медицина",
+      "about": { "en": "Illness, treatment and staying well.", "uk": "Хвороби, лікування і як бути здоровим." },
+      "words": [
+        "illness|хвороба", "disease|захворювання", "treatment|лікування", "cure|ліки; вилікувати",
+        "surgery|операція; хірургія", "operation|операція", "infection|інфекція", "virus|вірус",
+        "vaccine|вакцина", "blood pressure|тиск (кров'яний)", "heart attack|серцевий напад",
+        "diet|дієта; харчування", "overweight|із зайвою вагою", "lose weight|схуднути",
+        "stress|стрес", "mental health|психічне здоров'я", "pharmacist|фармацевт", "side effect|побічна дія",
+        "sprain|розтягнення; розтягнути", "bruise|синець", "swollen|набряклий", "heal|загоюватися; зцілювати"
+      ]
+    },
+    "environment": {
+      "en": "The environment",
+      "uk": "Довкілля",
+      "about": { "en": "Nature and how we protect it.", "uk": "Природа і як її берегти." },
+      "words": [
+        "environment|довкілля", "pollution|забруднення", "recycle|переробляти (відходи)", "waste|відходи; марнувати",
+        "climate change|зміна клімату", "global warming|глобальне потепління", "energy|енергія",
+        "solar|сонячний", "wind farm|вітрова електростанція", "fuel|пальне", "protect|захищати",
+        "endangered|під загрозою зникнення", "species|вид (тварин, рослин)", "rubbish bin|урна",
+        "plastic waste|пластикові відходи", "reduce|зменшувати", "reuse|використовувати повторно",
+        "save energy|заощаджувати енергію", "drought|посуха", "rainforest|тропічний ліс",
+        "carbon|вуглець", "nature reserve|заповідник"
+      ]
+    },
+    "university": {
+      "en": "University",
+      "uk": "Університет",
+      "about": { "en": "Studying after school.", "uk": "Навчання після школи." },
+      "words": [
+        "degree|ступінь (освітній)", "course|курс", "lecture|лекція", "lecturer|викладач",
+        "professor|професор", "tutor|репетитор; куратор", "seminar|семінар", "essay|есе; твір",
+        "research|дослідження", "graduate|випускник; закінчити (виш)", "bachelor's degree|ступінь бакалавра",
+        "master's degree|ступінь магістра", "scholarship|стипендія (грант)", "tuition fees|плата за навчання",
+        "campus|кампус", "dormitory|гуртожиток", "term|семестр; термін", "apply|подавати заяву",
+        "enrol|вступати; записуватися", "revise|повторювати (до іспиту)", "certificate|сертифікат; свідоцтво",
+        "deadline extension|продовження терміну"
+      ]
+    },
+    "news": {
+      "en": "News and media",
+      "uk": "Новини й медіа",
+      "about": { "en": "Newspapers, TV and reports.", "uk": "Газети, телебачення й репортажі." },
+      "words": [
+        "newspaper|газета", "magazine|журнал", "article|стаття", "headline|заголовок",
+        "reporter|репортер", "broadcast|трансляція; транслювати", "channel|канал", "interview|інтерв'ю",
+        "the news|новини", "weather forecast|прогноз погоди", "advert|реклама (оголошення)",
+        "journalist's source|джерело журналіста", "editor|редактор", "publish|публікувати",
+        "front page|перша шпальта", "live|наживо; у прямому ефірі", "presenter|ведучий",
+        "documentary|документальний фільм", "current affairs|поточні події", "rumour|чутка",
+        "fake news|фейкові новини", "event|подія"
+      ]
+    },
+    "social": {
+      "en": "Internet and social media",
+      "uk": "Інтернет і соцмережі",
+      "about": { "en": "Life online.", "uk": "Життя онлайн." },
+      "words": [
+        "social media|соцмережі", "post|допис; публікувати", "comment|коментар; коментувати",
+        "follower|підписник", "follow|підписатися; стежити", "share a post|поширити допис",
+        "profile|профіль", "account settings|налаштування акаунта", "log in|увійти",
+        "log out|вийти", "sign up|зареєструватися", "username|ім'я користувача", "search engine|пошукова система",
+        "link|посилання", "browser|браузер", "stream|транслювати; потокове відео", "subscribe|підписатися",
+        "notification|сповіщення", "privacy|приватність", "update|оновлення; оновлювати",
+        "viral|вірусний (популярний)", "blog|блог"
+      ]
+    },
+    "travelproblems": {
+      "en": "Travel problems",
+      "uk": "Проблеми в подорожі",
+      "about": { "en": "When a trip does not go to plan.", "uk": "Коли подорож іде не за планом." },
+      "words": [
+        "delayed|затриманий (рейс)", "miss a flight|запізнитися на рейс", "lost luggage|загублений багаж",
+        "complain|скаржитися", "complaint|скарга", "overbooked|переброньований", "jet lag|джетлаг",
+        "connection|пересадка", "check in|зареєструватися", "check out|виселитися",
+        "boarding pass|посадковий талон", "gate|вихід на посадку", "security check|перевірка безпеки",
+        "strike|страйк", "compensation|компенсація", "refund a ticket|повернути квиток",
+        "travel insurance|страховка подорожі", "embassy|посольство", "pickpocket|кишеньковий злодій",
+        "get stuck|застрягти", "lost property|бюро знахідок", "upgrade|покращення (класу)"
+      ]
+    },
+    "renting": {
+      "en": "Renting a home",
+      "uk": "Оренда житла",
+      "about": { "en": "Flats, landlords and bills.", "uk": "Квартири, власники й комунальні рахунки." },
+      "words": [
+        "rent|оренда; орендувати", "landlord|власник (житла)", "tenant|орендар", "flatmate|сусід по квартирі",
+        "deposit|завдаток", "lease|договір оренди", "furnished|мебльований", "unfurnished|без меблів",
+        "move in|в'їжджати", "move out|виїжджати", "estate agent|агент з нерухомості", "property|нерухомість; власність",
+        "detached house|окремий будинок", "terraced house|будинок у ряду", "studio flat|квартира-студія",
+        "utility bills|комунальні платежі", "electricity|електрика", "maintenance|обслуговування; ремонт",
+        "leak|протікання; протікати", "spacious|просторий", "cosy|затишний", "location|розташування"
+      ]
+    },
+    "personality": {
+      "en": "Personality",
+      "uk": "Характер",
+      "about": { "en": "Describing what people are like.", "uk": "Як описати, яка людина." },
+      "words": [
+        "generous|щедрий", "selfish|егоїстичний", "reliable|надійний", "confident|упевнений",
+        "ambitious|амбітний", "creative|творчий", "sensible|розсудливий", "sensitive|чутливий",
+        "stubborn|упертий", "moody|мінливий (про настрій)", "cheerful|життєрадісний", "easy-going|легкий у спілкуванні",
+        "outgoing|товариський", "talkative|балакучий", "mean|скупий; злий", "arrogant|зарозумілий",
+        "loyal|вірний; відданий", "modest|скромний", "responsible|відповідальний", "organised|організований",
+        "curious|допитливий", "thoughtful|уважний; турботливий"
+      ]
+    },
+    "emotions": {
+      "en": "Feelings and moods",
+      "uk": "Почуття й настрій",
+      "about": { "en": "Saying how you feel.", "uk": "Як сказати, що відчуваєш." },
+      "words": [
+        "embarrassed|збентежений", "disappointed|розчарований", "relieved|той, кому полегшало",
+        "annoyed|роздратований", "upset|засмучений", "jealous|ревнивий; заздрісний", "grateful|вдячний",
+        "confused|розгублений", "frightened|наляканий", "delighted|у захваті", "satisfied|задоволений",
+        "anxious|тривожний", "stressed|у стресі", "exhausted|виснажений", "homesick|той, хто сумує за домом",
+        "fed up|якому набридло", "ashamed|якому соромно", "amazed|вражений", "mood|настрій",
+        "feeling|почуття", "emotion|емоція", "cheer up|підбадьоритися; підбадьорити"
+      ]
+    },
+    "crime": {
+      "en": "Crime",
+      "uk": "Злочинність",
+      "about": { "en": "Crimes and the people who deal with them.", "uk": "Злочини й ті, хто з ними має справу." },
+      "words": [
+        "crime|злочин", "criminal|злочинець", "robbery|пограбування", "burglar|грабіжник (у будинку)",
+        "burglary|квартирна крадіжка", "murder|вбивство", "victim|жертва", "witness|свідок",
+        "arrest|заарештувати; арешт", "prison|в'язниця", "court|суд", "judge|суддя", "guilty|винний",
+        "innocent|невинний", "fine|штраф", "law|закон", "illegal|незаконний", "detective|детектив",
+        "evidence|докази", "suspect|підозрюваний", "shoplifting|крадіжка в магазині", "vandalism|вандалізм"
+      ]
+    },
+    "fitness": {
+      "en": "Fitness",
+      "uk": "Фітнес",
+      "about": { "en": "Staying fit and active.", "uk": "Як бути у формі й активним." },
+      "words": [
+        "work out|тренуватися", "workout|тренування", "warm up|розминатися", "stretch|розтягуватися",
+        "muscle|м'яз", "jog|бігати підтюпцем", "yoga|йога", "weights|гантелі; обтяження",
+        "push-up|віджимання", "sit-up|прес (вправа)", "step|крок", "fitness|фізична форма",
+        "personal trainer|персональний тренер", "membership|членство; абонемент", "sweat|пітніти; піт",
+        "energetic|енергійний", "out of breath|задиханий", "stamina|витривалість", "flexible|гнучкий",
+        "active|активний", "lifestyle|спосіб життя", "in shape|у формі"
+      ]
+    },
+    "food": {
+      "en": "Food and diet",
+      "uk": "Їжа й харчування",
+      "about": { "en": "Eating well.", "uk": "Як добре харчуватися." },
+      "words": [
+        "nutrition|харчування", "vitamin|вітамін", "protein|білок", "fat|жир", "calorie|калорія",
+        "wholemeal|цільнозерновий", "dairy|молочні продукти", "seafood|морепродукти", "beans|квасоля; боби",
+        "nuts|горіхи", "cereal|пластівці; злаки", "junk food|шкідлива їжа", "fast food|фастфуд",
+        "homemade|домашній", "organic|органічний", "portion size|розмір порції", "skip a meal|пропустити їжу",
+        "balanced diet|збалансоване харчування", "vegan|веганський; веган", "flavour|смак (присмак)",
+        "tasty|смачний", "appetite|апетит"
+      ]
+    },
+    "consumer": {
+      "en": "Buying and selling",
+      "uk": "Купівля й продаж",
+      "about": { "en": "Shops, quality and complaints.", "uk": "Магазини, якість і скарги." },
+      "words": [
+        "product|продукт; товар", "goods|товари", "quality|якість", "guarantee|гарантія",
+        "second-hand|вживаний", "deliver|доставляти", "delivery|доставка", "order online|замовити онлайн",
+        "exchange|обмінювати; обмін", "faulty|несправний", "packaging|упаковка", "advertisement|реклама",
+        "consumer|споживач", "value for money|вигідна ціна (за якість)", "special offer|спецпропозиція",
+        "out of stock|немає в наявності", "in stock|є в наявності", "compare|порівнювати",
+        "retailer|роздрібний продавець", "owner|власник", "manufacturer|виробник", "auction|аукціон"
+      ]
+    },
+    "traffic": {
+      "en": "Roads and driving",
+      "uk": "Дороги й водіння",
+      "about": { "en": "On the road.", "uk": "На дорозі." },
+      "words": [
+        "driving licence|посвідчення водія", "speed limit|обмеження швидкості", "motorway|автомагістраль",
+        "roundabout|кільцева розв'язка", "junction|перехрестя", "lane|смуга (руху)", "pavement|тротуар",
+        "pedestrian|пішохід", "seat belt|пасок безпеки", "brake|гальмо; гальмувати", "overtake|обганяти",
+        "reverse|задній хід; здавати назад", "fuel tank|бак", "rush hour|година пік", "speed camera|камера швидкості",
+        "toll|плата за проїзд", "signpost|дорожній покажчик", "breakdown|поломка", "tow|буксирувати",
+        "parking ticket|штраф за паркування", "commuter|той, хто їздить на роботу", "accelerate|прискорюватися"
+      ]
+    },
+    "arts": {
+      "en": "Arts and culture",
+      "uk": "Мистецтво й культура",
+      "about": { "en": "Museums, books and performances.", "uk": "Музеї, книжки й вистави." },
+      "words": [
+        "exhibition|виставка", "painter|художник", "sculpture|скульптура", "portrait|портрет",
+        "novel|роман", "poem|вірш", "poet|поет", "author|автор", "play|п'єса", "performance|вистава; виконання",
+        "orchestra|оркестр", "opera|опера", "ballet|балет", "culture|культура", "masterpiece|шедевр",
+        "review|рецензія; відгук", "critic|критик", "plot|сюжет", "character|персонаж",
+        "scene|сцена; епізод", "rehearsal|репетиція", "applause|оплески"
+      ]
+    },
+    "science": {
+      "en": "Science",
+      "uk": "Наука",
+      "about": { "en": "Discoveries and experiments.", "uk": "Відкриття й експерименти." },
+      "words": [
+        "experiment|експеримент", "laboratory|лабораторія", "discovery|відкриття", "invent|винаходити",
+        "invention|винахід", "inventor|винахідник", "theory|теорія", "result|результат", "data|дані",
+        "measure|вимірювати", "microscope|мікроскоп", "planet|планета", "space|космос; простір",
+        "atom|атом", "gravity|гравітація", "electricity supply|електропостачання", "chemical|хімічна речовина; хімічний",
+        "oxygen|кисень", "temperature scale|шкала температури", "prove|доводити", "test tube|пробірка",
+        "scientific|науковий"
+      ]
+    },
+    "phrasal1": {
+      "en": "Phrasal verbs 1",
+      "uk": "Фразові дієслова 1",
+      "about": { "en": "Common verbs with a particle.", "uk": "Поширені дієслова з часткою." },
+      "words": [
+        "look for|шукати", "look after|доглядати", "look forward to|з нетерпінням чекати",
+        "find out|дізнатися", "give up|кинути; здатися", "turn on|увімкнути", "turn off|вимкнути",
+        "turn up|прийти; з'явитися; зробити гучніше", "turn down|відмовити; зробити тихіше",
+        "put on|вдягнути", "take off|зняти; злетіти", "pick up|підняти; забрати", "set off|вирушити",
+        "run out of|закінчитися (про запас)", "carry on|продовжувати", "fill in|заповнити (бланк)",
+        "come back|повернутися", "go on|тривати; продовжувати", "grow up|вирости", "check up on|перевіряти (когось)",
+        "hang up|покласти слухавку", "sit down|сісти"
+      ]
+    },
+    "phrasal2": {
+      "en": "Phrasal verbs 2",
+      "uk": "Фразові дієслова 2",
+      "about": { "en": "More verbs with a particle.", "uk": "Ще дієслова з часткою." },
+      "words": [
+        "break up|розійтися; розлучитися", "bring up|виховувати; порушити (тему)", "call back|передзвонити",
+        "come across|натрапити на", "cut down on|скоротити (споживання)", "drop off|підвезти; залишити",
+        "end up|зрештою опинитися", "get over|оговтатися від", "get along with|ладнати з",
+        "go through|пройти через; переглянути", "hold on|зачекати", "keep up with|не відставати від",
+        "let down|підвести (когось)", "make up|вигадати; помиритися", "put off|відкласти",
+        "put up with|терпіти", "run into|випадково зустріти", "show off|хизуватися", "sort out|владнати; розібратися",
+        "take up|почати займатися", "work out how|з'ясувати як", "write down|записати"
+      ]
+    },
+    "climate": {
+      "en": "Weather and climate",
+      "uk": "Погода й клімат",
+      "about": { "en": "Describing the weather.", "uk": "Як описати погоду." },
+      "words": [
+        "forecast|прогноз", "sunny|сонячний", "cloudy|хмарний", "foggy|туманний", "fog|туман",
+        "windy|вітряний", "stormy|бурхливий; грозовий", "thunder|грім", "lightning|блискавка",
+        "shower|злива (короткий дощ)", "heavy rain|сильний дощ", "frost|мороз; іній", "ice|лід",
+        "freezing|морозний; дуже холодний", "humid|вологий", "degree|градус", "heatwave|спека",
+        "climate|клімат", "tropical|тропічний", "pour down|лити як з відра", "melt|танути",
+        "rainbow|веселка"
+      ]
+    },
+    "traditions": {
+      "en": "Customs and traditions",
+      "uk": "Звичаї й традиції",
+      "about": { "en": "How people mark special days.", "uk": "Як люди відзначають особливі дні." },
+      "words": [
+        "custom|звичай", "ceremony|церемонія", "religion|релігія", "religious|релігійний",
+        "national holiday|державне свято", "parade|парад", "feast|бенкет; свято", "fast|піст; постити",
+        "pray|молитися", "bride|наречена", "groom|наречений", "honeymoon|медовий місяць",
+        "funeral|похорон", "ancestor|предок", "heritage|спадщина", "folk|народний",
+        "souvenir|сувенір", "carnival|карнавал", "bonfire|багаття", "wish someone well|побажати комусь добра",
+        "mark an occasion|відзначити подію", "generation|покоління"
+      ]
+    },
+    "interview": {
+      "en": "Job interviews",
+      "uk": "Співбесіди",
+      "about": { "en": "Looking for a job.", "uk": "Пошук роботи." },
+      "words": [
+        "CV|резюме", "cover letter|супровідний лист", "vacancy|вакансія", "candidate|кандидат",
+        "application form|анкета; заява", "interviewer|інтерв'юер", "experience|досвід", "skill|навичка",
+        "qualification|кваліфікація", "strength|сильна сторона", "weakness|слабка сторона",
+        "reference|рекомендація", "hire|наймати", "fire|звільняти", "unemployed|безробітний",
+        "trainee|стажист", "internship|стажування", "probation|випробувальний термін", "benefits|пільги",
+        "job offer|пропозиція роботи", "negotiate|домовлятися; вести переговори", "achievement|досягнення"
+      ]
+    },
+    "communication": {
+      "en": "Communication",
+      "uk": "Спілкування",
+      "about": { "en": "Talking, agreeing and disagreeing.", "uk": "Розмова, згода й незгода." },
+      "words": [
+        "discuss|обговорювати", "discussion|обговорення", "conversation|розмова", "chat|балакати; чат",
+        "mention|згадувати", "suggest|пропонувати", "advise|радити", "advice|порада", "agree|погоджуватися",
+        "disagree|не погоджуватися", "opinion|думка", "point of view|точка зору", "persuade|переконувати",
+        "apologise|вибачатися", "describe|описувати", "repeat|повторювати", "whisper|шепотіти",
+        "gossip|плітки; пліткувати", "argument|суперечка; аргумент", "misunderstanding|непорозуміння",
+        "explain clearly|чітко пояснити", "body language|мова тіла"
+      ]
+    },
+    "phone": {
+      "en": "On the phone",
+      "uk": "Телефонна розмова",
+      "about": { "en": "Calling and leaving messages.", "uk": "Дзвінки й повідомлення." },
+      "words": [
+        "ring|дзвонити", "dial|набирати (номер)", "answer the phone|відповісти на дзвінок",
+        "voicemail|голосова пошта", "leave a message|залишити повідомлення", "engaged|зайнято",
+        "extension|внутрішній номер", "speak up|говорити голосніше", "put through|з'єднати",
+        "call me back|передзвоніть мені", "hold the line|не кладіть слухавку", "signal|сигнал; зв'язок",
+        "reception|прийом (сигналу); рецепція", "mobile|мобільний", "landline|стаціонарний телефон",
+        "contact|контакт; зв'язатися", "number|номер", "missed call|пропущений дзвінок",
+        "video call|відеодзвінок", "ringtone|рингтон", "cut off|перервати (зв'язок)", "get through|додзвонитися"
+      ]
+    },
+    "opinions": {
+      "en": "Giving opinions",
+      "uk": "Висловлення думки",
+      "about": { "en": "Adjectives for good and bad.", "uk": "Прикметники для оцінки." },
+      "words": [
+        "amazing|дивовижний", "awful|жахливий", "brilliant|блискучий", "fantastic|фантастичний",
+        "excellent|відмінний", "fine|гаразд; чудовий", "great|чудовий; великий", "horrible|жахливий",
+        "disgusting|огидний", "impressive|вражаючий", "ridiculous|безглуздий", "pleasant|приємний",
+        "unpleasant|неприємний", "useful|корисний", "useless|марний", "worth it|вартий того",
+        "fair|справедливий", "unfair|несправедливий", "reasonable|розумний; помірний", "unusual|незвичайний",
+        "ordinary|звичайний", "in my opinion|на мою думку"
+      ]
+    },
+    "travel": {
+      "en": "Holidays abroad",
+      "uk": "Відпустка за кордоном",
+      "about": { "en": "Planning and enjoying a trip.", "uk": "Планування подорожі й відпочинок." },
+      "words": [
+        "abroad|за кордоном", "destination|пункт призначення", "sightseeing|огляд пам'яток",
+        "attraction|визначна пам'ятка", "excursion|екскурсія", "package holiday|пакетний тур",
+        "resort|курорт", "accommodation|житло; помешкання", "hostel|хостел", "self-catering|з самостійним харчуванням",
+        "all-inclusive|все включено", "travel agent|турагент", "itinerary|маршрут",
+        "backpack|рюкзак", "sunbathe|засмагати", "suncream|сонцезахисний крем", "scenery|краєвид",
+        "local|місцевий", "foreign|іноземний", "go abroad|поїхати за кордон", "book in advance|забронювати заздалегідь",
+        "high season|високий сезон"
+      ]
+    },
+    "home": {
+      "en": "Around the house",
+      "uk": "По дому",
+      "about": { "en": "Fixing and improving your home.", "uk": "Ремонт і облаштування дому." },
+      "words": [
+        "decorate a room|робити ремонт у кімнаті", "paint|фарба; фарбувати", "wallpaper|шпалери",
+        "drill|дриль; свердлити", "hammer|молоток", "nail|цвях", "screw|гвинт; шуруп", "ladder|драбина",
+        "tool|інструмент", "toolbox|ящик з інструментами", "fix|лагодити", "replace|замінювати",
+        "install|встановлювати", "pipe|труба", "wire|дріт", "bulb|лампочка", "lock|замок; замикати",
+        "alarm system|сигналізація", "garden shed|садовий сарай", "lawn|газон", "mow the lawn|косити газон",
+        "DIY|зроби сам (ремонт своїми руками)"
+      ]
+    },
+    "verbs": {
+      "en": "Useful verbs",
+      "uk": "Корисні дієслова",
+      "about": { "en": "Verbs you will need every day.", "uk": "Дієслова, які знадобляться щодня." },
+      "words": [
+        "allow|дозволяти", "avoid|уникати", "include|включати", "involve|залучати; передбачати",
+        "manage|впоратися; керувати", "notice|помічати", "prefer|віддавати перевагу", "prepare|готувати; готуватися",
+        "pretend|вдавати", "realise|усвідомлювати", "recognise|впізнавати", "refuse|відмовлятися",
+        "seem|здаватися", "succeed|досягати успіху", "suppose|припускати", "expect|очікувати",
+        "deal with|мати справу з", "decide|вирішувати", "depend on|залежати від", "improve|покращувати",
+        "increase|збільшувати", "reach|досягати; дотягнутися"
+      ]
+    },
+    "connectors": {
+      "en": "Linking words",
+      "uk": "Слова-зв'язки",
+      "about": { "en": "Joining ideas in speaking and writing.", "uk": "Як поєднувати думки в мовленні й на письмі." },
+      "words": [
+        "however|однак", "although|хоча", "because of|через (причина)", "therefore|тому",
+        "instead|натомість", "instead of|замість", "besides|крім того", "unless|якщо не",
+        "while|поки; тоді як", "as soon as|щойно", "as long as|за умови що; поки", "in case|на випадок якщо",
+        "so that|щоб", "even though|навіть якщо; хоча", "despite|незважаючи на", "on the other hand|з іншого боку",
+        "for example|наприклад", "in addition|крім того", "finally|нарешті; зрештою", "anyway|у будь-якому разі",
+        "actually|насправді", "otherwise|інакше"
+      ]
+    }
+  }
+}

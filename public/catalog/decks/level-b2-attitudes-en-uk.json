@@ -1,0 +1,304 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-attitudes-en-uk",
+  "name": "B2 · Emotions and attitudes",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Subtler ways to describe feelings.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-attitudes-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-attitudes-en-uk-1",
+   "term": "enthusiastic",
+   "translations": [
+    "сповнений ентузіазму"
+   ],
+   "examples": [
+    {
+     "text": "We're enthusiastic.",
+     "translation": "Ми повні ентузіазма."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-2",
+   "term": "reluctant",
+   "translations": [
+    "неохочий"
+   ],
+   "examples": [
+    {
+     "text": "I'm reluctant to visit him.",
+     "translation": "Мені не хочеться йти до нього."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-3",
+   "term": "optimistic",
+   "translations": [
+    "оптимістичний"
+   ],
+   "examples": [
+    {
+     "text": "I wasn't optimistic.",
+     "translation": "Я не був оптимістом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-4",
+   "term": "pessimistic",
+   "translations": [
+    "песимістичний"
+   ],
+   "examples": [
+    {
+     "text": "I'm not pessimistic.",
+     "translation": "Я не настроєний песимістично."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-5",
+   "term": "frustrated",
+   "translations": [
+    "розчарований",
+    "знервований"
+   ],
+   "examples": [
+    {
+     "text": "I felt frustrated.",
+     "translation": "Я відчував роздратування."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-6",
+   "term": "overwhelmed",
+   "translations": [
+    "приголомшений",
+    "перевантажений"
+   ],
+   "examples": [
+    {
+     "text": "I was overwhelmed.",
+     "translation": "Я був приголомшений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-7",
+   "term": "indifferent",
+   "translations": [
+    "байдужий"
+   ],
+   "examples": [
+    {
+     "text": "He is indifferent to politics.",
+     "translation": "Він байдужий до політики."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-8",
+   "term": "sympathetic",
+   "translations": [
+    "співчутливий"
+   ],
+   "examples": [
+    {
+     "text": "They're sympathetic.",
+     "translation": "Вони співчувають."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-9",
+   "term": "suspicious",
+   "translations": [
+    "підозріливий"
+   ],
+   "examples": [
+    {
+     "text": "That's suspicious.",
+     "translation": "Це підозріло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-10",
+   "term": "hesitant",
+   "translations": [
+    "нерішучий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-11",
+   "term": "determined",
+   "translations": [
+    "рішучий"
+   ],
+   "examples": [
+    {
+     "text": "He determined to quit smoking.",
+     "translation": "Він твердо вирішив кинути палити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-12",
+   "term": "furious",
+   "translations": [
+    "розлючений"
+   ],
+   "examples": [
+    {
+     "text": "Aren't you furious?",
+     "translation": "Хіба ти не розлючений?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-13",
+   "term": "thrilled",
+   "translations": [
+    "у захваті"
+   ],
+   "examples": [
+    {
+     "text": "The movie thrilled the entire audience.",
+     "translation": "Фільм схвилював усіх глядачів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-14",
+   "term": "devastated",
+   "translations": [
+    "спустошений (горем)"
+   ],
+   "examples": [
+    {
+     "text": "The city is completely devastated.",
+     "translation": "Місто повністю спустошене."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-15",
+   "term": "content",
+   "translations": [
+    "задоволений"
+   ],
+   "examples": [
+    {
+     "text": "I'm content with my job.",
+     "translation": "Я задоволений своєю роботою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-16",
+   "term": "nostalgic",
+   "translations": [
+    "ностальгійний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-17",
+   "term": "insecure",
+   "translations": [
+    "невпевнений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-18",
+   "term": "resentful",
+   "translations": [
+    "ображений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-19",
+   "term": "passionate",
+   "translations": [
+    "пристрасний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-20",
+   "term": "sceptical",
+   "translations": [
+    "скептичний"
+   ],
+   "examples": [
+    {
+     "text": "You're wrong. I'm not pessimistic, but sceptical.",
+     "translation": "Ти помиляєшся. Я не песиміст, а скептик."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-attitudes-en-uk-21",
+   "term": "apathetic",
+   "translations": [
+    "апатичний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

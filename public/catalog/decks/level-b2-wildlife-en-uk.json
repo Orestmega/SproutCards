@@ -1,0 +1,295 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-wildlife-en-uk",
+  "name": "B2 · Nature and wildlife",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Animals and their world.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-wildlife-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-wildlife-en-uk-1",
+   "term": "wildlife",
+   "translations": [
+    "дика природа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-2",
+   "term": "mammal",
+   "translations": [
+    "ссавець"
+   ],
+   "examples": [
+    {
+     "text": "A whale is a mammal.",
+     "translation": "Кит - ссавець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-3",
+   "term": "reptile",
+   "translations": [
+    "плазун"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-4",
+   "term": "predator",
+   "translations": [
+    "хижак"
+   ],
+   "examples": [
+    {
+     "text": "It's a perfect predator.",
+     "translation": "Це досконалий хижак."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-5",
+   "term": "prey",
+   "translations": [
+    "здобич"
+   ],
+   "examples": [
+    {
+     "text": "A tiger is a beast of prey.",
+     "translation": "Тигр - хижа тварина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-6",
+   "term": "herd",
+   "translations": [
+    "стадо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-7",
+   "term": "flock",
+   "translations": [
+    "зграя (птахів)",
+    "отара"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-8",
+   "term": "nest",
+   "translations": [
+    "гніздо"
+   ],
+   "examples": [
+    {
+     "text": "The bird is in its nest.",
+     "translation": "Пташка у своєму гнізді."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-9",
+   "term": "migrate",
+   "translations": [
+    "мігрувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-10",
+   "term": "hibernate",
+   "translations": [
+    "впадати в сплячку"
+   ],
+   "examples": [
+    {
+     "text": "Turtles hibernate.",
+     "translation": "Черепахи впадають у сплячку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-11",
+   "term": "breed",
+   "translations": [
+    "розмножуватися",
+    "порода"
+   ],
+   "examples": [
+    {
+     "text": "Rats breed rapidly.",
+     "translation": "Щури швидко розмножуються."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-12",
+   "term": "feather",
+   "translations": [
+    "перо"
+   ],
+   "examples": [
+    {
+     "text": "He picked up the feather.",
+     "translation": "Він підняв перо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-13",
+   "term": "fur",
+   "translations": [
+    "хутро"
+   ],
+   "examples": [
+    {
+     "text": "Fur coats are on sale.",
+     "translation": "Розпродаж кожухів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-14",
+   "term": "claw",
+   "translations": [
+    "кіготь"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-15",
+   "term": "tail",
+   "translations": [
+    "хвіст"
+   ],
+   "examples": [
+    {
+     "text": "A cow has a long tail.",
+     "translation": "У корови довгий хвіст."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-16",
+   "term": "wing",
+   "translations": [
+    "крило"
+   ],
+   "examples": [
+    {
+     "text": "Let's just wing it.",
+     "translation": "Давай просто зімпровізуємо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-17",
+   "term": "beak",
+   "translations": [
+    "дзьоб"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-18",
+   "term": "hunt",
+   "translations": [
+    "полювати"
+   ],
+   "examples": [
+    {
+     "text": "Bats hunt at night.",
+     "translation": "Кажани полюють уночі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-19",
+   "term": "tame",
+   "translations": [
+    "приручений",
+    "приручати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-20",
+   "term": "poaching",
+   "translations": [
+    "браконьєрство"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-21",
+   "term": "rare species",
+   "translations": [
+    "рідкісний вид"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-wildlife-en-uk-22",
+   "term": "coral reef",
+   "translations": [
+    "кораловий риф"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

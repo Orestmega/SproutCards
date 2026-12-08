@@ -1,0 +1,287 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-formalverbs-en-uk",
+  "name": "C1 · Formal verbs",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Verbs for formal writing.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-formalverbs-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-formalverbs-en-uk-1",
+   "term": "acquire",
+   "translations": [
+    "набувати",
+    "придбати"
+   ],
+   "examples": [
+    {
+     "text": "How did you acquire that information?",
+     "translation": "Як ти отримав цю інформацію?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-2",
+   "term": "anticipate",
+   "translations": [
+    "передбачати",
+    "очікувати"
+   ],
+   "examples": [
+    {
+     "text": "What results do you anticipate?",
+     "translation": "Яких результатів ви очікуєте?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-3",
+   "term": "ascertain",
+   "translations": [
+    "з'ясовувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-4",
+   "term": "commence",
+   "translations": [
+    "розпочинати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-5",
+   "term": "comply with",
+   "translations": [
+    "дотримуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-6",
+   "term": "endeavour",
+   "translations": [
+    "намагатися",
+    "зусилля"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-7",
+   "term": "enhance",
+   "translations": [
+    "покращувати",
+    "підсилювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-8",
+   "term": "exceed",
+   "translations": [
+    "перевищувати"
+   ],
+   "examples": [
+    {
+     "text": "Don't exceed the speed limit.",
+     "translation": "Не перевищуй швидкість."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-9",
+   "term": "implement",
+   "translations": [
+    "впроваджувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-10",
+   "term": "inquire",
+   "translations": [
+    "запитувати",
+    "з'ясовувати"
+   ],
+   "examples": [
+    {
+     "text": "May I inquire why you wish to speak to him?",
+     "translation": "Чи можу я дізнатися, чому ви бажаєте поговорити з ним?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-11",
+   "term": "mitigate",
+   "translations": [
+    "пом'якшувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-12",
+   "term": "obtain",
+   "translations": [
+    "отримувати"
+   ],
+   "examples": [
+    {
+     "text": "You will obtain your greatest desire.",
+     "translation": "Ти досягнеш твої найбільші бажання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-13",
+   "term": "persist",
+   "translations": [
+    "наполягати",
+    "тривати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-14",
+   "term": "pursue",
+   "translations": [
+    "переслідувати (мету)",
+    "займатися"
+   ],
+   "examples": [
+    {
+     "text": "Some people pursue only pleasure.",
+     "translation": "Деякі люди прагнуть лише задоволення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-15",
+   "term": "reside",
+   "translations": [
+    "проживати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-16",
+   "term": "retain",
+   "translations": [
+    "зберігати",
+    "утримувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-17",
+   "term": "terminate",
+   "translations": [
+    "припиняти",
+    "розривати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-18",
+   "term": "utilise",
+   "translations": [
+    "використовувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-19",
+   "term": "verify",
+   "translations": [
+    "перевіряти",
+    "підтверджувати"
+   ],
+   "examples": [
+    {
+     "text": "Trust, but verify.",
+     "translation": "Довіряй, але перевіряй."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-20",
+   "term": "convene",
+   "translations": [
+    "скликати (збори)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-21",
+   "term": "adhere to",
+   "translations": [
+    "дотримуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formalverbs-en-uk-22",
+   "term": "disclose",
+   "translations": [
+    "розкривати (інформацію)"
+   ],
+   "examples": [
+    {
+     "text": "They refused to disclose the location of the hostages.",
+     "translation": "Вони відмовилися розкрити місцезнаходження заручників."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

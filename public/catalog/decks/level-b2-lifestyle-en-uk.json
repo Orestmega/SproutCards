@@ -1,0 +1,269 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-lifestyle-en-uk",
+  "name": "B2 · Health and lifestyle",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Habits that help or harm.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-lifestyle-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-lifestyle-en-uk-1",
+   "term": "habit",
+   "translations": [
+    "звичка"
+   ],
+   "examples": [
+    {
+     "text": "It became a habit.",
+     "translation": "Це стало звичкою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-2",
+   "term": "addiction",
+   "translations": [
+    "залежність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-3",
+   "term": "addicted",
+   "translations": [
+    "залежний"
+   ],
+   "examples": [
+    {
+     "text": "He's addicted to heroin.",
+     "translation": "Він героїнозалежний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-4",
+   "term": "obesity",
+   "translations": [
+    "ожиріння"
+   ],
+   "examples": [
+    {
+     "text": "This is a book about obesity.",
+     "translation": "Ця книга про ожиріння."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-5",
+   "term": "sedentary",
+   "translations": [
+    "малорухливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-6",
+   "term": "well-being",
+   "translations": [
+    "добробут",
+    "самопочуття"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-7",
+   "term": "insomnia",
+   "translations": [
+    "безсоння"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-8",
+   "term": "burnout",
+   "translations": [
+    "вигорання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-9",
+   "term": "work-life balance",
+   "translations": [
+    "баланс роботи й життя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-10",
+   "term": "moderation",
+   "translations": [
+    "поміркованість"
+   ],
+   "examples": [
+    {
+     "text": "Moderation in all things.",
+     "translation": "Все любить міру."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-11",
+   "term": "nutritious",
+   "translations": [
+    "поживний"
+   ],
+   "examples": [
+    {
+     "text": "Milk is nutritious.",
+     "translation": "Молоко поживне."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-12",
+   "term": "processed food",
+   "translations": [
+    "оброблені продукти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-13",
+   "term": "sugar intake",
+   "translations": [
+    "споживання цукру"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-14",
+   "term": "give up smoking",
+   "translations": [
+    "кинути палити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-15",
+   "term": "cut back",
+   "translations": [
+    "скоротити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-16",
+   "term": "life expectancy",
+   "translations": [
+    "очікувана тривалість життя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-17",
+   "term": "prevention",
+   "translations": [
+    "запобігання",
+    "профілактика"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-18",
+   "term": "immune system",
+   "translations": [
+    "імунна система"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-19",
+   "term": "hydrated",
+   "translations": [
+    "зволожений (організм)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-20",
+   "term": "mindfulness",
+   "translations": [
+    "усвідомленість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-21",
+   "term": "routine check",
+   "translations": [
+    "плановий огляд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-lifestyle-en-uk-22",
+   "term": "harmful",
+   "translations": [
+    "шкідливий"
+   ],
+   "examples": [
+    {
+     "text": "Smoking is harmful to health.",
+     "translation": "Палити шкідливо для здоров'я."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

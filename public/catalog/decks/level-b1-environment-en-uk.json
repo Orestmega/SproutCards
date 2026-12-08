@@ -1,0 +1,298 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-environment-en-uk",
+  "name": "B1 · The environment",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Nature and how we protect it.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-environment-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-environment-en-uk-1",
+   "term": "environment",
+   "translations": [
+    "довкілля"
+   ],
+   "examples": [
+    {
+     "text": "We must protect the environment.",
+     "translation": "Ми маємо берегти навколишнє середовище."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-2",
+   "term": "pollution",
+   "translations": [
+    "забруднення"
+   ],
+   "examples": [
+    {
+     "text": "It is concerned with air pollution.",
+     "translation": "Це має відношення до забруднення повітря."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-3",
+   "term": "recycle",
+   "translations": [
+    "переробляти (відходи)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-4",
+   "term": "waste",
+   "translations": [
+    "відходи",
+    "марнувати"
+   ],
+   "examples": [
+    {
+     "text": "Haste makes waste.",
+     "translation": "Поспішиш — людей насмішиш."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-5",
+   "term": "climate change",
+   "translations": [
+    "зміна клімату"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-6",
+   "term": "global warming",
+   "translations": [
+    "глобальне потепління"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-7",
+   "term": "energy",
+   "translations": [
+    "енергія"
+   ],
+   "examples": [
+    {
+     "text": "He is full of energy.",
+     "translation": "Він повний енергії."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-8",
+   "term": "solar",
+   "translations": [
+    "сонячний"
+   ],
+   "examples": [
+    {
+     "text": "Do you use solar panels?",
+     "translation": "Ти використовуєш сонячні батареї?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-9",
+   "term": "wind farm",
+   "translations": [
+    "вітрова електростанція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-10",
+   "term": "fuel",
+   "translations": [
+    "пальне"
+   ],
+   "examples": [
+    {
+     "text": "We're almost out of fuel.",
+     "translation": "У нас вже майже скінчилося паливо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-11",
+   "term": "protect",
+   "translations": [
+    "захищати"
+   ],
+   "examples": [
+    {
+     "text": "We can protect you.",
+     "translation": "Ми можемо тебе захистити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-12",
+   "term": "endangered",
+   "translations": [
+    "під загрозою зникнення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-13",
+   "term": "species",
+   "translations": [
+    "вид (тварин, рослин)"
+   ],
+   "examples": [
+    {
+     "text": "What species of tree is this?",
+     "translation": "Що це за різновид дерева?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-14",
+   "term": "rubbish bin",
+   "translations": [
+    "урна"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-15",
+   "term": "plastic waste",
+   "translations": [
+    "пластикові відходи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-16",
+   "term": "reduce",
+   "translations": [
+    "зменшувати"
+   ],
+   "examples": [
+    {
+     "text": "He tried to reduce his weight.",
+     "translation": "Він намагався схуднути."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-17",
+   "term": "reuse",
+   "translations": [
+    "використовувати повторно"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-18",
+   "term": "save energy",
+   "translations": [
+    "заощаджувати енергію"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-19",
+   "term": "drought",
+   "translations": [
+    "посуха"
+   ],
+   "examples": [
+    {
+     "text": "The drought is over.",
+     "translation": "Засуха скінчилася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-20",
+   "term": "rainforest",
+   "translations": [
+    "тропічний ліс"
+   ],
+   "examples": [
+    {
+     "text": "We must protect the rainforest.",
+     "translation": "Ми мусимо захистити дощовий ліс."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-21",
+   "term": "carbon",
+   "translations": [
+    "вуглець"
+   ],
+   "examples": [
+    {
+     "text": "He's a carbon copy of his father.",
+     "translation": "Він — копія свого батька."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-environment-en-uk-22",
+   "term": "nature reserve",
+   "translations": [
+    "заповідник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,319 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-science-en-uk",
+  "name": "B1 · Science",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Discoveries and experiments.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-science-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-science-en-uk-1",
+   "term": "experiment",
+   "translations": [
+    "експеримент"
+   ],
+   "examples": [
+    {
+     "text": "It was an experiment.",
+     "translation": "Це був експеримент."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-2",
+   "term": "laboratory",
+   "translations": [
+    "лабораторія"
+   ],
+   "examples": [
+    {
+     "text": "He works in the laboratory.",
+     "translation": "Він працює в лабораторії."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-3",
+   "term": "discovery",
+   "translations": [
+    "відкриття"
+   ],
+   "examples": [
+    {
+     "text": "I've made a discovery.",
+     "translation": "Я зробив відкриття."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-4",
+   "term": "invent",
+   "translations": [
+    "винаходити"
+   ],
+   "examples": [
+    {
+     "text": "I need to invent something.",
+     "translation": "Мені потрібно щось винайти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-5",
+   "term": "invention",
+   "translations": [
+    "винахід"
+   ],
+   "examples": [
+    {
+     "text": "Laziness is the mother of invention.",
+     "translation": "Лінь - мати винаходів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-6",
+   "term": "inventor",
+   "translations": [
+    "винахідник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-7",
+   "term": "theory",
+   "translations": [
+    "теорія"
+   ],
+   "examples": [
+    {
+     "text": "It's only a theory.",
+     "translation": "Це лише теорія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-8",
+   "term": "result",
+   "translations": [
+    "результат"
+   ],
+   "examples": [
+    {
+     "text": "What was the result?",
+     "translation": "Який був результат?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-9",
+   "term": "data",
+   "translations": [
+    "дані"
+   ],
+   "examples": [
+    {
+     "text": "We need more data.",
+     "translation": "Ми потребуємо ще даних."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-10",
+   "term": "measure",
+   "translations": [
+    "вимірювати"
+   ],
+   "examples": [
+    {
+     "text": "Measure the volume.",
+     "translation": "Поміряй об'єм."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-11",
+   "term": "microscope",
+   "translations": [
+    "мікроскоп"
+   ],
+   "examples": [
+    {
+     "text": "Do you know who invented the microscope?",
+     "translation": "Ти знаєш, хто винайшов мікроскоп?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-12",
+   "term": "planet",
+   "translations": [
+    "планета"
+   ],
+   "examples": [
+    {
+     "text": "Earth is a planet.",
+     "translation": "Земля — це планета."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-13",
+   "term": "space",
+   "translations": [
+    "космос",
+    "простір"
+   ],
+   "examples": [
+    {
+     "text": "I need some space.",
+     "translation": "Мені треба трохи простору."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-14",
+   "term": "atom",
+   "translations": [
+    "атом"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-15",
+   "term": "gravity",
+   "translations": [
+    "гравітація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-16",
+   "term": "electricity supply",
+   "translations": [
+    "електропостачання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-17",
+   "term": "chemical",
+   "translations": [
+    "хімічна речовина",
+    "хімічний"
+   ],
+   "examples": [
+    {
+     "text": "It has a chemical taste to it.",
+     "translation": "Він має хімічний присмак."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-18",
+   "term": "oxygen",
+   "translations": [
+    "кисень"
+   ],
+   "examples": [
+    {
+     "text": "We can't live without oxygen.",
+     "translation": "Ми не можемо жити без кисню."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-19",
+   "term": "temperature scale",
+   "translations": [
+    "шкала температури"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-20",
+   "term": "prove",
+   "translations": [
+    "доводити"
+   ],
+   "examples": [
+    {
+     "text": "How can I prove it?",
+     "translation": "Як я можу це довести?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-21",
+   "term": "test tube",
+   "translations": [
+    "пробірка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-science-en-uk-22",
+   "term": "scientific",
+   "translations": [
+    "науковий"
+   ],
+   "examples": [
+    {
+     "text": "It's a scientific breakthrough.",
+     "translation": "Це науковий прорив."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}
