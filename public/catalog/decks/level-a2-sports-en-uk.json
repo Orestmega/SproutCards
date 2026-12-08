@@ -1,0 +1,306 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-sports-en-uk",
+  "name": "A2 · Sports",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Games, teams and training.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-sports-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-sports-en-uk-1",
+   "term": "football",
+   "translations": [
+    "футбол"
+   ],
+   "examples": [
+    {
+     "text": "I played football.",
+     "translation": "Я грав в футбол."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-2",
+   "term": "basketball",
+   "translations": [
+    "баскетбол"
+   ],
+   "examples": [
+    {
+     "text": "I love basketball.",
+     "translation": "Я обожнюю баскетбол."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-3",
+   "term": "tennis",
+   "translations": [
+    "теніс"
+   ],
+   "examples": [
+    {
+     "text": "Do you play tennis?",
+     "translation": "Ви граєте в теніс?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-4",
+   "term": "volleyball",
+   "translations": [
+    "волейбол"
+   ],
+   "examples": [
+    {
+     "text": "I like volleyball.",
+     "translation": "Я люблю волейбол."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-5",
+   "term": "skiing",
+   "translations": [
+    "лижний спорт"
+   ],
+   "examples": [
+    {
+     "text": "My hobby is skiing.",
+     "translation": "Лижі - моє хобі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-6",
+   "term": "cycling",
+   "translations": [
+    "велоспорт"
+   ],
+   "examples": [
+    {
+     "text": "We all like cycling.",
+     "translation": "Ми всі любимо їздити на велосипедах."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-7",
+   "term": "running",
+   "translations": [
+    "біг"
+   ],
+   "examples": [
+    {
+     "text": "He is running now.",
+     "translation": "Він зараз бігає."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-8",
+   "term": "team",
+   "translations": [
+    "команда"
+   ],
+   "examples": [
+    {
+     "text": "We're a good team.",
+     "translation": "Ми — добра команда."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-9",
+   "term": "player",
+   "translations": [
+    "гравець"
+   ],
+   "examples": [
+    {
+     "text": "I'm a tennis player.",
+     "translation": "Я тенісистка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-10",
+   "term": "coach",
+   "translations": [
+    "тренер"
+   ],
+   "examples": [
+    {
+     "text": "I'm the head coach.",
+     "translation": "Я головний тренер."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-11",
+   "term": "match",
+   "translations": [
+    "матч"
+   ],
+   "examples": [
+    {
+     "text": "He struck a match.",
+     "translation": "Він запалив сірник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-12",
+   "term": "goal",
+   "translations": [
+    "гол",
+    "мета"
+   ],
+   "examples": [
+    {
+     "text": "I reached my goal.",
+     "translation": "Я досяг мети."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-13",
+   "term": "score",
+   "translations": [
+    "рахунок",
+    "забити"
+   ],
+   "examples": [
+    {
+     "text": "What's your score?",
+     "translation": "Який твій рахунок?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-14",
+   "term": "race",
+   "translations": [
+    "перегони",
+    "забіг"
+   ],
+   "examples": [
+    {
+     "text": "Did you win the race?",
+     "translation": "Ти переміг на перегонах?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-15",
+   "term": "champion",
+   "translations": [
+    "чемпіон"
+   ],
+   "examples": [
+    {
+     "text": "She's a soccer champion.",
+     "translation": "Вона - чемпіон з футболу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-16",
+   "term": "practise",
+   "translations": [
+    "тренуватися",
+    "практикувати"
+   ],
+   "examples": [
+    {
+     "text": "I practise karate.",
+     "translation": "Я займаюсь карате."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-17",
+   "term": "gym",
+   "translations": [
+    "спортзал"
+   ],
+   "examples": [
+    {
+     "text": "I went to the gym.",
+     "translation": "Я пішла до спортзалу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-18",
+   "term": "ball",
+   "translations": [
+    "м'яч"
+   ],
+   "examples": [
+    {
+     "text": "He threw the ball.",
+     "translation": "Він кинув м'яч."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-sports-en-uk-19",
+   "term": "net",
+   "translations": [
+    "сітка"
+   ],
+   "examples": [
+    {
+     "text": "We need a safety net.",
+     "translation": "Нам потрібна сітка безпеки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

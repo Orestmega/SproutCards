@@ -1,0 +1,282 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-transport-en-uk",
+  "name": "A2 · Transport",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Getting around town and further.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-transport-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-transport-en-uk-1",
+   "term": "underground",
+   "translations": [
+    "метро"
+   ],
+   "examples": [
+    {
+     "text": "Let's go by underground.",
+     "translation": "Поїхали на метро."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-2",
+   "term": "tram",
+   "translations": [
+    "трамвай"
+   ],
+   "examples": [
+    {
+     "text": "The tram derailed.",
+     "translation": "Трамвай зійшов з рейок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-3",
+   "term": "motorbike",
+   "translations": [
+    "мотоцикл"
+   ],
+   "examples": [
+    {
+     "text": "Tim's motorbike is far more expensive than mine is.",
+     "translation": "Тимів мотоцикл набагато дорожчий за мій."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-4",
+   "term": "van",
+   "translations": [
+    "фургон"
+   ],
+   "examples": [
+    {
+     "text": "I hear the music from the ice cream van.",
+     "translation": "Я чую музику фургона продавця морозива."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-5",
+   "term": "lorry",
+   "translations": [
+    "вантажівка"
+   ],
+   "examples": [
+    {
+     "text": "I'm a lorry driver.",
+     "translation": "Я водій вантажівки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-6",
+   "term": "bus stop",
+   "translations": [
+    "зупинка автобуса"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-7",
+   "term": "timetable",
+   "translations": [
+    "розклад (руху)"
+   ],
+   "examples": [
+    {
+     "text": "There is no timetable.",
+     "translation": "Розкладу немає."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-8",
+   "term": "fare",
+   "translations": [
+    "вартість проїзду"
+   ],
+   "examples": [
+    {
+     "text": "What's the bus fare?",
+     "translation": "Скільки коштує проїзд в автобусі?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-9",
+   "term": "driver",
+   "translations": [
+    "водій"
+   ],
+   "examples": [
+    {
+     "text": "Where's my driver?",
+     "translation": "Де мій водій?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-10",
+   "term": "traffic",
+   "translations": [
+    "рух (транспорту)"
+   ],
+   "examples": [
+    {
+     "text": "Go play in traffic.",
+     "translation": "Убий себе об стіну."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-11",
+   "term": "traffic jam",
+   "translations": [
+    "затор"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-12",
+   "term": "traffic lights",
+   "translations": [
+    "світлофор"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-13",
+   "term": "petrol",
+   "translations": [
+    "бензин"
+   ],
+   "examples": [
+    {
+     "text": "Petrol is cheap now.",
+     "translation": "Бензин зараз дешевий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-14",
+   "term": "parking",
+   "translations": [
+    "паркування"
+   ],
+   "examples": [
+    {
+     "text": "Parking prohibited!",
+     "translation": "Стоянка заборонена!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-15",
+   "term": "get on",
+   "translations": [
+    "сідати (в транспорт)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-16",
+   "term": "get off",
+   "translations": [
+    "виходити (з транспорту)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-17",
+   "term": "one-way",
+   "translations": [
+    "в один бік"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-18",
+   "term": "return ticket",
+   "translations": [
+    "квиток туди й назад"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-19",
+   "term": "helmet",
+   "translations": [
+    "шолом"
+   ],
+   "examples": [
+    {
+     "text": "Give me the helmet.",
+     "translation": "Дай мені шолом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-transport-en-uk-20",
+   "term": "crossing",
+   "translations": [
+    "пішохідний перехід"
+   ],
+   "examples": [
+    {
+     "text": "I saw him crossing the road.",
+     "translation": "Я бачив, як він переходив вулицю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

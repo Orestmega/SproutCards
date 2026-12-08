@@ -1,0 +1,314 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-housework-en-uk",
+  "name": "A2 · Housework",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Keeping a home clean and tidy.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-housework-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-housework-en-uk-1",
+   "term": "tidy",
+   "translations": [
+    "прибирати",
+    "охайний"
+   ],
+   "examples": [
+    {
+     "text": "Tidy up your room.",
+     "translation": "Приберися в кімнаті."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-2",
+   "term": "sweep",
+   "translations": [
+    "підмітати"
+   ],
+   "examples": [
+    {
+     "text": "I made him sweep the floor.",
+     "translation": "Я примусив його підмести підлогу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-3",
+   "term": "mop",
+   "translations": [
+    "мити підлогу",
+    "швабра"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-4",
+   "term": "dust",
+   "translations": [
+    "витирати пил",
+    "пил"
+   ],
+   "examples": [
+    {
+     "text": "There's dust on the table.",
+     "translation": "На столі лежить пил."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-5",
+   "term": "vacuum",
+   "translations": [
+    "пилососити"
+   ],
+   "examples": [
+    {
+     "text": "Cats hate vacuum cleaners.",
+     "translation": "Коти ненавидять пилососи."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-6",
+   "term": "vacuum cleaner",
+   "translations": [
+    "пилосос"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-7",
+   "term": "iron",
+   "translations": [
+    "прасувати",
+    "праска"
+   ],
+   "examples": [
+    {
+     "text": "The iron exploded.",
+     "translation": "Праска вибухнула."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-8",
+   "term": "laundry",
+   "translations": [
+    "прання",
+    "білизна"
+   ],
+   "examples": [
+    {
+     "text": "Is my laundry ready?",
+     "translation": "Моє прання готове?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-9",
+   "term": "washing machine",
+   "translations": [
+    "пральна машина"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-10",
+   "term": "hang out",
+   "translations": [
+    "розвішувати (білизну)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-11",
+   "term": "make the bed",
+   "translations": [
+    "застеляти ліжко"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-12",
+   "term": "do the dishes",
+   "translations": [
+    "мити посуд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-13",
+   "term": "take out the rubbish",
+   "translations": [
+    "винести сміття"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-14",
+   "term": "water the plants",
+   "translations": [
+    "поливати рослини"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-15",
+   "term": "broom",
+   "translations": [
+    "мітла"
+   ],
+   "examples": [
+    {
+     "text": "I can't find the broom.",
+     "translation": "Я не можу знайти мітлу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-16",
+   "term": "bucket",
+   "translations": [
+    "відро"
+   ],
+   "examples": [
+    {
+     "text": "This bucket leaks.",
+     "translation": "Це відро тече."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-17",
+   "term": "sponge",
+   "translations": [
+    "губка"
+   ],
+   "examples": [
+    {
+     "text": "A sponge absorbs water.",
+     "translation": "Губка вбирає воду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-18",
+   "term": "mess",
+   "translations": [
+    "безлад"
+   ],
+   "examples": [
+    {
+     "text": "My room is a mess.",
+     "translation": "Моя кімната - свинарик."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-19",
+   "term": "messy",
+   "translations": [
+    "неохайний"
+   ],
+   "examples": [
+    {
+     "text": "Do you have a messy desk at work?",
+     "translation": "У тебе на роботі безлад на столі?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-20",
+   "term": "fold",
+   "translations": [
+    "складати"
+   ],
+   "examples": [
+    {
+     "text": "Fold the paper in the middle.",
+     "translation": "Склади папір навпіл."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-21",
+   "term": "polish",
+   "translations": [
+    "натирати",
+    "полірувати"
+   ],
+   "examples": [
+    {
+     "text": "Nail polish remover stinks a lot.",
+     "translation": "Засіб для зняття лаку дуже смердить."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-housework-en-uk-22",
+   "term": "repair",
+   "translations": [
+    "ремонтувати",
+    "лагодити"
+   ],
+   "examples": [
+    {
+     "text": "Can you repair it?",
+     "translation": "Ти можеш це відремонтувати ?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

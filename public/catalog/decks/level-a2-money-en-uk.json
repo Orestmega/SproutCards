@@ -1,0 +1,303 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-money-en-uk",
+  "name": "A2 · Money",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Paying, saving and spending.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-money-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-money-en-uk-1",
+   "term": "coin",
+   "translations": [
+    "монета"
+   ],
+   "examples": [
+    {
+     "text": "Here's a gold coin.",
+     "translation": "Ось золота монета."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-2",
+   "term": "note",
+   "translations": [
+    "банкнота"
+   ],
+   "examples": [
+    {
+     "text": "Who wrote this note?",
+     "translation": "Хто написав цю цидулку?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-3",
+   "term": "wallet",
+   "translations": [
+    "гаманець"
+   ],
+   "examples": [
+    {
+     "text": "Who has my wallet?",
+     "translation": "У кого мій гаманець?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-4",
+   "term": "purse",
+   "translations": [
+    "гаманець (жіночий)"
+   ],
+   "examples": [
+    {
+     "text": "Don't lose your purse.",
+     "translation": "Не загуби сумочку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-5",
+   "term": "credit card",
+   "translations": [
+    "кредитна картка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-6",
+   "term": "cash machine",
+   "translations": [
+    "банкомат"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-7",
+   "term": "borrow",
+   "translations": [
+    "позичати (в когось)"
+   ],
+   "examples": [
+    {
+     "text": "May I borrow a pen?",
+     "translation": "Можна мені позичити ручку?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-8",
+   "term": "lend",
+   "translations": [
+    "позичати (комусь)"
+   ],
+   "examples": [
+    {
+     "text": "I'll lend it to you.",
+     "translation": "Я позичу тобі його."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-9",
+   "term": "owe",
+   "translations": [
+    "бути винним (гроші)"
+   ],
+   "examples": [
+    {
+     "text": "I owe you my life.",
+     "translation": "Я завдячую тобі життям."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-10",
+   "term": "cost",
+   "translations": [
+    "коштувати",
+    "вартість"
+   ],
+   "examples": [
+    {
+     "text": "What does it cost?",
+     "translation": "Скільки це коштує?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-11",
+   "term": "pocket money",
+   "translations": [
+    "кишенькові гроші"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-12",
+   "term": "earn",
+   "translations": [
+    "заробляти"
+   ],
+   "examples": [
+    {
+     "text": "I didn't earn this.",
+     "translation": "Я цього не заслуговував."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-13",
+   "term": "rich",
+   "translations": [
+    "багатий"
+   ],
+   "examples": [
+    {
+     "text": "My tailor is rich.",
+     "translation": "Мій кравець багатий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-14",
+   "term": "poor",
+   "translations": [
+    "бідний"
+   ],
+   "examples": [
+    {
+     "text": "He helps the poor.",
+     "translation": "Він допомагає бідним."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-15",
+   "term": "account",
+   "translations": [
+    "рахунок (у банку)"
+   ],
+   "examples": [
+    {
+     "text": "My account is at zero.",
+     "translation": "На моєму рахунку нічого немає."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-16",
+   "term": "pound",
+   "translations": [
+    "фунт"
+   ],
+   "examples": [
+    {
+     "text": "We bought a pound of tea.",
+     "translation": "Ми купили фунт чаю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-17",
+   "term": "dollar",
+   "translations": [
+    "долар"
+   ],
+   "examples": [
+    {
+     "text": "I was fined a dollar.",
+     "translation": "Мене оштрафували на долар."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-18",
+   "term": "euro",
+   "translations": [
+    "євро"
+   ],
+   "examples": [
+    {
+     "text": "A small cup of coffee is two euro.",
+     "translation": "Маленька чашка кави коштує два євро."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-19",
+   "term": "pay back",
+   "translations": [
+    "повертати (борг)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-20",
+   "term": "free of charge",
+   "translations": [
+    "безкоштовно"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-money-en-uk-21",
+   "term": "price tag",
+   "translations": [
+    "цінник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

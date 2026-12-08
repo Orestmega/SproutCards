@@ -1,0 +1,342 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-countryside-en-uk",
+  "name": "A2 · In the countryside",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Fields, farms and villages.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-countryside-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-countryside-en-uk-1",
+   "term": "village",
+   "translations": [
+    "село"
+   ],
+   "examples": [
+    {
+     "text": "I hate this village.",
+     "translation": "Я ненавиджу це село."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-2",
+   "term": "farm",
+   "translations": [
+    "ферма"
+   ],
+   "examples": [
+    {
+     "text": "We live on a farm.",
+     "translation": "Ми живемо на фермі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-3",
+   "term": "field",
+   "translations": [
+    "поле"
+   ],
+   "examples": [
+    {
+     "text": "That's our baseball field.",
+     "translation": "Це наше бейсбольне поле."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-4",
+   "term": "hill",
+   "translations": [
+    "пагорб"
+   ],
+   "examples": [
+    {
+     "text": "We ran down the hill.",
+     "translation": "Ми побігли вниз по схилу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-5",
+   "term": "valley",
+   "translations": [
+    "долина"
+   ],
+   "examples": [
+    {
+     "text": "This valley is very fertile.",
+     "translation": "Ця долина дуже родюча."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-6",
+   "term": "path",
+   "translations": [
+    "стежка"
+   ],
+   "examples": [
+    {
+     "text": "I'll take this path.",
+     "translation": "Я піду цим шляхом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-7",
+   "term": "fence",
+   "translations": [
+    "паркан"
+   ],
+   "examples": [
+    {
+     "text": "I fixed the fence.",
+     "translation": "Я поремонтував паркан."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-8",
+   "term": "gate",
+   "translations": [
+    "хвіртка",
+    "ворота"
+   ],
+   "examples": [
+    {
+     "text": "I opened the gate.",
+     "translation": "Я відчинив ворота."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-9",
+   "term": "barn",
+   "translations": [
+    "сарай",
+    "комора"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-10",
+   "term": "pond",
+   "translations": [
+    "ставок"
+   ],
+   "examples": [
+    {
+     "text": "This pond is shallow.",
+     "translation": "Цей ставок мілкий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-11",
+   "term": "stream",
+   "translations": [
+    "струмок"
+   ],
+   "examples": [
+    {
+     "text": "Drink water from a stream.",
+     "translation": "Пийте воду зі струмка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-12",
+   "term": "wood",
+   "translations": [
+    "ліс",
+    "гай"
+   ],
+   "examples": [
+    {
+     "text": "Wood burns easily.",
+     "translation": "Дерево легко горить."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-13",
+   "term": "bush",
+   "translations": [
+    "кущ"
+   ],
+   "examples": [
+    {
+     "text": "Bush tells the truth.",
+     "translation": "Буш каже правду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-14",
+   "term": "leaf",
+   "translations": [
+    "листок"
+   ],
+   "examples": [
+    {
+     "text": "She trembled like a leaf.",
+     "translation": "Вона тремтіла, як осиновий лист."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-15",
+   "term": "branch",
+   "translations": [
+    "гілка"
+   ],
+   "examples": [
+    {
+     "text": "Don't break off the branch.",
+     "translation": "Не відламуй гілку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-16",
+   "term": "mud",
+   "translations": [
+    "бруд",
+    "багнюка"
+   ],
+   "examples": [
+    {
+     "text": "I fell into the mud.",
+     "translation": "Я впав у багно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-17",
+   "term": "picnic",
+   "translations": [
+    "пікнік"
+   ],
+   "examples": [
+    {
+     "text": "I want to go on a picnic.",
+     "translation": "Я хочу піти на пікнік."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-18",
+   "term": "tent",
+   "translations": [
+    "намет"
+   ],
+   "examples": [
+    {
+     "text": "We slept in a tent.",
+     "translation": "Ми спали у палатці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-19",
+   "term": "sunrise",
+   "translations": [
+    "схід сонця"
+   ],
+   "examples": [
+    {
+     "text": "I saw the sunrise.",
+     "translation": "Я бачив схід сонця."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-20",
+   "term": "sunset",
+   "translations": [
+    "захід сонця"
+   ],
+   "examples": [
+    {
+     "text": "What time is sunset?",
+     "translation": "О котрій заходить сонце?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-21",
+   "term": "fresh air",
+   "translations": [
+    "свіже повітря"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-countryside-en-uk-22",
+   "term": "peaceful",
+   "translations": [
+    "спокійний",
+    "мирний"
+   ],
+   "examples": [
+    {
+     "text": "We don't want a peaceful solution.",
+     "translation": "Ми не хочемо мирного вирішення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

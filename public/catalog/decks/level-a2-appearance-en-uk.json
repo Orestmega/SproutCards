@@ -1,0 +1,314 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-appearance-en-uk",
+  "name": "A2 · Describing people",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "How someone looks.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-appearance-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-appearance-en-uk-1",
+   "term": "tall",
+   "translations": [
+    "високий"
+   ],
+   "examples": [
+    {
+     "text": "I'm as tall as you.",
+     "translation": "Ми з тобою однакові на зріст."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-2",
+   "term": "short",
+   "translations": [
+    "низький",
+    "короткий"
+   ],
+   "examples": [
+    {
+     "text": "This is too short.",
+     "translation": "Це закоротке."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-3",
+   "term": "slim",
+   "translations": [
+    "стрункий"
+   ],
+   "examples": [
+    {
+     "text": "This child is slim.",
+     "translation": "Ця дитина струнка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-4",
+   "term": "fat",
+   "translations": [
+    "товстий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-5",
+   "term": "thin",
+   "translations": [
+    "худий"
+   ],
+   "examples": [
+    {
+     "text": "I used to be thin.",
+     "translation": "Я колись був худий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-6",
+   "term": "curly",
+   "translations": [
+    "кучерявий"
+   ],
+   "examples": [
+    {
+     "text": "He has curly hair.",
+     "translation": "В нього кучеряве волосся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-7",
+   "term": "straight",
+   "translations": [
+    "прямий"
+   ],
+   "examples": [
+    {
+     "text": "Go straight ahead.",
+     "translation": "Ідіть прямо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-8",
+   "term": "blond",
+   "translations": [
+    "білявий"
+   ],
+   "examples": [
+    {
+     "text": "He has blond hair.",
+     "translation": "Він блондин."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-9",
+   "term": "dark-haired",
+   "translations": [
+    "темноволосий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-10",
+   "term": "bald",
+   "translations": [
+    "лисий"
+   ],
+   "examples": [
+    {
+     "text": "I like being bald.",
+     "translation": "Мені подобається бути голомозим."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-11",
+   "term": "beard",
+   "translations": [
+    "борода"
+   ],
+   "examples": [
+    {
+     "text": "I like your beard.",
+     "translation": "Мені подобається твоя борода."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-12",
+   "term": "moustache",
+   "translations": [
+    "вуса"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-13",
+   "term": "glasses",
+   "translations": [
+    "окуляри"
+   ],
+   "examples": [
+    {
+     "text": "Get me my glasses.",
+     "translation": "Принеси мені мої окуляри."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-14",
+   "term": "freckles",
+   "translations": [
+    "веснянки"
+   ],
+   "examples": [
+    {
+     "text": "I don't have freckles.",
+     "translation": "У мене немає веснянок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-15",
+   "term": "handsome",
+   "translations": [
+    "вродливий (про чоловіка)"
+   ],
+   "examples": [
+    {
+     "text": "You were handsome.",
+     "translation": "Ти був гарний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-16",
+   "term": "good-looking",
+   "translations": [
+    "гарний",
+    "привабливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-17",
+   "term": "ugly",
+   "translations": [
+    "негарний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-18",
+   "term": "elderly",
+   "translations": [
+    "літній"
+   ],
+   "examples": [
+    {
+     "text": "I met an elderly woman.",
+     "translation": "Я зустрів одну літню жінку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-19",
+   "term": "teenager",
+   "translations": [
+    "підліток"
+   ],
+   "examples": [
+    {
+     "text": "I'm not a teenager.",
+     "translation": "Я не підліток."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-20",
+   "term": "middle-aged",
+   "translations": [
+    "середнього віку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-21",
+   "term": "look like",
+   "translations": [
+    "бути схожим на"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-appearance-en-uk-22",
+   "term": "appearance",
+   "translations": [
+    "зовнішність"
+   ],
+   "examples": [
+    {
+     "text": "Appearance is deceptive.",
+     "translation": "Зовнішність оманлива."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

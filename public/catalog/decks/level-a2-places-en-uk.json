@@ -1,0 +1,311 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-places-en-uk",
+  "name": "A2 · Places in town",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Where to go and what is there.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-places-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-places-en-uk-1",
+   "term": "post office",
+   "translations": [
+    "пошта"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-2",
+   "term": "bookshop",
+   "translations": [
+    "книгарня"
+   ],
+   "examples": [
+    {
+     "text": "This is a bookshop.",
+     "translation": "Це книжковий магазин."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-3",
+   "term": "swimming pool",
+   "translations": [
+    "басейн"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-4",
+   "term": "stadium",
+   "translations": [
+    "стадіон"
+   ],
+   "examples": [
+    {
+     "text": "She's in the stadium.",
+     "translation": "Вона на стадіоні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-5",
+   "term": "gallery",
+   "translations": [
+    "галерея"
+   ],
+   "examples": [
+    {
+     "text": "May I visit an art gallery?",
+     "translation": "Можна мені відвідати картинну галерею?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-6",
+   "term": "zoo",
+   "translations": [
+    "зоопарк"
+   ],
+   "examples": [
+    {
+     "text": "I went to the zoo.",
+     "translation": "Я пішов у зоопарк."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-7",
+   "term": "castle",
+   "translations": [
+    "замок"
+   ],
+   "examples": [
+    {
+     "text": "Destroy the castle.",
+     "translation": "Зруйнуйте замок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-8",
+   "term": "tower",
+   "translations": [
+    "вежа"
+   ],
+   "examples": [
+    {
+     "text": "How high is that tower?",
+     "translation": "Якої висоти ця вежа?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-9",
+   "term": "town hall",
+   "translations": [
+    "ратуша",
+    "мерія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-10",
+   "term": "factory",
+   "translations": [
+    "фабрика",
+    "завод"
+   ],
+   "examples": [
+    {
+     "text": "I work in a factory.",
+     "translation": "Я працюю на фабриці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-11",
+   "term": "petrol station",
+   "translations": [
+    "автозаправка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-12",
+   "term": "car park",
+   "translations": [
+    "парковка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-13",
+   "term": "playground",
+   "translations": [
+    "дитячий майданчик"
+   ],
+   "examples": [
+    {
+     "text": "The playground was filled with giggling kindergartners.",
+     "translation": "Дитячий майданчик був заповнений дошкільнятами, що весело гиготали."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-14",
+   "term": "café",
+   "translations": [
+    "кафе"
+   ],
+   "examples": [
+    {
+     "text": "She met her in the café.",
+     "translation": "Вона познайомилася з нею у кафе."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-15",
+   "term": "hairdresser",
+   "translations": [
+    "перукарня",
+    "перукар"
+   ],
+   "examples": [
+    {
+     "text": "I visited the hairdresser.",
+     "translation": "Я була в перукарні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-16",
+   "term": "dry cleaner's",
+   "translations": [
+    "хімчистка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-17",
+   "term": "fountain",
+   "translations": [
+    "фонтан"
+   ],
+   "examples": [
+    {
+     "text": "I bought a new fountain pen.",
+     "translation": "Я купив нову перову ручку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-18",
+   "term": "monument",
+   "translations": [
+    "пам'ятник"
+   ],
+   "examples": [
+    {
+     "text": "They're going to knock down that monument.",
+     "translation": "Вони збираються знести пам'ятник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-19",
+   "term": "harbour",
+   "translations": [
+    "гавань"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-20",
+   "term": "suburb",
+   "translations": [
+    "передмістя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-21",
+   "term": "neighbourhood",
+   "translations": [
+    "район",
+    "околиця"
+   ],
+   "examples": [
+    {
+     "text": "Do you know this neighbourhood?",
+     "translation": "Ти знаєш цей район?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-places-en-uk-22",
+   "term": "downtown",
+   "translations": [
+    "центр міста"
+   ],
+   "examples": [
+    {
+     "text": "I walked downtown.",
+     "translation": "Я пішов пішки до центру міста."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

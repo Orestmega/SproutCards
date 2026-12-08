@@ -34,6 +34,11 @@ interface FetchOptions {
 }
 
 /** Serves the real generated catalog files, with optional failures. */
+/** How many decks the real catalog in public/catalog has. */
+const CATALOG_SIZE: number = JSON.parse(
+  readFileSync(join(process.cwd(), 'public', 'catalog', 'index.json'), 'utf8'),
+).decks.length;
+
 function stubCatalog(options: FetchOptions = {}) {
   const requested: string[] = [];
   vi.stubGlobal('fetch', async (input: string | URL) => {
@@ -59,12 +64,43 @@ describe('catalog list', () => {
     open('/catalog');
     expect(await screen.findByText('Frequent English words, part 1')).toBeInTheDocument();
     expect(screen.getByText('Travel (English)')).toBeInTheDocument();
-    expect(screen.getAllByText('Translations not checked')).toHaveLength(14);
+    // the first page of the catalog (all of it is unchecked AI translation)
+    expect(screen.getAllByText('Translations not checked')).toHaveLength(
+      Math.min(24, CATALOG_SIZE),
+    );
     expect(screen.getAllByText(/100 cards/).length).toBeGreaterThanOrEqual(3);
     expect(screen.getAllByRole('link', { name: 'Authors of the sentences' })[0]).toHaveAttribute(
       'href',
       expect.stringContaining('/catalog/attribution/freq-en-uk-1.tsv'),
     );
+  });
+
+  it('filters by level, searches, and shows a long list a page at a time', async () => {
+    const user = userEvent.setup();
+    stubCatalog();
+    open('/catalog');
+    await screen.findByText('Frequent English words, part 1');
+    const names = () => [...document.querySelectorAll('.deck-card__name')].map((n) => n.textContent);
+
+    await user.click(screen.getByRole('button', { name: 'A2' }));
+    expect(names().length).toBeGreaterThan(0);
+    expect(names().every((name) => name?.startsWith('A2 · '))).toBe(true);
+
+    await user.click(screen.getByRole('button', { name: 'Starter' }));
+    expect(names()).toContain('Travel (English)');
+    expect(names().some((name) => name?.startsWith('A2 · '))).toBe(false);
+
+    await user.click(screen.getByRole('button', { name: 'All' }));
+    await user.type(screen.getByRole('searchbox', { name: 'Search the catalog' }), 'cooking');
+    expect(names()).toEqual(['A2 · Cooking']);
+    await user.clear(screen.getByRole('searchbox', { name: 'Search the catalog' }));
+
+    // the whole catalog: a first page, then "Show more"
+    expect(names()).toHaveLength(Math.min(24, CATALOG_SIZE));
+    if (CATALOG_SIZE > 24) {
+      await user.click(screen.getByRole('button', { name: 'Show more' }));
+      expect(names()).toHaveLength(Math.min(48, CATALOG_SIZE));
+    }
   });
 
   it('explains a network failure and recovers on retry', async () => {
@@ -230,7 +266,7 @@ describe('sources and licenses', () => {
     expect(await screen.findByText(/Tatoeba export used: /)).toBeInTheDocument();
     expect(
       await screen.findAllByRole('link', { name: /List of sentences and authors/ }),
-    ).toHaveLength(14);
+    ).toHaveLength(CATALOG_SIZE);
     expect(screen.getByText(/written by an AI assistant/)).toBeInTheDocument();
     expect(screen.getByText('This is a non-commercial personal project.')).toBeInTheDocument();
   });

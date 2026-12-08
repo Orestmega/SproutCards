@@ -1,0 +1,337 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-cooking-en-uk",
+  "name": "A2 · Cooking",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Ways to cook and what you need.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-cooking-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-cooking-en-uk-1",
+   "term": "boil",
+   "translations": [
+    "варити",
+    "кип'ятити"
+   ],
+   "examples": [
+    {
+     "text": "The water began to boil.",
+     "translation": "Вода почала кипіти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-2",
+   "term": "fry",
+   "translations": [
+    "смажити"
+   ],
+   "examples": [
+    {
+     "text": "Fry an egg for me.",
+     "translation": "Підсмаж мені яйце."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-3",
+   "term": "bake",
+   "translations": [
+    "пекти"
+   ],
+   "examples": [
+    {
+     "text": "They bake a delicious pizza.",
+     "translation": "Вони пекуть смачну піцу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-4",
+   "term": "roast",
+   "translations": [
+    "запікати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-5",
+   "term": "grill",
+   "translations": [
+    "готувати на грилі"
+   ],
+   "examples": [
+    {
+     "text": "We need to buy a grill.",
+     "translation": "Нам треба купити гриль."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-6",
+   "term": "chop",
+   "translations": [
+    "нарізати",
+    "рубати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-7",
+   "term": "slice",
+   "translations": [
+    "нарізати скибками",
+    "скибка"
+   ],
+   "examples": [
+    {
+     "text": "Slice the cucumbers.",
+     "translation": "Наріж огірки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-8",
+   "term": "peel",
+   "translations": [
+    "чистити (від шкірки)"
+   ],
+   "examples": [
+    {
+     "text": "I can peel an apple.",
+     "translation": "Я вмію чистити яблуко."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-9",
+   "term": "mix",
+   "translations": [
+    "змішувати"
+   ],
+   "examples": [
+    {
+     "text": "Oil and water do not mix.",
+     "translation": "Масло та вода не змішуються."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-10",
+   "term": "stir",
+   "translations": [
+    "помішувати"
+   ],
+   "examples": [
+    {
+     "text": "Sometimes I feel the need to stir the pot, you know.",
+     "translation": "Розумієш, іноді я відчуваю потребу підлити масла у вогонь."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-11",
+   "term": "pour",
+   "translations": [
+    "наливати",
+    "лити"
+   ],
+   "examples": [
+    {
+     "text": "Pour me a glass of wine.",
+     "translation": "Налийте мені келих вина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-12",
+   "term": "taste",
+   "translations": [
+    "куштувати",
+    "смак"
+   ],
+   "examples": [
+    {
+     "text": "You have no taste.",
+     "translation": "У тебе немає смаку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-13",
+   "term": "recipe",
+   "translations": [
+    "рецепт"
+   ],
+   "examples": [
+    {
+     "text": "It's an old recipe.",
+     "translation": "Це старий рецепт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-14",
+   "term": "ingredient",
+   "translations": [
+    "інгредієнт"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-15",
+   "term": "pan",
+   "translations": [
+    "сковорідка"
+   ],
+   "examples": [
+    {
+     "text": "Where's the frying pan?",
+     "translation": "Де сковорідка?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-16",
+   "term": "pot",
+   "translations": [
+    "каструля"
+   ],
+   "examples": [
+    {
+     "text": "I cook soup in a big pot.",
+     "translation": "Я готую суп у великій кастрюлі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-17",
+   "term": "bowl",
+   "translations": [
+    "миска"
+   ],
+   "examples": [
+    {
+     "text": "Do you have a deep bowl for soup?",
+     "translation": "У вас є глибока таріль для супу?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-18",
+   "term": "flour",
+   "translations": [
+    "борошно"
+   ],
+   "examples": [
+    {
+     "text": "We need more flour.",
+     "translation": "Нам потрібно більше борошна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-19",
+   "term": "oil",
+   "translations": [
+    "олія"
+   ],
+   "examples": [
+    {
+     "text": "We've run short of oil.",
+     "translation": "У нас закінчилася олія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-20",
+   "term": "garlic",
+   "translations": [
+    "часник"
+   ],
+   "examples": [
+    {
+     "text": "I hate the smell of garlic.",
+     "translation": "Я ненавиджу запах часника."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-21",
+   "term": "onion",
+   "translations": [
+    "цибуля"
+   ],
+   "examples": [
+    {
+     "text": "I'm eating an onion.",
+     "translation": "Я їм цибулю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-cooking-en-uk-22",
+   "term": "raw",
+   "translations": [
+    "сирий"
+   ],
+   "examples": [
+    {
+     "text": "They eat raw meat.",
+     "translation": "Вони їдять сире м'ясо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

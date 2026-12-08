@@ -1,0 +1,328 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-routine-en-uk",
+  "name": "A2 · Daily routine",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "From waking up to going to bed.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-routine-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-routine-en-uk-1",
+   "term": "wake up",
+   "translations": [
+    "прокидатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-2",
+   "term": "get up",
+   "translations": [
+    "вставати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-3",
+   "term": "get dressed",
+   "translations": [
+    "одягатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-4",
+   "term": "brush",
+   "translations": [
+    "чистити (щіткою)"
+   ],
+   "examples": [
+    {
+     "text": "Go brush your hair.",
+     "translation": "Йди зачішися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-5",
+   "term": "wash",
+   "translations": [
+    "мити",
+    "митися"
+   ],
+   "examples": [
+    {
+     "text": "I wash the blouse.",
+     "translation": "Я перу блузку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-6",
+   "term": "shave",
+   "translations": [
+    "голитися"
+   ],
+   "examples": [
+    {
+     "text": "You need to shave.",
+     "translation": "Ти мусиш поголитися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-7",
+   "term": "comb",
+   "translations": [
+    "розчісувати"
+   ],
+   "examples": [
+    {
+     "text": "I have to comb my hair.",
+     "translation": "Я мушу зачісатися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-8",
+   "term": "alarm",
+   "translations": [
+    "будильник"
+   ],
+   "examples": [
+    {
+     "text": "I heard the alarm.",
+     "translation": "Я почув сигналізацію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-9",
+   "term": "routine",
+   "translations": [
+    "розпорядок",
+    "звичка"
+   ],
+   "examples": [
+    {
+     "text": "It's a routine procedure.",
+     "translation": "Це рутинна процедура."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-10",
+   "term": "commute",
+   "translations": [
+    "дорога на роботу"
+   ],
+   "examples": [
+    {
+     "text": "The new highway shaves almost an hour off my commute time.",
+     "translation": "Нова магістраль майже на годину зменшує час, який я витрачаю на транспорт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-11",
+   "term": "nap",
+   "translations": [
+    "короткий сон",
+    "подрімати"
+   ],
+   "examples": [
+    {
+     "text": "I want to take a nap.",
+     "translation": "Я хочу подрімати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-12",
+   "term": "snack",
+   "translations": [
+    "перекус"
+   ],
+   "examples": [
+    {
+     "text": "What's your favorite snack?",
+     "translation": "Яка твоя улюблена закуска?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-13",
+   "term": "chores",
+   "translations": [
+    "хатні справи"
+   ],
+   "examples": [
+    {
+     "text": "More and more married couples share household chores.",
+     "translation": "Все більше і більше подружжів розподіляють виконання хатньої роботи."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-14",
+   "term": "usually",
+   "translations": [
+    "зазвичай"
+   ],
+   "examples": [
+    {
+     "text": "I'm usually right.",
+     "translation": "Я, як правило, маю рацію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-15",
+   "term": "daily",
+   "translations": [
+    "щоденний",
+    "щодня"
+   ],
+   "examples": [
+    {
+     "text": "He plays tennis daily.",
+     "translation": "Він грає в теніс кожного дня."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-16",
+   "term": "weekend",
+   "translations": [
+    "вихідні"
+   ],
+   "examples": [
+    {
+     "text": "Have a nice weekend.",
+     "translation": "Приємних вихідних."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-17",
+   "term": "bedtime",
+   "translations": [
+    "час спати"
+   ],
+   "examples": [
+    {
+     "text": "It's your bedtime.",
+     "translation": "Тобі вже час до ліжка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-18",
+   "term": "hurry",
+   "translations": [
+    "поспішати"
+   ],
+   "examples": [
+    {
+     "text": "She made me hurry.",
+     "translation": "Вона примусила мене поспішити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-19",
+   "term": "relax",
+   "translations": [
+    "відпочивати",
+    "розслаблятися"
+   ],
+   "examples": [
+    {
+     "text": "You need to relax.",
+     "translation": "Тобі потрібно розслабитися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-20",
+   "term": "schedule",
+   "translations": [
+    "розклад"
+   ],
+   "examples": [
+    {
+     "text": "My schedule is insane.",
+     "translation": "У мене божевільник графік."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-21",
+   "term": "get home",
+   "translations": [
+    "повертатися додому"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-routine-en-uk-22",
+   "term": "go out",
+   "translations": [
+    "виходити (з дому)",
+    "гуляти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

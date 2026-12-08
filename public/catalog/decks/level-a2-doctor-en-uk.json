@@ -1,0 +1,311 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-doctor-en-uk",
+  "name": "A2 · At the doctor's",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Describing how you feel.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-doctor-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-doctor-en-uk-1",
+   "term": "appointment",
+   "translations": [
+    "запис (до лікаря)",
+    "зустріч"
+   ],
+   "examples": [
+    {
+     "text": "Make an appointment.",
+     "translation": "Признач зустріч."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-2",
+   "term": "symptom",
+   "translations": [
+    "симптом"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-3",
+   "term": "headache",
+   "translations": [
+    "головний біль"
+   ],
+   "examples": [
+    {
+     "text": "He has a headache.",
+     "translation": "У нього болить голова."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-4",
+   "term": "toothache",
+   "translations": [
+    "зубний біль"
+   ],
+   "examples": [
+    {
+     "text": "I have a toothache.",
+     "translation": "У мене болять зуби."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-5",
+   "term": "sore throat",
+   "translations": [
+    "біль у горлі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-6",
+   "term": "temperature",
+   "translations": [
+    "температура"
+   ],
+   "examples": [
+    {
+     "text": "I have a temperature.",
+     "translation": "У мене висока температура."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-7",
+   "term": "flu",
+   "translations": [
+    "грип"
+   ],
+   "examples": [
+    {
+     "text": "You're ill with flu.",
+     "translation": "У тебе грип."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-8",
+   "term": "injury",
+   "translations": [
+    "травма"
+   ],
+   "examples": [
+    {
+     "text": "He escaped injury, happily.",
+     "translation": "На щастя, він уникнув травми."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-9",
+   "term": "bandage",
+   "translations": [
+    "бинт",
+    "пов'язка"
+   ],
+   "examples": [
+    {
+     "text": "Remove the bandage.",
+     "translation": "Зніміть пов'язку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-10",
+   "term": "pill",
+   "translations": [
+    "пігулка"
+   ],
+   "examples": [
+    {
+     "text": "I swallowed the pill.",
+     "translation": "Я проковтнув таблетку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-11",
+   "term": "prescription",
+   "translations": [
+    "рецепт (від лікаря)"
+   ],
+   "examples": [
+    {
+     "text": "I'll give you a prescription.",
+     "translation": "Я випишу тобі рецепт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-12",
+   "term": "dentist",
+   "translations": [
+    "стоматолог"
+   ],
+   "examples": [
+    {
+     "text": "Maria is a dentist.",
+     "translation": "Марія - стоматолог."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-13",
+   "term": "ambulance",
+   "translations": [
+    "швидка допомога"
+   ],
+   "examples": [
+    {
+     "text": "Please send an ambulance.",
+     "translation": "Будь ласка, пришліть швидку допомогу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-14",
+   "term": "allergy",
+   "translations": [
+    "алергія"
+   ],
+   "examples": [
+    {
+     "text": "This squirrel has a nut allergy.",
+     "translation": "У цієї білки алергія на горіхи."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-15",
+   "term": "check-up",
+   "translations": [
+    "медогляд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-16",
+   "term": "feel sick",
+   "translations": [
+    "почуватися погано",
+    "нудити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-17",
+   "term": "dizzy",
+   "translations": [
+    "запаморочений"
+   ],
+   "examples": [
+    {
+     "text": "I'm feeling dizzy.",
+     "translation": "У мене паморочиться в голові."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-18",
+   "term": "recover",
+   "translations": [
+    "одужувати"
+   ],
+   "examples": [
+    {
+     "text": "I hope you'll recover quickly.",
+     "translation": "Сподіваюся, ти швидко одужаєш."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-19",
+   "term": "painful",
+   "translations": [
+    "болісний"
+   ],
+   "examples": [
+    {
+     "text": "That looks painful.",
+     "translation": "Це на вигляд боляче."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-20",
+   "term": "cut",
+   "translations": [
+    "поріз",
+    "порізати"
+   ],
+   "examples": [
+    {
+     "text": "Who cut your hair?",
+     "translation": "Хто підстриг твоє волосся?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-doctor-en-uk-21",
+   "term": "plaster",
+   "translations": [
+    "пластир"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

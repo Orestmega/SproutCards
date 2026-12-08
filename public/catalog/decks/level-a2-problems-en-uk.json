@@ -1,0 +1,311 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-problems-en-uk",
+  "name": "A2 · Problems and emergencies",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "When something goes wrong.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-problems-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-problems-en-uk-1",
+   "term": "accident",
+   "translations": [
+    "аварія",
+    "нещасний випадок"
+   ],
+   "examples": [
+    {
+     "text": "It was an accident.",
+     "translation": "Це була випадковість."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-2",
+   "term": "emergency",
+   "translations": [
+    "надзвичайна ситуація"
+   ],
+   "examples": [
+    {
+     "text": "It's an emergency.",
+     "translation": "Це надзвичайна ситуація."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-3",
+   "term": "thief",
+   "translations": [
+    "злодій"
+   ],
+   "examples": [
+    {
+     "text": "I caught the thief.",
+     "translation": "Я упіймав крадія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-4",
+   "term": "steal",
+   "translations": [
+    "красти"
+   ],
+   "examples": [
+    {
+     "text": "I didn't steal it.",
+     "translation": "Я цього не крав."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-5",
+   "term": "broken",
+   "translations": [
+    "зламаний"
+   ],
+   "examples": [
+    {
+     "text": "The pen is broken.",
+     "translation": "Ручка зламалася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-6",
+   "term": "break down",
+   "translations": [
+    "зламатися (про машину)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-7",
+   "term": "danger",
+   "translations": [
+    "небезпека"
+   ],
+   "examples": [
+    {
+     "text": "They're in danger.",
+     "translation": "Вони в небезпеці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-8",
+   "term": "warning",
+   "translations": [
+    "попередження"
+   ],
+   "examples": [
+    {
+     "text": "That was a warning.",
+     "translation": "Це було попередження."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-9",
+   "term": "rescue",
+   "translations": [
+    "рятувати",
+    "порятунок"
+   ],
+   "examples": [
+    {
+     "text": "They'll rescue us.",
+     "translation": "Вони нас врятують."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-10",
+   "term": "escape",
+   "translations": [
+    "втекти"
+   ],
+   "examples": [
+    {
+     "text": "They can't escape.",
+     "translation": "Вони не можуть втекти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-11",
+   "term": "lose your way",
+   "translations": [
+    "заблукати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-12",
+   "term": "flat tyre",
+   "translations": [
+    "спущене колесо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-13",
+   "term": "power cut",
+   "translations": [
+    "відключення світла"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-14",
+   "term": "flood",
+   "translations": [
+    "повінь"
+   ],
+   "examples": [
+    {
+     "text": "The house was destroyed by the flood.",
+     "translation": "Будинок було зруйновано повінню."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-15",
+   "term": "smoke",
+   "translations": [
+    "дим"
+   ],
+   "examples": [
+    {
+     "text": "He does not smoke.",
+     "translation": "Він не палить."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-16",
+   "term": "burn",
+   "translations": [
+    "горіти",
+    "опік"
+   ],
+   "examples": [
+    {
+     "text": "I don't burn them.",
+     "translation": "Я їх не спалюю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-17",
+   "term": "shout",
+   "translations": [
+    "кричати"
+   ],
+   "examples": [
+    {
+     "text": "He began to shout.",
+     "translation": "Він закричав."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-18",
+   "term": "fault",
+   "translations": [
+    "провина"
+   ],
+   "examples": [
+    {
+     "text": "It's not my fault.",
+     "translation": "Це не моя провина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-19",
+   "term": "report",
+   "translations": [
+    "повідомляти",
+    "заява"
+   ],
+   "examples": [
+    {
+     "text": "I read your report.",
+     "translation": "Я прочитав твій звіт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-20",
+   "term": "insurance",
+   "translations": [
+    "страховка"
+   ],
+   "examples": [
+    {
+     "text": "I have no insurance.",
+     "translation": "У мене немає ніякої страховки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-problems-en-uk-21",
+   "term": "police station",
+   "translations": [
+    "відділок поліції"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -290,6 +290,17 @@ export const uk: Record<Keys, string> & Record<string, string> = {
   'catalog.addFailed.invalid': 'Файл «{name}» пошкоджено. Нічого не додано.',
   'catalog.addFailed.save': 'Не вдалося зберегти «{name}» на цьому пристрої. Нічого не додано.',
   'catalog.sources': 'Джерела й ліцензії',
+  'catalog.levels': 'Рівень',
+  'catalog.level.all': 'Усі',
+  'catalog.level.basics': 'Базові',
+  'catalog.levelNote':
+    'Рівні A2–C1 визначив ШІ-асистент приблизно (офіційного списку слів CEFR не використано), як і переклади.',
+  'catalog.search': 'Пошук у каталозі',
+  'catalog.more': 'Показати ще',
+  'catalog.count_one': '{count} колода',
+  'catalog.count_few': '{count} колоди',
+  'catalog.count_many': '{count} колод',
+  'catalog.count_other': '{count} колоди',
 
   'sources.title': 'Джерела й ліцензії',
   'sources.intro':
@@ -518,7 +529,6 @@ export const uk: Record<Keys, string> & Record<string, string> = {
   'garden.water.notYet_many': 'Ще {count} відповідей до поливу ({done} із {goal}).',
   'garden.water.notYet_other': 'Ще {count} відповіді до поливу ({done} із {goal}).',
   'garden.water.study': 'Вчити зараз',
-  'garden.water.choose': 'Яку колоду вчити?',
   'garden.collection': 'Колекція квітів',
   'garden.unknown': 'Ще не знайдено',
   'garden.how.common': 'Вивчай більше слів',

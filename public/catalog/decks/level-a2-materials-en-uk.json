@@ -1,0 +1,289 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-materials-en-uk",
+  "name": "A2 · Materials",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "What things are made of.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-materials-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-materials-en-uk-1",
+   "term": "wooden",
+   "translations": [
+    "дерев'яний"
+   ],
+   "examples": [
+    {
+     "text": "We had wooden boats.",
+     "translation": "Ми мали дерев'яні човни."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-2",
+   "term": "metal",
+   "translations": [
+    "метал"
+   ],
+   "examples": [
+    {
+     "text": "Aluminum is a metal.",
+     "translation": "Алюміній — метал."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-3",
+   "term": "plastic",
+   "translations": [
+    "пластик",
+    "пластиковий"
+   ],
+   "examples": [
+    {
+     "text": "This chair is plastic.",
+     "translation": "Цей стілець зроблено з пластику."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-4",
+   "term": "cotton",
+   "translations": [
+    "бавовна"
+   ],
+   "examples": [
+    {
+     "text": "Cotton absorbs water.",
+     "translation": "Бавовна абсорбує воду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-5",
+   "term": "wool",
+   "translations": [
+    "вовна"
+   ],
+   "examples": [
+    {
+     "text": "Wool prices are falling.",
+     "translation": "Ціни на вовну знижуються."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-6",
+   "term": "leather",
+   "translations": [
+    "шкіра (матеріал)"
+   ],
+   "examples": [
+    {
+     "text": "He buys and sells leather goods.",
+     "translation": "Він купує і продає шкіряні товари."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-7",
+   "term": "silk",
+   "translations": [
+    "шовк"
+   ],
+   "examples": [
+    {
+     "text": "Silk is expensive.",
+     "translation": "Шовк дорогий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-8",
+   "term": "gold",
+   "translations": [
+    "золото"
+   ],
+   "examples": [
+    {
+     "text": "Is this pure gold?",
+     "translation": "Це чисте золото?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-9",
+   "term": "silver",
+   "translations": [
+    "срібло"
+   ],
+   "examples": [
+    {
+     "text": "This isn't silver.",
+     "translation": "Це не срібло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-10",
+   "term": "steel",
+   "translations": [
+    "сталь"
+   ],
+   "examples": [
+    {
+     "text": "He has a grip of steel.",
+     "translation": "В нього залізний кулак."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-11",
+   "term": "brick",
+   "translations": [
+    "цегла"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-12",
+   "term": "concrete",
+   "translations": [
+    "бетон"
+   ],
+   "examples": [
+    {
+     "text": "Coventry is a concrete jungle full of chavs!",
+     "translation": "Ковентрі — це бетонні джунглі, в яких повно гопоти!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-13",
+   "term": "cardboard",
+   "translations": [
+    "картон"
+   ],
+   "examples": [
+    {
+     "text": "Cardboard boxes rip easily.",
+     "translation": "Картонні коробки легко рвуться."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-14",
+   "term": "plastic bag",
+   "translations": [
+    "пакет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-15",
+   "term": "made of",
+   "translations": [
+    "зроблений з"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-16",
+   "term": "material",
+   "translations": [
+    "матеріал"
+   ],
+   "examples": [
+    {
+     "text": "Ideas are material.",
+     "translation": "Ідеї матеріальні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-17",
+   "term": "fabric",
+   "translations": [
+    "тканина"
+   ],
+   "examples": [
+    {
+     "text": "It's a beautiful fabric.",
+     "translation": "Це гарна тканина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-18",
+   "term": "sand",
+   "translations": [
+    "пісок"
+   ],
+   "examples": [
+    {
+     "text": "I don't like sand.",
+     "translation": "Я не люблю пісок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-materials-en-uk-19",
+   "term": "rock",
+   "translations": [
+    "скеля",
+    "камінь"
+   ],
+   "examples": [
+    {
+     "text": "I like rock music.",
+     "translation": "Я люблю рок-музику."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

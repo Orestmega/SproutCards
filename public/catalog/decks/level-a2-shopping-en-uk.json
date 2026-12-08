@@ -1,0 +1,311 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-shopping-en-uk",
+  "name": "A2 · Shopping",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "In shops and at the till.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-shopping-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-shopping-en-uk-1",
+   "term": "shop assistant",
+   "translations": [
+    "продавець",
+    "продавчиня"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-2",
+   "term": "customer",
+   "translations": [
+    "покупець",
+    "клієнт"
+   ],
+   "examples": [
+    {
+     "text": "I'm only a customer.",
+     "translation": "Я лише клієнт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-3",
+   "term": "receipt",
+   "translations": [
+    "чек"
+   ],
+   "examples": [
+    {
+     "text": "Here's my receipt.",
+     "translation": "Ось мій чек."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-4",
+   "term": "discount",
+   "translations": [
+    "знижка"
+   ],
+   "examples": [
+    {
+     "text": "I want a discount.",
+     "translation": "Я хочу знижку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-5",
+   "term": "sale",
+   "translations": [
+    "розпродаж"
+   ],
+   "examples": [
+    {
+     "text": "This isn't for sale.",
+     "translation": "Це не на продаж."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-6",
+   "term": "till",
+   "translations": [
+    "каса"
+   ],
+   "examples": [
+    {
+     "text": "Save it till later.",
+     "translation": "Збережи це на потім."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-7",
+   "term": "queue",
+   "translations": [
+    "черга"
+   ],
+   "examples": [
+    {
+     "text": "Stand in the queue.",
+     "translation": "Стань у чергу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-8",
+   "term": "basket",
+   "translations": [
+    "кошик"
+   ],
+   "examples": [
+    {
+     "text": "The basket was empty.",
+     "translation": "Кошик був пустий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-9",
+   "term": "trolley",
+   "translations": [
+    "візок"
+   ],
+   "examples": [
+    {
+     "text": "I'm waiting for the trolley.",
+     "translation": "Я чекаю на трамвай."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-10",
+   "term": "refund",
+   "translations": [
+    "повернення грошей"
+   ],
+   "examples": [
+    {
+     "text": "I asked for a refund.",
+     "translation": "Я попросив, щоб мені повернули гроші."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-11",
+   "term": "try on",
+   "translations": [
+    "приміряти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-12",
+   "term": "fitting room",
+   "translations": [
+    "примірочна"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-13",
+   "term": "brand",
+   "translations": [
+    "бренд",
+    "марка"
+   ],
+   "examples": [
+    {
+     "text": "I love that brand.",
+     "translation": "Обожнюю цю марку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-14",
+   "term": "bargain",
+   "translations": [
+    "вигідна покупка"
+   ],
+   "examples": [
+    {
+     "text": "This watch is a real bargain.",
+     "translation": "Цей годинник - дійсно вдала покупка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-15",
+   "term": "shopping centre",
+   "translations": [
+    "торговий центр"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-16",
+   "term": "supermarket",
+   "translations": [
+    "супермаркет"
+   ],
+   "examples": [
+    {
+     "text": "What a big supermarket!",
+     "translation": "Який величезний супермаркет!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-17",
+   "term": "bakery",
+   "translations": [
+    "пекарня"
+   ],
+   "examples": [
+    {
+     "text": "I work at a bakery.",
+     "translation": "Я працюю у пекарні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-18",
+   "term": "butcher",
+   "translations": [
+    "м'ясник",
+    "м'ясна крамниця"
+   ],
+   "examples": [
+    {
+     "text": "This used to be a butcher shop.",
+     "translation": "Це колись була м'ясна лавка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-19",
+   "term": "open hours",
+   "translations": [
+    "години роботи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-20",
+   "term": "afford",
+   "translations": [
+    "дозволити собі (купити)"
+   ],
+   "examples": [
+    {
+     "text": "I can't afford it.",
+     "translation": "Я не можу собі це дозволити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-shopping-en-uk-21",
+   "term": "spend",
+   "translations": [
+    "витрачати"
+   ],
+   "examples": [
+    {
+     "text": "I want to spend money.",
+     "translation": "Я хочу витрачати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

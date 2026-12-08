@@ -1,4 +1,3 @@
-import { deckName } from '../../core/catalog';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { dayPart } from '../../core/cheer';
@@ -27,7 +26,6 @@ import { Plant } from '../components/Plant';
 import { ProgressBar } from '../components/ProgressBar';
 import { useCue } from '../cues';
 import { useGarden, useWatering } from '../garden';
-import type { Deck } from '../../core/types';
 
 const RAIN_MS = 2600;
 
@@ -44,8 +42,6 @@ export function GardenScreen() {
   /** The plot whose flower is being chosen. */
   const [planting, setPlanting] = useState<number | null>(null);
   const [saveFailed, setSaveFailed] = useState(false);
-  /** The list of decks to study before watering is open. */
-  const [choosing, setChoosing] = useState(false);
 
   useEffect(() => {
     if (!raining) return;
@@ -54,16 +50,13 @@ export function GardenScreen() {
   }, [raining]);
 
   if (!garden) return null;
-  const { plants, decks, answersToday, decorations, earned, found, facts } = garden;
+  const { plants, answersToday, decorations, earned, found, facts } = garden;
   // the look of the garden follows the watering (studying alone does not water it)
   const health = gardenHealth(wateredDay, garden.times.length > 0, now);
   const part = dayPart(new Date(now).getHours());
   const watering = wateringState(answersToday, dailyGoal, wateredDay, now);
   const earnedDecor = decorations.filter((d) => d.earned).map((d) => d.id);
   const shownDecor = shownDecorations(decorations, settings.hiddenDecorations);
-  // the decks that have words to study (a deck without cards has nothing to learn)
-  const withWords = new Set(plants.map((p) => p.deck.id));
-  const studyDecks = decks.filter((d) => withWords.has(d.id));
   // the plots hold earned flowers: each one can grow on one plot, so the garden shows what was earned
   const plots = gardenPlotsOf(settings.gardenPlots, earned);
   const planted = plots.filter((p): p is Reward => p !== null);
@@ -161,16 +154,11 @@ export function GardenScreen() {
               )}
             </div>
             {watering === 'ready' && <Button onClick={onWater}>{t('garden.water.button')}</Button>}
-            {/* one deck: straight to it; more: the user picks which one */}
-            {watering === 'notYet' && studyDecks.length === 1 && studyDecks[0] && (
-              <ButtonLink to={`/decks/${studyDecks[0].id}/learn`} variant="secondary" small>
+            {/* to the Decks tab: there can be many decks, so the choice is made there (with search) */}
+            {watering === 'notYet' && (
+              <ButtonLink to="/decks" variant="secondary" small>
                 {t('garden.water.study')}
               </ButtonLink>
-            )}
-            {watering === 'notYet' && studyDecks.length > 1 && (
-              <Button variant="secondary" small onClick={() => setChoosing(true)}>
-                {t('garden.water.study')}
-              </Button>
             )}
           </div>
         </section>
@@ -264,7 +252,6 @@ export function GardenScreen() {
         <Link to="/stats">{t('garden.toProgress')}</Link>
       </section>
 
-      {choosing && <DeckChoice decks={studyDecks} onClose={() => setChoosing(false)} />}
       {planting !== null && (
         <PlotDialog
           index={planting}
@@ -419,39 +406,6 @@ function PlotDialog({
             {t('garden.plot.plantIt')}
           </Button>
         )}
-      </div>
-    </dialog>
-  );
-}
-
-/** Which deck to study before watering: every deck with words, each one a link to its Learn session. */
-function DeckChoice({ decks, onClose }: { decks: readonly Deck[]; onClose: () => void }) {
-  const { t, language } = useI18n();
-  const ref = useModal();
-  return (
-    <dialog
-      ref={ref}
-      className="dialog deck-choice"
-      aria-labelledby="deck-choice-title"
-      onCancel={(e) => {
-        e.preventDefault();
-        onClose();
-      }}
-    >
-      <h2 id="deck-choice-title">{t('garden.water.choose')}</h2>
-      <ul className="deck-choice__list">
-        {decks.map((deck) => (
-          <li key={deck.id}>
-            <Link className="deck-choice__item" to={`/decks/${deck.id}/learn`}>
-              {deckName(deck, language)}
-            </Link>
-          </li>
-        ))}
-      </ul>
-      <div className="dialog__actions">
-        <Button variant="secondary" onClick={onClose}>
-          {t('common.cancel')}
-        </Button>
       </div>
     </dialog>
   );

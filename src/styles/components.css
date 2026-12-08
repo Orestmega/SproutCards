@@ -651,6 +651,12 @@ a.list-row:hover .chevron,
   color: var(--color-almost);
 }
 
+.catalog-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
 /* the bar of a deck's growth: four stages in a row */
 .growth-bar {
   display: flex;
@@ -2781,43 +2787,6 @@ textarea.input {
     animation: none !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-/* which deck to study before watering: big rounded choices, one per deck */
-.deck-choice {
-  width: min(92vw, 420px);
-}
-
-.deck-choice__list {
-  list-style: none;
-  margin: var(--space-3) 0 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-  max-height: 55vh;
-  overflow-y: auto;
-}
-
-.deck-choice__item {
-  display: flex;
-  align-items: center;
-  min-height: 52px;
-  padding: var(--space-2) var(--space-4);
-  border: 2px solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: var(--color-surface);
-  color: var(--color-text);
-  font-weight: 800;
-  text-decoration: none;
-  transition:
-    border-color var(--motion-fast),
-    background var(--motion-fast);
-}
-
-.deck-choice__item:hover {
-  border-color: var(--color-primary);
-  background: var(--color-primary-soft);
 }
 
 /* ---------- Profile ---------- */

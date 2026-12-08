@@ -1,0 +1,332 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-relationships-en-uk",
+  "name": "A2 · Friends and relationships",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "People close to you.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-relationships-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-relationships-en-uk-1",
+   "term": "boyfriend",
+   "translations": [
+    "хлопець (коханий)"
+   ],
+   "examples": [
+    {
+     "text": "She has a boyfriend.",
+     "translation": "Вона має хлопця."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-2",
+   "term": "girlfriend",
+   "translations": [
+    "дівчина (кохана)"
+   ],
+   "examples": [
+    {
+     "text": "I have a girlfriend.",
+     "translation": "У мене є дівчина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-3",
+   "term": "partner",
+   "translations": [
+    "партнер",
+    "партнерка"
+   ],
+   "examples": [
+    {
+     "text": "I've got a partner.",
+     "translation": "Я маю партнера."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-4",
+   "term": "best friend",
+   "translations": [
+    "найкращий друг",
+    "найкраща подруга"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-5",
+   "term": "classmate",
+   "translations": [
+    "однокласник",
+    "одногрупник"
+   ],
+   "examples": [
+    {
+     "text": "He is my classmate.",
+     "translation": "Він мій однокласник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-6",
+   "term": "relative",
+   "translations": [
+    "родич"
+   ],
+   "examples": [
+    {
+     "text": "A close neighbor is better than a distant relative.",
+     "translation": "Близький сусід кращий за далекого родича."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-7",
+   "term": "stranger",
+   "translations": [
+    "незнайомець"
+   ],
+   "examples": [
+    {
+     "text": "I'm a stranger here.",
+     "translation": "Я тут чужий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-8",
+   "term": "date",
+   "translations": [
+    "побачення"
+   ],
+   "examples": [
+    {
+     "text": "She used to date him.",
+     "translation": "Вона колись із ним зустрічалася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-9",
+   "term": "invite",
+   "translations": [
+    "запрошувати"
+   ],
+   "examples": [
+    {
+     "text": "Did you invite him?",
+     "translation": "Ти запросив його?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-10",
+   "term": "visit",
+   "translations": [
+    "відвідувати",
+    "візит"
+   ],
+   "examples": [
+    {
+     "text": "Who did you visit?",
+     "translation": "Кого ти відвідав?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-11",
+   "term": "meet up",
+   "translations": [
+    "зустрічатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-12",
+   "term": "get on well",
+   "translations": [
+    "ладнати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-13",
+   "term": "argue",
+   "translations": [
+    "сваритися",
+    "сперечатися"
+   ],
+   "examples": [
+    {
+     "text": "Please don't argue.",
+     "translation": "Не сперечайся, будь ласка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-14",
+   "term": "trust",
+   "translations": [
+    "довіряти",
+    "довіра"
+   ],
+   "examples": [
+    {
+     "text": "You can trust him.",
+     "translation": "Ти можеш йому довіряти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-15",
+   "term": "share",
+   "translations": [
+    "ділитися"
+   ],
+   "examples": [
+    {
+     "text": "I share everything.",
+     "translation": "Я ділюсь усім."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-16",
+   "term": "support",
+   "translations": [
+    "підтримувати",
+    "підтримка"
+   ],
+   "examples": [
+    {
+     "text": "We support our team.",
+     "translation": "Ми підтримуємо нашу команду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-17",
+   "term": "fall in love",
+   "translations": [
+    "закохатися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-18",
+   "term": "get married",
+   "translations": [
+    "одружитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-19",
+   "term": "divorced",
+   "translations": [
+    "розлучений"
+   ],
+   "examples": [
+    {
+     "text": "Let's get divorced.",
+     "translation": "Давай розлучимося."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-20",
+   "term": "single",
+   "translations": [
+    "неодружений",
+    "самотній"
+   ],
+   "examples": [
+    {
+     "text": "Aren't you still single?",
+     "translation": "Хіба ти все ще неодружений?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-21",
+   "term": "hug",
+   "translations": [
+    "обіймати",
+    "обійми"
+   ],
+   "examples": [
+    {
+     "text": "Don't I get a hug?",
+     "translation": "А мене обійняти?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-relationships-en-uk-22",
+   "term": "kiss",
+   "translations": [
+    "цілувати",
+    "поцілунок"
+   ],
+   "examples": [
+    {
+     "text": "Can I have a kiss?",
+     "translation": "Можна тебе поцілувати?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

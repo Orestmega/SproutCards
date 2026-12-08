@@ -270,6 +270,15 @@ export const en = {
   'catalog.addFailed.invalid': 'The file for “{name}” is damaged. Nothing was added.',
   'catalog.addFailed.save': 'Could not save “{name}” on this device. Nothing was added.',
   'catalog.sources': 'Sources and licenses',
+  'catalog.levels': 'Level',
+  'catalog.level.all': 'All',
+  'catalog.level.basics': 'Starter',
+  'catalog.levelNote':
+    'Levels A2–C1 are an estimate by an AI assistant (no official CEFR word list is used), like the translations.',
+  'catalog.search': 'Search the catalog',
+  'catalog.more': 'Show more',
+  'catalog.count_one': '{count} deck',
+  'catalog.count_other': '{count} decks',
 
   'sources.title': 'Sources and licenses',
   'sources.intro':
@@ -491,7 +500,6 @@ export const en = {
   'garden.water.notYet_one': '{count} more answer until watering ({done} of {goal}).',
   'garden.water.notYet_other': '{count} more answers until watering ({done} of {goal}).',
   'garden.water.study': 'Study now',
-  'garden.water.choose': 'Which deck to study?',
   'garden.collection': 'Flower collection',
   'garden.unknown': 'Not found yet',
   'garden.how.common': 'Learn more words',

@@ -1,0 +1,303 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-celebrations-en-uk",
+  "name": "A2 · Holidays and celebrations",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Parties, gifts and special days.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-celebrations-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-celebrations-en-uk-1",
+   "term": "celebrate",
+   "translations": [
+    "святкувати"
+   ],
+   "examples": [
+    {
+     "text": "Don't celebrate too soon!",
+     "translation": "Не святкуй завчасно!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-2",
+   "term": "present",
+   "translations": [
+    "подарунок"
+   ],
+   "examples": [
+    {
+     "text": "Is this a present?",
+     "translation": "Це подарунок?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-3",
+   "term": "gift",
+   "translations": [
+    "подарунок"
+   ],
+   "examples": [
+    {
+     "text": "What a lovely gift!",
+     "translation": "Який чудовий подарунок!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-4",
+   "term": "candle",
+   "translations": [
+    "свічка"
+   ],
+   "examples": [
+    {
+     "text": "Please light a candle.",
+     "translation": "Запали свічку, будь ласка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-5",
+   "term": "balloon",
+   "translations": [
+    "повітряна кулька"
+   ],
+   "examples": [
+    {
+     "text": "It's a trial balloon.",
+     "translation": "Це пробна куля."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-6",
+   "term": "invitation",
+   "translations": [
+    "запрошення"
+   ],
+   "examples": [
+    {
+     "text": "I have an invitation.",
+     "translation": "У мене є запрошення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-7",
+   "term": "guest list",
+   "translations": [
+    "список гостей"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-8",
+   "term": "Christmas",
+   "translations": [
+    "Різдво"
+   ],
+   "examples": [
+    {
+     "text": "Christmas is soon.",
+     "translation": "Незабаром Різдво."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-9",
+   "term": "Easter",
+   "translations": [
+    "Великдень"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-10",
+   "term": "New Year",
+   "translations": [
+    "Новий рік"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-11",
+   "term": "anniversary",
+   "translations": [
+    "річниця"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-12",
+   "term": "fireworks",
+   "translations": [
+    "феєрверк"
+   ],
+   "examples": [
+    {
+     "text": "I don't like fireworks.",
+     "translation": "Я не люблю феєрверки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-13",
+   "term": "decorate",
+   "translations": [
+    "прикрашати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-14",
+   "term": "wrap",
+   "translations": [
+    "загортати"
+   ],
+   "examples": [
+    {
+     "text": "Please wrap it up.",
+     "translation": "Будь ласка, заверніть це."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-15",
+   "term": "congratulations",
+   "translations": [
+    "вітаю",
+    "вітання"
+   ],
+   "examples": [
+    {
+     "text": "Congratulations, I guess.",
+     "translation": "Ну, мабуть, вітаю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-16",
+   "term": "toast",
+   "translations": [
+    "тост"
+   ],
+   "examples": [
+    {
+     "text": "I burnt the toast.",
+     "translation": "Я спалив тост."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-17",
+   "term": "festival",
+   "translations": [
+    "фестиваль"
+   ],
+   "examples": [
+    {
+     "text": "Is the festival free?",
+     "translation": "Фестиваль безкоштовний?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-18",
+   "term": "tradition",
+   "translations": [
+    "традиція"
+   ],
+   "examples": [
+    {
+     "text": "It was a tradition.",
+     "translation": "Це було традицією."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-19",
+   "term": "costume",
+   "translations": [
+    "костюм (карнавальний)"
+   ],
+   "examples": [
+    {
+     "text": "I like your costume.",
+     "translation": "Мені подобається ваш костюм."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-20",
+   "term": "surprise party",
+   "translations": [
+    "вечірка-сюрприз"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-celebrations-en-uk-21",
+   "term": "celebration",
+   "translations": [
+    "святкування"
+   ],
+   "examples": [
+    {
+     "text": "This calls for a celebration.",
+     "translation": "Це потрібно відсвяткувати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

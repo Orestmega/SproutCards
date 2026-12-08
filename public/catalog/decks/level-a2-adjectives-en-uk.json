@@ -1,0 +1,349 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-adjectives-en-uk",
+  "name": "A2 · Useful adjectives",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Words to describe things.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-adjectives-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-adjectives-en-uk-1",
+   "term": "boring",
+   "translations": [
+    "нудний"
+   ],
+   "examples": [
+    {
+     "text": "This is so boring.",
+     "translation": "Це дуже нудно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-2",
+   "term": "interesting",
+   "translations": [
+    "цікавий"
+   ],
+   "examples": [
+    {
+     "text": "Was it interesting?",
+     "translation": "Цікаво було?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-3",
+   "term": "easy",
+   "translations": [
+    "легкий",
+    "простий"
+   ],
+   "examples": [
+    {
+     "text": "This will be easy.",
+     "translation": "Це буде легко."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-4",
+   "term": "simple",
+   "translations": [
+    "простий"
+   ],
+   "examples": [
+    {
+     "text": "It is very simple.",
+     "translation": "Це дуже легко."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-5",
+   "term": "dangerous",
+   "translations": [
+    "небезпечний"
+   ],
+   "examples": [
+    {
+     "text": "They're dangerous.",
+     "translation": "Вони небезпечні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-6",
+   "term": "safe",
+   "translations": [
+    "безпечний"
+   ],
+   "examples": [
+    {
+     "text": "The cats are safe.",
+     "translation": "Коти в безпеці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-7",
+   "term": "noisy",
+   "translations": [
+    "галасливий"
+   ],
+   "examples": [
+    {
+     "text": "His music is too noisy.",
+     "translation": "В нього занадто гучна музика."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-8",
+   "term": "empty",
+   "translations": [
+    "порожній"
+   ],
+   "examples": [
+    {
+     "text": "My house is empty.",
+     "translation": "Мій будинок пустий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-9",
+   "term": "full",
+   "translations": [
+    "повний"
+   ],
+   "examples": [
+    {
+     "text": "My stomach's full.",
+     "translation": "Я не хочу їсти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-10",
+   "term": "heavy",
+   "translations": [
+    "важкий"
+   ],
+   "examples": [
+    {
+     "text": "This bed is heavy.",
+     "translation": "Це ліжко важке."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-11",
+   "term": "soft",
+   "translations": [
+    "м'який"
+   ],
+   "examples": [
+    {
+     "text": "I drink a soft drink.",
+     "translation": "Я п'ю лимонад."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-12",
+   "term": "wet",
+   "translations": [
+    "мокрий"
+   ],
+   "examples": [
+    {
+     "text": "The floor was wet.",
+     "translation": "Підлога була волога."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-13",
+   "term": "dry",
+   "translations": [
+    "сухий"
+   ],
+   "examples": [
+    {
+     "text": "I need a dry towel.",
+     "translation": "Мені потрібен сухий рушник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-14",
+   "term": "fast",
+   "translations": [
+    "швидкий"
+   ],
+   "examples": [
+    {
+     "text": "How fast you walk!",
+     "translation": "Як же швидко ти ходиш!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-15",
+   "term": "slow",
+   "translations": [
+    "повільний"
+   ],
+   "examples": [
+    {
+     "text": "I'm a slow walker.",
+     "translation": "Я ходжу повільно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-16",
+   "term": "lovely",
+   "translations": [
+    "чудовий",
+    "милий"
+   ],
+   "examples": [
+    {
+     "text": "That sounds lovely.",
+     "translation": "Звучить гарно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-17",
+   "term": "terrible",
+   "translations": [
+    "жахливий"
+   ],
+   "examples": [
+    {
+     "text": "You look terrible.",
+     "translation": "Ти жахливо виглядаєш."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-18",
+   "term": "wonderful",
+   "translations": [
+    "дивовижний"
+   ],
+   "examples": [
+    {
+     "text": "Life is wonderful.",
+     "translation": "Життя прекрасне."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-19",
+   "term": "famous",
+   "translations": [
+    "відомий"
+   ],
+   "examples": [
+    {
+     "text": "She became famous.",
+     "translation": "Вона стала відомою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-20",
+   "term": "popular",
+   "translations": [
+    "популярний"
+   ],
+   "examples": [
+    {
+     "text": "What is popular now?",
+     "translation": "Що популярно зараз?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-21",
+   "term": "important",
+   "translations": [
+    "важливий"
+   ],
+   "examples": [
+    {
+     "text": "Is that important?",
+     "translation": "Це важливо?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-adjectives-en-uk-22",
+   "term": "possible",
+   "translations": [
+    "можливий"
+   ],
+   "examples": [
+    {
+     "text": "It's not possible.",
+     "translation": "Це неможливо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

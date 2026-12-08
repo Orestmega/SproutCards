@@ -1,0 +1,335 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-opposites-en-uk",
+  "name": "A2 · Opposites",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Pairs of words with opposite meanings.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-opposites-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-opposites-en-uk-1",
+   "term": "loud",
+   "translations": [
+    "гучний"
+   ],
+   "examples": [
+    {
+     "text": "Don't talk so loud.",
+     "translation": "Не розмовляй так гучно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-2",
+   "term": "quiet down",
+   "translations": [
+    "затихнути"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-3",
+   "term": "wide",
+   "translations": [
+    "широкий"
+   ],
+   "examples": [
+    {
+     "text": "She has wide hips.",
+     "translation": "У неї широкі стегна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-4",
+   "term": "narrow",
+   "translations": [
+    "вузький"
+   ],
+   "examples": [
+    {
+     "text": "She has narrow hips.",
+     "translation": "У неї вузькі стегна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-5",
+   "term": "deep",
+   "translations": [
+    "глибокий"
+   ],
+   "examples": [
+    {
+     "text": "He's deep in debt.",
+     "translation": "Він по вуха в боргах."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-6",
+   "term": "shallow",
+   "translations": [
+    "мілкий"
+   ],
+   "examples": [
+    {
+     "text": "This lake is shallow.",
+     "translation": "Це озеро мілке."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-7",
+   "term": "high",
+   "translations": [
+    "високий (про предмет)"
+   ],
+   "examples": [
+    {
+     "text": "The waves are high.",
+     "translation": "Хвилі високі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-8",
+   "term": "low",
+   "translations": [
+    "низький"
+   ],
+   "examples": [
+    {
+     "text": "Our rates are low.",
+     "translation": "У нас низькі тарифи."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-9",
+   "term": "thick",
+   "translations": [
+    "товстий (про предмет)"
+   ],
+   "examples": [
+    {
+     "text": "I put on thick socks.",
+     "translation": "Я надів товсті шкарпетки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-10",
+   "term": "hard-working",
+   "translations": [
+    "працьовитий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-11",
+   "term": "tight",
+   "translations": [
+    "тісний"
+   ],
+   "examples": [
+    {
+     "text": "Shut the door tight.",
+     "translation": "Зачини двері щільніше."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-12",
+   "term": "loose",
+   "translations": [
+    "вільний",
+    "широкий (про одяг)"
+   ],
+   "examples": [
+    {
+     "text": "This button is loose.",
+     "translation": "Цей ґудзик відривається."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-13",
+   "term": "smooth",
+   "translations": [
+    "гладкий"
+   ],
+   "examples": [
+    {
+     "text": "This cloth is really smooth and silky.",
+     "translation": "Ця тканина дійсно гладенька і шовковиста."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-14",
+   "term": "rough",
+   "translations": [
+    "шорсткий"
+   ],
+   "examples": [
+    {
+     "text": "We had a rough day.",
+     "translation": "У нас був важкий день."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-15",
+   "term": "sharp",
+   "translations": [
+    "гострий"
+   ],
+   "examples": [
+    {
+     "text": "My knife is sharp.",
+     "translation": "У мене гострий ніж."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-16",
+   "term": "blunt",
+   "translations": [
+    "тупий (про ніж)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-17",
+   "term": "public",
+   "translations": [
+    "громадський",
+    "публічний"
+   ],
+   "examples": [
+    {
+     "text": "Don't swear in public.",
+     "translation": "Не лайся в публічному місці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-18",
+   "term": "private",
+   "translations": [
+    "приватний"
+   ],
+   "examples": [
+    {
+     "text": "She hired a private eye.",
+     "translation": "Вона найняла приватного детектива."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-19",
+   "term": "modern",
+   "translations": [
+    "сучасний"
+   ],
+   "examples": [
+    {
+     "text": "He's a modern boy.",
+     "translation": "Він сучасний хлопець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-20",
+   "term": "ancient",
+   "translations": [
+    "стародавній"
+   ],
+   "examples": [
+    {
+     "text": "This is an ancient law.",
+     "translation": "Це стародавній закон."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-21",
+   "term": "awake",
+   "translations": [
+    "бадьорий",
+    "не спить"
+   ],
+   "examples": [
+    {
+     "text": "Try to stay awake.",
+     "translation": "Спробуй не засинати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-opposites-en-uk-22",
+   "term": "asleep",
+   "translations": [
+    "сплячий"
+   ],
+   "examples": [
+    {
+     "text": "Everyone's asleep.",
+     "translation": "Усі сплять."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

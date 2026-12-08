@@ -1,0 +1,325 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-furniture-en-uk",
+  "name": "A2 · Furniture and rooms",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Things in a flat and where they stand.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-furniture-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-furniture-en-uk-1",
+   "term": "wardrobe",
+   "translations": [
+    "шафа (для одягу)"
+   ],
+   "examples": [
+    {
+     "text": "The wardrobe stood to the left of the door.",
+     "translation": "Шафа стояла зліва від дверей."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-2",
+   "term": "armchair",
+   "translations": [
+    "крісло"
+   ],
+   "examples": [
+    {
+     "text": "It's a comfortable armchair.",
+     "translation": "Це зручне крісло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-3",
+   "term": "desk",
+   "translations": [
+    "письмовий стіл"
+   ],
+   "examples": [
+    {
+     "text": "This desk is good.",
+     "translation": "Цей стіл добрий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-4",
+   "term": "cupboard",
+   "translations": [
+    "шафка",
+    "буфет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-5",
+   "term": "drawer",
+   "translations": [
+    "шухляда"
+   ],
+   "examples": [
+    {
+     "text": "I put it in the drawer.",
+     "translation": "Я поклав його до шухляди."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-6",
+   "term": "curtain",
+   "translations": [
+    "штора",
+    "фіранка"
+   ],
+   "examples": [
+    {
+     "text": "The curtain caught fire.",
+     "translation": "Штора загорілася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-7",
+   "term": "rug",
+   "translations": [
+    "килимок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-8",
+   "term": "bookcase",
+   "translations": [
+    "книжкова шафа"
+   ],
+   "examples": [
+    {
+     "text": "I made a bookcase.",
+     "translation": "Я зробив книжковий шкаф."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-9",
+   "term": "balcony",
+   "translations": [
+    "балкон"
+   ],
+   "examples": [
+    {
+     "text": "I'm on the balcony.",
+     "translation": "Я на балконі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-10",
+   "term": "hall",
+   "translations": [
+    "передпокій",
+    "коридор"
+   ],
+   "examples": [
+    {
+     "text": "Leave your umbrella in the hall.",
+     "translation": "Залиште парасолю у вітальні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-11",
+   "term": "living room",
+   "translations": [
+    "вітальня"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-12",
+   "term": "dining room",
+   "translations": [
+    "їдальня"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-13",
+   "term": "toilet",
+   "translations": [
+    "туалет"
+   ],
+   "examples": [
+    {
+     "text": "Where's the toilet?",
+     "translation": "Де знаходиться туалет?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-14",
+   "term": "ceiling",
+   "translations": [
+    "стеля"
+   ],
+   "examples": [
+    {
+     "text": "The ceiling is leaking.",
+     "translation": "Стеля протікає."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-15",
+   "term": "corridor",
+   "translations": [
+    "коридор"
+   ],
+   "examples": [
+    {
+     "text": "We just met in the corridor.",
+     "translation": "Ми щойно зустрілися в коридорі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-16",
+   "term": "garage",
+   "translations": [
+    "гараж"
+   ],
+   "examples": [
+    {
+     "text": "I ran to the garage.",
+     "translation": "Я побігла до гаражу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-17",
+   "term": "basement",
+   "translations": [
+    "підвал"
+   ],
+   "examples": [
+    {
+     "text": "It's in the basement.",
+     "translation": "Він у підвалі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-18",
+   "term": "furniture",
+   "translations": [
+    "меблі"
+   ],
+   "examples": [
+    {
+     "text": "They sell furniture.",
+     "translation": "Вони продають меблі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-19",
+   "term": "heating",
+   "translations": [
+    "опалення"
+   ],
+   "examples": [
+    {
+     "text": "Heating is cheap here.",
+     "translation": "Опалення тут дешеве."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-20",
+   "term": "light switch",
+   "translations": [
+    "вимикач"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-21",
+   "term": "socket",
+   "translations": [
+    "розетка"
+   ],
+   "examples": [
+    {
+     "text": "We need to get a sparky in to look at that socket.",
+     "translation": "Треба викликати електрика, хай гляне на цю розетку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-furniture-en-uk-22",
+   "term": "comfortable",
+   "translations": [
+    "зручний"
+   ],
+   "examples": [
+    {
+     "text": "Are you comfortable?",
+     "translation": "Тобі зручно?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

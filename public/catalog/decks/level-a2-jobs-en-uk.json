@@ -1,0 +1,299 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-jobs-en-uk",
+  "name": "A2 · Jobs",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "What people do for a living.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-jobs-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-jobs-en-uk-1",
+   "term": "engineer",
+   "translations": [
+    "інженер"
+   ],
+   "examples": [
+    {
+     "text": "I'm not an engineer.",
+     "translation": "Я не інженер."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-2",
+   "term": "lawyer",
+   "translations": [
+    "юрист",
+    "адвокат"
+   ],
+   "examples": [
+    {
+     "text": "Who's your lawyer?",
+     "translation": "Хто ваш адвокат?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-3",
+   "term": "farmer",
+   "translations": [
+    "фермер"
+   ],
+   "examples": [
+    {
+     "text": "I'm just a farmer.",
+     "translation": "Я лише фермер."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-4",
+   "term": "waiter",
+   "translations": [
+    "офіціант"
+   ],
+   "examples": [
+    {
+     "text": "Where's the waiter?",
+     "translation": "Де офіціант?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-5",
+   "term": "pilot",
+   "translations": [
+    "пілот"
+   ],
+   "examples": [
+    {
+     "text": "Her son is a jet pilot.",
+     "translation": "Її син - пілот реактивного літака."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-6",
+   "term": "mechanic",
+   "translations": [
+    "механік"
+   ],
+   "examples": [
+    {
+     "text": "Her ex was a mechanic.",
+     "translation": "Її колишній був механіком."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-7",
+   "term": "electrician",
+   "translations": [
+    "електрик"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-8",
+   "term": "plumber",
+   "translations": [
+    "сантехнік"
+   ],
+   "examples": [
+    {
+     "text": "I used to be a plumber.",
+     "translation": "Я колись був сантехніком."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-9",
+   "term": "builder",
+   "translations": [
+    "будівельник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-10",
+   "term": "firefighter",
+   "translations": [
+    "пожежник"
+   ],
+   "examples": [
+    {
+     "text": "My dream is to be a firefighter.",
+     "translation": "Моя мрія - бути пожежником."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-11",
+   "term": "police officer",
+   "translations": [
+    "поліцейський"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-12",
+   "term": "journalist",
+   "translations": [
+    "журналіст"
+   ],
+   "examples": [
+    {
+     "text": "I am a journalist.",
+     "translation": "Я журналіст."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-13",
+   "term": "artist",
+   "translations": [
+    "художник",
+    "митець"
+   ],
+   "examples": [
+    {
+     "text": "He is a famous artist.",
+     "translation": "Він - відомий митець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-14",
+   "term": "musician",
+   "translations": [
+    "музикант"
+   ],
+   "examples": [
+    {
+     "text": "Aren't you a musician?",
+     "translation": "Хіба ти не музикант?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-15",
+   "term": "scientist",
+   "translations": [
+    "науковець"
+   ],
+   "examples": [
+    {
+     "text": "He is a scientist.",
+     "translation": "Він вчений."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-16",
+   "term": "receptionist",
+   "translations": [
+    "адміністратор (на рецепції)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-17",
+   "term": "cleaner",
+   "translations": [
+    "прибиральник"
+   ],
+   "examples": [
+    {
+     "text": "This vacuum cleaner is heavy.",
+     "translation": "Цей пилосос важкий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-18",
+   "term": "accountant",
+   "translations": [
+    "бухгалтер"
+   ],
+   "examples": [
+    {
+     "text": "I know you hired an accountant.",
+     "translation": "Я знаю, що ти взяв на роботу бухгалтера."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-19",
+   "term": "programmer",
+   "translations": [
+    "програміст"
+   ],
+   "examples": [
+    {
+     "text": "He's a programmer.",
+     "translation": "Він програміст."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-jobs-en-uk-20",
+   "term": "vet",
+   "translations": [
+    "ветеринар"
+   ],
+   "examples": [
+    {
+     "text": "I need to get to a vet.",
+     "translation": "Мені треба потрапити до ветеринара."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}
