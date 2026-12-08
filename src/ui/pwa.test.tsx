@@ -244,9 +244,11 @@ describe('statistics', () => {
     expect(within(days).getAllByRole('listitem')).toHaveLength(1);
     expect(within(days).getByRole('listitem')).toHaveTextContent(/: 3$/);
 
-    // the garden: one word in bloom, one seed
-    expect(screen.getByRole('heading', { name: 'Your garden' })).toBeInTheDocument();
-    expect(screen.getAllByText('Seeds: 1 · Sprouts: 0 · Leaves: 0 · Bushes: 1')).toHaveLength(1);
+    // progress by deck: one of the two words learned, and no seeds or bushes any more
+    expect(screen.getByRole('heading', { name: 'Progress by deck' })).toBeInTheDocument();
+    expect(screen.getByText('1 of 2 learned')).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Your garden' })).toBeNull();
+    expect(screen.queryByText(/Seeds:/)).toBeNull();
 
     // the forecast counts the word due tomorrow
     expect(screen.getByRole('heading', { name: 'Reviews, next 7 days' })).toBeInTheDocument();
