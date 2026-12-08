@@ -129,6 +129,7 @@
 }
 
 /* ---------- Navigation: a floating glass pill on phones, a side panel on big screens ---------- */
+/* The page stays visible around and below the pill (the gap under it is see-through). */
 .nav {
   position: fixed;
   left: var(--space-3);
@@ -146,20 +147,6 @@
     var(--shadow-float),
     inset 0 1px 0 var(--glass-rim);
   z-index: 10;
-}
-
-/* Under and around the floating bar the page fades into its background, so the words scrolling
-   underneath do not show through in the gap below the bar. */
-.app--shell::after {
-  content: '';
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: calc(var(--nav-height) + var(--nav-gap) + var(--space-5));
-  background: linear-gradient(180deg, transparent, var(--color-page) 55%);
-  pointer-events: none;
-  z-index: 9;
 }
 
 .nav__brand {
@@ -247,10 +234,6 @@
 @media (min-width: 960px) {
   .app--shell {
     padding-left: var(--sidebar-width);
-  }
-
-  .app--shell::after {
-    display: none;
   }
 
   .app--shell .app__main {
