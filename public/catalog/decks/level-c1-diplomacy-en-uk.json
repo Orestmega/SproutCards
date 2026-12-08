@@ -1,0 +1,252 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-diplomacy-en-uk",
+  "name": "C1 · Conflict and peace",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Wars, truces and rebuilding.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-diplomacy-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-diplomacy-en-uk-1",
+   "term": "armed conflict",
+   "translations": [
+    "збройний конфлікт"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-2",
+   "term": "civilian",
+   "translations": [
+    "цивільний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-3",
+   "term": "casualties",
+   "translations": [
+    "втрати (жертви)"
+   ],
+   "examples": [
+    {
+     "text": "Casualties were inevitable.",
+     "translation": "Жертви були невідворотні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-4",
+   "term": "displaced",
+   "translations": [
+    "переміщений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-5",
+   "term": "reconstruction",
+   "translations": [
+    "відбудова"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-6",
+   "term": "truce",
+   "translations": [
+    "перемир'я"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-7",
+   "term": "disarmament",
+   "translations": [
+    "роззброєння"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-8",
+   "term": "deterrence",
+   "translations": [
+    "стримування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-9",
+   "term": "aggression",
+   "translations": [
+    "агресія"
+   ],
+   "examples": [
+    {
+     "text": "The aggression was provoked by all those gratuitous insults.",
+     "translation": "Агресія була спровокована всіма цими необов'язковими образами."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-10",
+   "term": "resistance",
+   "translations": [
+    "опір"
+   ],
+   "examples": [
+    {
+     "text": "We didn't expect so much resistance.",
+     "translation": "Ми не очікували такого опору."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-11",
+   "term": "atrocity",
+   "translations": [
+    "звірство"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-12",
+   "term": "war crime",
+   "translations": [
+    "воєнний злочин"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-13",
+   "term": "tribunal",
+   "translations": [
+    "трибунал"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-14",
+   "term": "reparations",
+   "translations": [
+    "репарації"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-15",
+   "term": "refugee crisis",
+   "translations": [
+    "криза біженців"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-16",
+   "term": "peace talks",
+   "translations": [
+    "мирні переговори"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-17",
+   "term": "liberation",
+   "translations": [
+    "звільнення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-18",
+   "term": "martial law",
+   "translations": [
+    "воєнний стан"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-19",
+   "term": "mobilisation",
+   "translations": [
+    "мобілізація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-20",
+   "term": "front line",
+   "translations": [
+    "лінія фронту"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-21",
+   "term": "resilient nation",
+   "translations": [
+    "стійка нація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-diplomacy-en-uk-22",
+   "term": "reconciliation",
+   "translations": [
+    "примирення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,247 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-change-en-uk",
+  "name": "C1 · Describing change",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Words for how things develop.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-change-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-change-en-uk-1",
+   "term": "transform",
+   "translations": [
+    "перетворювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-2",
+   "term": "transformation",
+   "translations": [
+    "перетворення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-3",
+   "term": "evolve",
+   "translations": [
+    "розвиватися",
+    "еволюціонувати"
+   ],
+   "examples": [
+    {
+     "text": "As we evolve, our boundaries may shift.",
+     "translation": "Як ми розвиваємося, наші особисті кордони можуть змінюватися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-4",
+   "term": "evolution",
+   "translations": [
+    "еволюція"
+   ],
+   "examples": [
+    {
+     "text": "Evolution is a lie.",
+     "translation": "Еволюція — брехня."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-5",
+   "term": "transition",
+   "translations": [
+    "перехід"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-6",
+   "term": "deteriorate",
+   "translations": [
+    "погіршуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-7",
+   "term": "escalate",
+   "translations": [
+    "загострюватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-8",
+   "term": "diminish",
+   "translations": [
+    "зменшуватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-9",
+   "term": "surge",
+   "translations": [
+    "різке зростання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-10",
+   "term": "plummet",
+   "translations": [
+    "стрімко падати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-11",
+   "term": "soar",
+   "translations": [
+    "злітати",
+    "різко зростати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-12",
+   "term": "stagnate",
+   "translations": [
+    "застоюватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-13",
+   "term": "revive",
+   "translations": [
+    "відроджувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-14",
+   "term": "overhaul",
+   "translations": [
+    "капітальний перегляд",
+    "переробити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-15",
+   "term": "phase out",
+   "translations": [
+    "поступово скасовувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-16",
+   "term": "unprecedented",
+   "translations": [
+    "безпрецедентний"
+   ],
+   "examples": [
+    {
+     "text": "It's not unprecedented.",
+     "translation": "Це не є безпрецедентним."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-17",
+   "term": "irreversible",
+   "translations": [
+    "незворотний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-18",
+   "term": "incremental",
+   "translations": [
+    "поступовий",
+    "приростовий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-19",
+   "term": "upheaval",
+   "translations": [
+    "потрясіння"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-20",
+   "term": "adapt to",
+   "translations": [
+    "пристосовуватися до"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-change-en-uk-21",
+   "term": "momentum",
+   "translations": [
+    "імпульс",
+    "рушійна сила"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

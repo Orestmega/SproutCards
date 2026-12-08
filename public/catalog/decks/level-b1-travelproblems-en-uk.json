@@ -1,0 +1,257 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-travelproblems-en-uk",
+  "name": "B1 · Travel problems",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "When a trip does not go to plan.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-travelproblems-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-travelproblems-en-uk-1",
+   "term": "delayed",
+   "translations": [
+    "затриманий (рейс)"
+   ],
+   "examples": [
+    {
+     "text": "Her flight was delayed.",
+     "translation": "Її рейс затримали."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-2",
+   "term": "miss a flight",
+   "translations": [
+    "запізнитися на рейс"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-3",
+   "term": "lost luggage",
+   "translations": [
+    "загублений багаж"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-4",
+   "term": "complain",
+   "translations": [
+    "скаржитися"
+   ],
+   "examples": [
+    {
+     "text": "I rarely complain.",
+     "translation": "Я рідко скаржуся."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-5",
+   "term": "complaint",
+   "translations": [
+    "скарга"
+   ],
+   "examples": [
+    {
+     "text": "I've got a complaint.",
+     "translation": "У мене є скарга."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-6",
+   "term": "overbooked",
+   "translations": [
+    "переброньований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-7",
+   "term": "jet lag",
+   "translations": [
+    "джетлаг"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-8",
+   "term": "connection",
+   "translations": [
+    "пересадка"
+   ],
+   "examples": [
+    {
+     "text": "I don't get the connection.",
+     "translation": "Я не бачу зв'язку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-9",
+   "term": "check in",
+   "translations": [
+    "зареєструватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-10",
+   "term": "check out",
+   "translations": [
+    "виселитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-11",
+   "term": "boarding pass",
+   "translations": [
+    "посадковий талон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-12",
+   "term": "security check",
+   "translations": [
+    "перевірка безпеки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-13",
+   "term": "strike",
+   "translations": [
+    "страйк"
+   ],
+   "examples": [
+    {
+     "text": "We have the right to strike.",
+     "translation": "Ми маємо право на страйк."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-14",
+   "term": "compensation",
+   "translations": [
+    "компенсація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-15",
+   "term": "refund a ticket",
+   "translations": [
+    "повернути квиток"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-16",
+   "term": "travel insurance",
+   "translations": [
+    "страховка подорожі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-17",
+   "term": "embassy",
+   "translations": [
+    "посольство"
+   ],
+   "examples": [
+    {
+     "text": "I work at an embassy.",
+     "translation": "Я працюю в посольстві."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-18",
+   "term": "pickpocket",
+   "translations": [
+    "кишеньковий злодій"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-19",
+   "term": "get stuck",
+   "translations": [
+    "застрягти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-20",
+   "term": "lost property",
+   "translations": [
+    "бюро знахідок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travelproblems-en-uk-21",
+   "term": "upgrade",
+   "translations": [
+    "покращення (класу)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

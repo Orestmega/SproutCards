@@ -1,0 +1,298 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-punishment-en-uk",
+  "name": "B2 · Crime and punishment",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Serious crimes and the law.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-punishment-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-punishment-en-uk-1",
+   "term": "fraud",
+   "translations": [
+    "шахрайство"
+   ],
+   "examples": [
+    {
+     "text": "Clearly, it's a fraud.",
+     "translation": "Вочевидь, це шахрайство."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-2",
+   "term": "bribery",
+   "translations": [
+    "хабарництво"
+   ],
+   "examples": [
+    {
+     "text": "He disdained bribery.",
+     "translation": "Він зневажав хабарництво."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-3",
+   "term": "bribe",
+   "translations": [
+    "хабар"
+   ],
+   "examples": [
+    {
+     "text": "Are you trying to bribe me?",
+     "translation": "Ти намагаєшся мене підкупити?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-4",
+   "term": "smuggling",
+   "translations": [
+    "контрабанда"
+   ],
+   "examples": [
+    {
+     "text": "The police arrested him for smuggling.",
+     "translation": "Поліція заарештувала його за контрабанду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-5",
+   "term": "kidnap",
+   "translations": [
+    "викрасти (людину)"
+   ],
+   "examples": [
+    {
+     "text": "Why would anybody kidnap me?",
+     "translation": "Чому б хтось мене викрав?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-6",
+   "term": "hijack",
+   "translations": [
+    "захопити (транспорт)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-7",
+   "term": "assault",
+   "translations": [
+    "напад"
+   ],
+   "examples": [
+    {
+     "text": "We weren't prepared for the assault.",
+     "translation": "Ми не були готові до нападу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-8",
+   "term": "arson",
+   "translations": [
+    "підпал"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-9",
+   "term": "offence",
+   "translations": [
+    "правопорушення"
+   ],
+   "examples": [
+    {
+     "text": "I'm sorry, I meant no offence.",
+     "translation": "Перепрошую, я не хотів вас образити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-10",
+   "term": "offender",
+   "translations": [
+    "правопорушник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-11",
+   "term": "custody",
+   "translations": [
+    "ув'язнення",
+    "опіка"
+   ],
+   "examples": [
+    {
+     "text": "They lost custody of their children.",
+     "translation": "Вони втратили опіку над своїми дітьми."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-12",
+   "term": "life sentence",
+   "translations": [
+    "довічне ув'язнення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-13",
+   "term": "community service",
+   "translations": [
+    "громадські роботи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-14",
+   "term": "deterrent",
+   "translations": [
+    "стримувальний засіб"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-15",
+   "term": "rehabilitation",
+   "translations": [
+    "реабілітація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-16",
+   "term": "crime rate",
+   "translations": [
+    "рівень злочинності"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-17",
+   "term": "investigation",
+   "translations": [
+    "розслідування"
+   ],
+   "examples": [
+    {
+     "text": "An investigation is ongoing.",
+     "translation": "Триває розслідування."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-18",
+   "term": "forensic",
+   "translations": [
+    "криміналістичний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-19",
+   "term": "alibi",
+   "translations": [
+    "алібі"
+   ],
+   "examples": [
+    {
+     "text": "Do you have an alibi?",
+     "translation": "У тебе є алібі?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-20",
+   "term": "confess",
+   "translations": [
+    "зізнатися"
+   ],
+   "examples": [
+    {
+     "text": "I'm ready to confess.",
+     "translation": "Я готовий сповідатися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-21",
+   "term": "plead guilty",
+   "translations": [
+    "визнати провину"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-punishment-en-uk-22",
+   "term": "parole",
+   "translations": [
+    "умовно-дострокове звільнення"
+   ],
+   "examples": [
+    {
+     "text": "Sami was sentenced to life with the possibility of parole.",
+     "translation": "Семі був приречений до довічного ув'язнення з можливістю дострокового звільнення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

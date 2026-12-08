@@ -1,0 +1,322 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-academic1-en-uk",
+  "name": "C1 · Academic words 1",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Words for reading and writing at university.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-academic1-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-academic1-en-uk-1",
+   "term": "comprehensive",
+   "translations": [
+    "всебічний",
+    "вичерпний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-2",
+   "term": "concept",
+   "translations": [
+    "поняття",
+    "концепція"
+   ],
+   "examples": [
+    {
+     "text": "Don't you understand the concept?",
+     "translation": "Хіба ти не розумієш концепцію?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-3",
+   "term": "context",
+   "translations": [
+    "контекст"
+   ],
+   "examples": [
+    {
+     "text": "It depends on the context.",
+     "translation": "Це залежить від контексту."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-4",
+   "term": "criteria",
+   "translations": [
+    "критерії"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-5",
+   "term": "derive",
+   "translations": [
+    "походити",
+    "виводити"
+   ],
+   "examples": [
+    {
+     "text": "A wise man can derive gold even from pus.",
+     "translation": "Мудрець мусить і з гною вибирати золото."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-6",
+   "term": "distribution",
+   "translations": [
+    "розподіл"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-7",
+   "term": "establish",
+   "translations": [
+    "встановлювати",
+    "засновувати"
+   ],
+   "examples": [
+    {
+     "text": "Our ultimate goal is to establish world peace.",
+     "translation": "Наша кінцева мета - мир в усьому світі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-8",
+   "term": "estimate",
+   "translations": [
+    "оцінювати",
+    "оцінка"
+   ],
+   "examples": [
+    {
+     "text": "It's only an estimate.",
+     "translation": "Це лише припущення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-9",
+   "term": "framework",
+   "translations": [
+    "рамки",
+    "структура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-10",
+   "term": "identify",
+   "translations": [
+    "визначати",
+    "ідентифікувати"
+   ],
+   "examples": [
+    {
+     "text": "Can you identify this?",
+     "translation": "Ти можеш це розпізнати?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-11",
+   "term": "indicate",
+   "translations": [
+    "вказувати"
+   ],
+   "examples": [
+    {
+     "text": "Please, can you indicate this to me on the map?",
+     "translation": "Будь ласка, позначте мені це на карті."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-12",
+   "term": "interpret",
+   "translations": [
+    "тлумачити"
+   ],
+   "examples": [
+    {
+     "text": "Poetry helps to interpret life.",
+     "translation": "Поезія допомагає тлумачити життя."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-13",
+   "term": "methodology",
+   "translations": [
+    "методологія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-14",
+   "term": "occur",
+   "translations": [
+    "траплятися"
+   ],
+   "examples": [
+    {
+     "text": "When did this occur?",
+     "translation": "Коли це сталося?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-15",
+   "term": "principle",
+   "translations": [
+    "принцип"
+   ],
+   "examples": [
+    {
+     "text": "It's a matter of principle.",
+     "translation": "Це принципове питання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-16",
+   "term": "relevant",
+   "translations": [
+    "доречний",
+    "релевантний"
+   ],
+   "examples": [
+    {
+     "text": "This is no longer relevant.",
+     "translation": "Це вже не актуально."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-17",
+   "term": "require",
+   "translations": [
+    "вимагати"
+   ],
+   "examples": [
+    {
+     "text": "I require an apple.",
+     "translation": "Мені потрібне яблуко."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-18",
+   "term": "significance",
+   "translations": [
+    "значущість"
+   ],
+   "examples": [
+    {
+     "text": "It doesn't have any significance.",
+     "translation": "Це не має ніякого значення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-19",
+   "term": "specific",
+   "translations": [
+    "конкретний",
+    "специфічний"
+   ],
+   "examples": [
+    {
+     "text": "Could you be more specific?",
+     "translation": "Ви можете бути більш специфічними?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-20",
+   "term": "theoretical",
+   "translations": [
+    "теоретичний"
+   ],
+   "examples": [
+    {
+     "text": "Grammar is an empirical science, not a theoretical one.",
+     "translation": "Граматика — емпірична, а не теоретична наука."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-21",
+   "term": "underlying",
+   "translations": [
+    "основний",
+    "прихований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic1-en-uk-22",
+   "term": "valid point",
+   "translations": [
+    "слушне зауваження"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

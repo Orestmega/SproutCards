@@ -1,0 +1,264 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-journalism-en-uk",
+  "name": "C1 · Journalism",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Reporting and the press.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-journalism-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-journalism-en-uk-1",
+   "term": "correspondent",
+   "translations": [
+    "кореспондент"
+   ],
+   "examples": [
+    {
+     "text": "I am a poor correspondent.",
+     "translation": "Я бідний кореспондент."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-2",
+   "term": "editorial",
+   "translations": [
+    "редакційна стаття"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-3",
+   "term": "columnist",
+   "translations": [
+    "колумніст",
+    "оглядач"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-4",
+   "term": "exclusive",
+   "translations": [
+    "ексклюзивний",
+    "ексклюзив"
+   ],
+   "examples": [
+    {
+     "text": "He always uses an exclusive aftershave.",
+     "translation": "Він завжди використовує ексклюзивний лосьйон після гоління."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-5",
+   "term": "scoop",
+   "translations": [
+    "сенсаційна новина"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-6",
+   "term": "investigative",
+   "translations": [
+    "розслідувальний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-7",
+   "term": "anonymous source",
+   "translations": [
+    "анонімне джерело"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-8",
+   "term": "leak information",
+   "translations": [
+    "злити інформацію"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-9",
+   "term": "press freedom",
+   "translations": [
+    "свобода преси"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-10",
+   "term": "propaganda",
+   "translations": [
+    "пропаганда"
+   ],
+   "examples": [
+    {
+     "text": "You don't like your own propaganda.",
+     "translation": "Вам не подобається ваша власна пропаганда."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-11",
+   "term": "disinformation",
+   "translations": [
+    "дезінформація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-12",
+   "term": "fact-check",
+   "translations": [
+    "перевірка фактів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-13",
+   "term": "sensationalism",
+   "translations": [
+    "гонитва за сенсаціями"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-14",
+   "term": "libel",
+   "translations": [
+    "наклеп (письмовий)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-15",
+   "term": "impartial",
+   "translations": [
+    "неупереджений"
+   ],
+   "examples": [
+    {
+     "text": "Are you impartial?",
+     "translation": "Ти неупереджений?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-16",
+   "term": "objectivity",
+   "translations": [
+    "об'єктивність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-17",
+   "term": "circulation",
+   "translations": [
+    "наклад"
+   ],
+   "examples": [
+    {
+     "text": "The newspaper has a large circulation.",
+     "translation": "Ця газета має великий наклад."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-18",
+   "term": "byline",
+   "translations": [
+    "підпис автора"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-19",
+   "term": "deadline-driven",
+   "translations": [
+    "під тиском дедлайну"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-20",
+   "term": "newsworthy",
+   "translations": [
+    "вартий новини"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-21",
+   "term": "broadsheet",
+   "translations": [
+    "солідна газета"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-journalism-en-uk-22",
+   "term": "retraction",
+   "translations": [
+    "спростування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

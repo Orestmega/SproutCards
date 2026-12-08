@@ -1,0 +1,297 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-character-en-uk",
+  "name": "C1 · Character in depth",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Precise words about people.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-character-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-character-en-uk-1",
+   "term": "conscientious",
+   "translations": [
+    "сумлінний"
+   ],
+   "examples": [
+    {
+     "text": "I'm conscientious.",
+     "translation": "Я свідомий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-2",
+   "term": "assertiveness",
+   "translations": [
+    "наполегливість",
+    "впевненість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-3",
+   "term": "complacent",
+   "translations": [
+    "самовдоволений"
+   ],
+   "examples": [
+    {
+     "text": "Don't become complacent.",
+     "translation": "Не ставай самовдоволеним."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-4",
+   "term": "condescending",
+   "translations": [
+    "поблажливий",
+    "зверхній"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-5",
+   "term": "diligent",
+   "translations": [
+    "старанний"
+   ],
+   "examples": [
+    {
+     "text": "All of you are diligent.",
+     "translation": "Ви всі старанні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-6",
+   "term": "eccentric",
+   "translations": [
+    "ексцентричний"
+   ],
+   "examples": [
+    {
+     "text": "We're all a bit eccentric.",
+     "translation": "Ми всі трохи ексцентричні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-7",
+   "term": "gullible",
+   "translations": [
+    "довірливий",
+    "наївний"
+   ],
+   "examples": [
+    {
+     "text": "He is so gullible.",
+     "translation": "Він такий наївний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-8",
+   "term": "impartial judge",
+   "translations": [
+    "неупереджений суддя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-9",
+   "term": "indecisive",
+   "translations": [
+    "нерішучий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-10",
+   "term": "inquisitive",
+   "translations": [
+    "допитливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-11",
+   "term": "manipulative",
+   "translations": [
+    "маніпулятивний"
+   ],
+   "examples": [
+    {
+     "text": "Sociopaths are manipulative.",
+     "translation": "Соціопати маніпулятивні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-12",
+   "term": "narrow-minded",
+   "translations": [
+    "обмежений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-13",
+   "term": "open-minded",
+   "translations": [
+    "відкритий до нового"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-14",
+   "term": "opinionated",
+   "translations": [
+    "категоричний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-15",
+   "term": "persistent",
+   "translations": [
+    "наполегливий"
+   ],
+   "examples": [
+    {
+     "text": "You're persistent.",
+     "translation": "Ти наполеглива."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-16",
+   "term": "pretentious",
+   "translations": [
+    "претензійний"
+   ],
+   "examples": [
+    {
+     "text": "Don't be so pretentious.",
+     "translation": "Не будь таким манерним."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-17",
+   "term": "self-centred",
+   "translations": [
+    "егоцентричний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-18",
+   "term": "tactful",
+   "translations": [
+    "тактовний"
+   ],
+   "examples": [
+    {
+     "text": "You weren't very tactful.",
+     "translation": "Ти була не дуже тактовна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-19",
+   "term": "tactless",
+   "translations": [
+    "нетактовний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-20",
+   "term": "temperamental",
+   "translations": [
+    "запальний",
+    "примхливий"
+   ],
+   "examples": [
+    {
+     "text": "You're temperamental.",
+     "translation": "Ти темпераментний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-21",
+   "term": "unassuming",
+   "translations": [
+    "скромний",
+    "невибагливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-character-en-uk-22",
+   "term": "witty",
+   "translations": [
+    "дотепний"
+   ],
+   "examples": [
+    {
+     "text": "He is not witty or bright.",
+     "translation": "Він не є дотепним чи кмітливим."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

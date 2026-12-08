@@ -1,0 +1,256 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-formallinking-en-uk",
+  "name": "C1 · Formal linking",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Connectors for formal writing.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-formallinking-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-formallinking-en-uk-1",
+   "term": "notwithstanding",
+   "translations": [
+    "попри",
+    "незважаючи на"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-2",
+   "term": "albeit",
+   "translations": [
+    "хоча й"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-3",
+   "term": "hence",
+   "translations": [
+    "звідси",
+    "тому"
+   ],
+   "examples": [
+    {
+     "text": "Hence, I shall have to stay here.",
+     "translation": "Відтак, я буду змушений лишитися тут."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-4",
+   "term": "thus",
+   "translations": [
+    "таким чином"
+   ],
+   "examples": [
+    {
+     "text": "Thus do all women.",
+     "translation": "Так роблять усі жінки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-5",
+   "term": "accordingly",
+   "translations": [
+    "відповідно"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-6",
+   "term": "conversely",
+   "translations": [
+    "навпаки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-7",
+   "term": "likewise",
+   "translations": [
+    "так само"
+   ],
+   "examples": [
+    {
+     "text": "Likewise, it was nice to meet you.",
+     "translation": "Аналогічно, і мені приємно познайомитися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-8",
+   "term": "nonetheless",
+   "translations": [
+    "тим не менш"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-9",
+   "term": "henceforth",
+   "translations": [
+    "відтепер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-10",
+   "term": "insofar as",
+   "translations": [
+    "оскільки",
+    "наскільки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-11",
+   "term": "inasmuch as",
+   "translations": [
+    "оскільки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-12",
+   "term": "in light of",
+   "translations": [
+    "з огляду на"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-13",
+   "term": "with regard to",
+   "translations": [
+    "щодо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-14",
+   "term": "by virtue of",
+   "translations": [
+    "завдяки",
+    "на підставі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-15",
+   "term": "in the event of",
+   "translations": [
+    "у разі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-16",
+   "term": "as opposed to",
+   "translations": [
+    "на відміну від"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-17",
+   "term": "to that end",
+   "translations": [
+    "з цією метою"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-18",
+   "term": "be that as it may",
+   "translations": [
+    "хай там як"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-19",
+   "term": "in essence",
+   "translations": [
+    "по суті"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-20",
+   "term": "subsequently",
+   "translations": [
+    "згодом"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-21",
+   "term": "it follows that",
+   "translations": [
+    "з цього випливає, що"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-formallinking-en-uk-22",
+   "term": "on balance",
+   "translations": [
+    "зваживши все"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

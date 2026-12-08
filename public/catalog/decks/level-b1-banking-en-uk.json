@@ -1,0 +1,306 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-banking-en-uk",
+  "name": "B1 · Banks and payments",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Accounts, cards and bills.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-banking-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-banking-en-uk-1",
+   "term": "bank account",
+   "translations": [
+    "банківський рахунок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-2",
+   "term": "savings",
+   "translations": [
+    "заощадження"
+   ],
+   "examples": [
+    {
+     "text": "I have no savings.",
+     "translation": "У мене немає заощаджень."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-3",
+   "term": "loan",
+   "translations": [
+    "позика",
+    "кредит"
+   ],
+   "examples": [
+    {
+     "text": "Do you still need a loan?",
+     "translation": "Тобі все ще потрібна позика?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-4",
+   "term": "interest",
+   "translations": [
+    "відсотки (банківські)"
+   ],
+   "examples": [
+    {
+     "text": "I've lost interest.",
+     "translation": "Я втратив інтерес."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-5",
+   "term": "debt",
+   "translations": [
+    "борг"
+   ],
+   "examples": [
+    {
+     "text": "I am in your debt.",
+     "translation": "Я твій боржник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-6",
+   "term": "budget",
+   "translations": [
+    "бюджет"
+   ],
+   "examples": [
+    {
+     "text": "No one will vote for the budget.",
+     "translation": "Ніхто не проголосує за бюджет."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-7",
+   "term": "income",
+   "translations": [
+    "дохід"
+   ],
+   "examples": [
+    {
+     "text": "What's your annual income?",
+     "translation": "Який ваш річний дохід?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-8",
+   "term": "expenses",
+   "translations": [
+    "витрати"
+   ],
+   "examples": [
+    {
+     "text": "He calculated the expenses.",
+     "translation": "Він підрахував витрати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-9",
+   "term": "transfer",
+   "translations": [
+    "переказ",
+    "переказувати"
+   ],
+   "examples": [
+    {
+     "text": "I will transfer the money.",
+     "translation": "Я переведу гроші."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-10",
+   "term": "withdraw",
+   "translations": [
+    "знімати (гроші)"
+   ],
+   "examples": [
+    {
+     "text": "He had to withdraw.",
+     "translation": "Йому довелося відступити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-11",
+   "term": "deposit",
+   "translations": [
+    "депозит",
+    "вносити гроші"
+   ],
+   "examples": [
+    {
+     "text": "Do you need a deposit?",
+     "translation": "Ви потребуєте задатку?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-12",
+   "term": "balance",
+   "translations": [
+    "залишок (на рахунку)"
+   ],
+   "examples": [
+    {
+     "text": "He lost his balance.",
+     "translation": "Він втратив рівновагу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-13",
+   "term": "fee",
+   "translations": [
+    "плата",
+    "збір"
+   ],
+   "examples": [
+    {
+     "text": "There's no entrance fee.",
+     "translation": "Вхід безкоштовний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-14",
+   "term": "tax",
+   "translations": [
+    "податок"
+   ],
+   "examples": [
+    {
+     "text": "Please pay the tax.",
+     "translation": "Будь ласка, заплатіть податок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-15",
+   "term": "invest",
+   "translations": [
+    "інвестувати"
+   ],
+   "examples": [
+    {
+     "text": "The government should invest more money in agriculture.",
+     "translation": "Уряд повинен вкладати більше грошей у сільське господарство."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-16",
+   "term": "mortgage",
+   "translations": [
+    "іпотека"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-17",
+   "term": "PIN",
+   "translations": [
+    "ПІН-код"
+   ],
+   "examples": [
+    {
+     "text": "He pricked himself with a pin.",
+     "translation": "Він уколовся булавкою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-18",
+   "term": "contactless",
+   "translations": [
+    "безконтактний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-19",
+   "term": "exchange rate",
+   "translations": [
+    "обмінний курс"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-20",
+   "term": "salary slip",
+   "translations": [
+    "розрахунковий листок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-banking-en-uk-21",
+   "term": "waste money",
+   "translations": [
+    "марнувати гроші"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

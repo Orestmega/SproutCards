@@ -1,0 +1,267 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-tourism-en-uk",
+  "name": "B2 · Tourism",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Travel as an industry.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-tourism-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-tourism-en-uk-1",
+   "term": "tourism",
+   "translations": [
+    "туризм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-2",
+   "term": "tour operator",
+   "translations": [
+    "туроператор"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-3",
+   "term": "guided tour",
+   "translations": [
+    "екскурсія з гідом"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-4",
+   "term": "ecotourism",
+   "translations": [
+    "екотуризм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-5",
+   "term": "mass tourism",
+   "translations": [
+    "масовий туризм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-6",
+   "term": "off the beaten track",
+   "translations": [
+    "подалі від туристичних маршрутів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-7",
+   "term": "hospitality",
+   "translations": [
+    "гостинність"
+   ],
+   "examples": [
+    {
+     "text": "Thanks for your hospitality.",
+     "translation": "Дякуємо тобі за гостинність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-8",
+   "term": "seasonal work",
+   "translations": [
+    "сезонна робота"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-9",
+   "term": "overcrowded",
+   "translations": [
+    "переповнений"
+   ],
+   "examples": [
+    {
+     "text": "An overcrowded trolleybus arrived at the stop.",
+     "translation": "До зупинки під'їхав переповнений тролейбус."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-10",
+   "term": "picturesque",
+   "translations": [
+    "мальовничий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-11",
+   "term": "breathtaking",
+   "translations": [
+    "захопливий"
+   ],
+   "examples": [
+    {
+     "text": "It's breathtaking.",
+     "translation": "Від цього захоплює подих."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-12",
+   "term": "unspoilt",
+   "translations": [
+    "незіпсований (про природу)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-13",
+   "term": "remote",
+   "translations": [
+    "віддалений"
+   ],
+   "examples": [
+    {
+     "text": "Hand me the remote.",
+     "translation": "Подай мені пульт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-14",
+   "term": "cruise",
+   "translations": [
+    "круїз"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-15",
+   "term": "voyage",
+   "translations": [
+    "морська подорож"
+   ],
+   "examples": [
+    {
+     "text": "This ship is not fit for an ocean voyage.",
+     "translation": "Цей корабель не підходить для подорожі океаном."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-16",
+   "term": "landscape",
+   "translations": [
+    "ландшафт"
+   ],
+   "examples": [
+    {
+     "text": "I like this landscape.",
+     "translation": "Мені подобається цей ландшафт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-17",
+   "term": "travel blogger",
+   "translations": [
+    "тревел-блогер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-18",
+   "term": "peak season",
+   "translations": [
+    "пік сезону"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-19",
+   "term": "budget airline",
+   "translations": [
+    "лоукост"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-20",
+   "term": "visa requirements",
+   "translations": [
+    "візові вимоги"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-21",
+   "term": "cultural exchange",
+   "translations": [
+    "культурний обмін"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-tourism-en-uk-22",
+   "term": "wanderlust",
+   "translations": [
+    "жага мандрів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

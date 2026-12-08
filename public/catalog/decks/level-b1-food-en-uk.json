@@ -1,0 +1,290 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-food-en-uk",
+  "name": "B1 · Food and diet",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Eating well.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-food-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-food-en-uk-1",
+   "term": "nutrition",
+   "translations": [
+    "харчування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-2",
+   "term": "vitamin",
+   "translations": [
+    "вітамін"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-3",
+   "term": "protein",
+   "translations": [
+    "білок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-4",
+   "term": "calorie",
+   "translations": [
+    "калорія"
+   ],
+   "examples": [
+    {
+     "text": "This is a low-calorie muffin.",
+     "translation": "Це низькокалорійний кекс."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-5",
+   "term": "wholemeal",
+   "translations": [
+    "цільнозерновий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-6",
+   "term": "dairy",
+   "translations": [
+    "молочні продукти"
+   ],
+   "examples": [
+    {
+     "text": "I refuse to eat dairy.",
+     "translation": "Я відмовляюся їсти молочні продукти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-7",
+   "term": "seafood",
+   "translations": [
+    "морепродукти"
+   ],
+   "examples": [
+    {
+     "text": "Everything here tastes of seafood.",
+     "translation": "Тут все смакує рибою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-8",
+   "term": "beans",
+   "translations": [
+    "квасоля",
+    "боби"
+   ],
+   "examples": [
+    {
+     "text": "I don't eat beans.",
+     "translation": "Я не їм квасолю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-9",
+   "term": "nuts",
+   "translations": [
+    "горіхи"
+   ],
+   "examples": [
+    {
+     "text": "My shrink is nuts.",
+     "translation": "Мій психотерапевт божевільний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-10",
+   "term": "cereal",
+   "translations": [
+    "пластівці",
+    "злаки"
+   ],
+   "examples": [
+    {
+     "text": "I ate cereal for breakfast.",
+     "translation": "Я поснідав пластівцями."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-11",
+   "term": "junk food",
+   "translations": [
+    "шкідлива їжа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-12",
+   "term": "fast food",
+   "translations": [
+    "фастфуд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-13",
+   "term": "homemade",
+   "translations": [
+    "домашній"
+   ],
+   "examples": [
+    {
+     "text": "This is homemade jam.",
+     "translation": "Це домашнє варення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-14",
+   "term": "organic",
+   "translations": [
+    "органічний"
+   ],
+   "examples": [
+    {
+     "text": "Organic food is healthier.",
+     "translation": "Органічна їжа більш здорова."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-15",
+   "term": "portion size",
+   "translations": [
+    "розмір порції"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-16",
+   "term": "skip a meal",
+   "translations": [
+    "пропустити їжу"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-17",
+   "term": "balanced diet",
+   "translations": [
+    "збалансоване харчування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-18",
+   "term": "vegan",
+   "translations": [
+    "веганський",
+    "веган"
+   ],
+   "examples": [
+    {
+     "text": "Is it hard to be vegan?",
+     "translation": "Важко бути веганом?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-19",
+   "term": "flavour",
+   "translations": [
+    "смак (присмак)"
+   ],
+   "examples": [
+    {
+     "text": "What flavour does this yoghurt have?",
+     "translation": "Який смак у цього йогурта?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-20",
+   "term": "tasty",
+   "translations": [
+    "смачний"
+   ],
+   "examples": [
+    {
+     "text": "The water is tasty.",
+     "translation": "Вода добре смакує."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-food-en-uk-21",
+   "term": "appetite",
+   "translations": [
+    "апетит"
+   ],
+   "examples": [
+    {
+     "text": "I have no appetite.",
+     "translation": "Не маю апетиту."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

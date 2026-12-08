@@ -1,0 +1,406 @@
+{
+  "level": "C1",
+  "decks": {
+    "academic1": {
+      "en": "Academic words 1",
+      "uk": "Академічна лексика 1",
+      "about": { "en": "Words for reading and writing at university.", "uk": "Слова для читання й письма в університеті." },
+      "words": [
+        "comprehensive|всебічний; вичерпний", "concept|поняття; концепція", "context|контекст", "criteria|критерії",
+        "derive|походити; виводити", "distribution|розподіл", "establish|встановлювати; засновувати", "estimate|оцінювати; оцінка",
+        "framework|рамки; структура", "identify|визначати; ідентифікувати", "indicate|вказувати", "interpret|тлумачити",
+        "methodology|методологія", "occur|траплятися", "principle|принцип", "relevant|доречний; релевантний",
+        "require|вимагати", "significance|значущість", "specific|конкретний; специфічний", "theoretical|теоретичний",
+        "underlying|основний; прихований", "valid point|слушне зауваження"
+      ]
+    },
+    "academic2": {
+      "en": "Academic words 2",
+      "uk": "Академічна лексика 2",
+      "about": { "en": "More words for serious texts.", "uk": "Ще слова для серйозних текстів." },
+      "words": [
+        "allocate|розподіляти; виділяти", "ambiguous|неоднозначний", "attribute|приписувати; ознака", "coherent|послідовний; зв'язний",
+        "component|складник", "constitute|становити", "correlation|кореляція", "denote|позначати",
+        "deviation|відхилення", "empirical|емпіричний", "explicit|явний; чіткий", "implicit|неявний; прихований",
+        "inherent|властивий; невід'ємний", "notion|уявлення; поняття", "parameter|параметр", "paradigm|парадигма",
+        "precede|передувати", "subsequent|подальший", "substantial|суттєвий", "thereby|тим самим",
+        "undergo|зазнавати", "infer|робити висновок"
+      ]
+    },
+    "academic3": {
+      "en": "Academic words 3",
+      "uk": "Академічна лексика 3",
+      "about": { "en": "Words for analysis and argument.", "uk": "Слова для аналізу й аргументації." },
+      "words": [
+        "advocate|обстоювати; прихильник", "assess|оцінювати", "clarification|роз'яснення", "compile|укладати; збирати",
+        "conform|відповідати; підкорятися", "controversial|суперечливий", "discrepancy|розбіжність", "elaborate|детально розробляти; докладний",
+        "facilitate|сприяти; полегшувати", "fundamental|фундаментальний", "hierarchy|ієрархія", "hypothetical|гіпотетичний",
+        "integral|невід'ємний", "justification|обґрунтування", "marginal|незначний; маргінальний", "objective|об'єктивний; мета",
+        "perspective|перспектива; погляд", "predominant|переважаючий", "presumably|імовірно", "scrutiny|ретельний розгляд",
+        "subjective|суб'єктивний", "viable|життєздатний; здійсненний"
+      ]
+    },
+    "formalverbs": {
+      "en": "Formal verbs",
+      "uk": "Формальні дієслова",
+      "about": { "en": "Verbs for formal writing.", "uk": "Дієслова для офіційного письма." },
+      "words": [
+        "acquire|набувати; придбати", "anticipate|передбачати; очікувати", "ascertain|з'ясовувати", "commence|розпочинати",
+        "comply with|дотримуватися", "endeavour|намагатися; зусилля", "enhance|покращувати; підсилювати", "exceed|перевищувати",
+        "implement|впроваджувати", "inquire|запитувати; з'ясовувати", "mitigate|пом'якшувати", "obtain|отримувати",
+        "persist|наполягати; тривати", "pursue|переслідувати (мету); займатися", "reside|проживати", "retain|зберігати; утримувати",
+        "terminate|припиняти; розривати", "utilise|використовувати", "verify|перевіряти; підтверджувати", "convene|скликати (збори)",
+        "adhere to|дотримуватися", "disclose|розкривати (інформацію)"
+      ]
+    },
+    "nuanced": {
+      "en": "Nuanced adjectives",
+      "uk": "Прикметники з відтінками",
+      "about": { "en": "Precise words to describe things.", "uk": "Точні слова для опису." },
+      "words": [
+        "meticulous|ретельний; скрупульозний", "pragmatic|прагматичний", "candid|відвертий", "elusive|невловимий",
+        "tedious|нудний; виснажливий", "prolific|плідний", "profound|глибокий", "superficial|поверховий",
+        "conspicuous|помітний", "inconspicuous|непомітний", "intricate|складний; заплутаний", "lucrative|прибутковий",
+        "obscure|маловідомий; незрозумілий", "plausible|правдоподібний", "redundant information|зайва інформація",
+        "resilient|стійкий; витривалий", "subtle|тонкий; ледь помітний", "tentative|попередній; несміливий",
+        "versatile|різнобічний; універсальний", "vivid|яскравий; живий", "volatile|мінливий; нестабільний", "compelling|переконливий"
+      ]
+    },
+    "abstract": {
+      "en": "Abstract nouns",
+      "uk": "Абстрактні іменники",
+      "about": { "en": "Ideas, qualities and states.", "uk": "Ідеї, якості й стани." },
+      "words": [
+        "integrity|чесність; цілісність", "ambiguity|неоднозначність", "autonomy|автономія", "complacency|самовдоволення",
+        "consciousness|свідомість", "dignity|гідність", "empathy|емпатія", "enlightenment|просвітлення; просвітництво",
+        "hostility|ворожість", "humility|скромність; смирення", "intuition|інтуїція", "legitimacy|легітимність",
+        "nostalgia|ностальгія", "obsession|одержимість", "perseverance|наполегливість", "prosperity|процвітання",
+        "solidarity|солідарність", "tranquillity|спокій", "uncertainty|невизначеність", "vulnerability|вразливість",
+        "wisdom|мудрість", "wellbeing|добробут"
+      ]
+    },
+    "governance": {
+      "en": "Government and policy",
+      "uk": "Державне управління",
+      "about": { "en": "How countries are run.", "uk": "Як керують країнами." },
+      "words": [
+        "legislation|законодавство", "legislature|законодавча влада", "constitution|конституція", "bill|законопроєкт",
+        "amendment|поправка", "referendum|референдум", "coalition|коаліція", "bureaucracy|бюрократія",
+        "accountability|підзвітність", "transparency|прозорість", "corruption|корупція", "sovereignty|суверенітет",
+        "regime|режим", "authoritarian|авторитарний", "ballot|бюлетень; голосування", "constituency|виборчий округ",
+        "public spending|державні витрати", "austerity|жорстка економія", "subsidy|субсидія", "lobby|лобіювати; лобі",
+        "veto|вето", "enact|ухвалювати (закон)"
+      ]
+    },
+    "international": {
+      "en": "International relations",
+      "uk": "Міжнародні відносини",
+      "about": { "en": "Countries and diplomacy.", "uk": "Країни й дипломатія." },
+      "words": [
+        "diplomacy|дипломатія", "diplomat|дипломат", "ambassador|посол", "treaty|договір (міжнародний)",
+        "alliance|альянс", "sanctions|санкції", "ceasefire|припинення вогню", "negotiations|переговори",
+        "summit|саміт", "humanitarian aid|гуманітарна допомога", "foreign policy|зовнішня політика", "territory|територія",
+        "annex|анексувати", "occupation|окупація", "invasion|вторгнення", "sovereign state|суверенна держава",
+        "peacekeeping|миротворчий", "superpower|наддержава", "bilateral|двосторонній", "multilateral|багатосторонній",
+        "envoy|посланець; спецпредставник", "escalation|ескалація"
+      ]
+    },
+    "finance": {
+      "en": "Finance and investment",
+      "uk": "Фінанси й інвестиції",
+      "about": { "en": "Money markets and investing.", "uk": "Фінансові ринки й інвестування." },
+      "words": [
+        "asset|актив", "liability|зобов'язання; відповідальність", "portfolio|портфель (інвестиційний)", "dividend|дивіденд",
+        "equity|власний капітал; акції", "bond market|ринок облігацій", "yield|дохідність; приносити", "volatility|волатильність",
+        "hedge|хеджувати; захист", "speculate|спекулювати", "bankruptcy|банкрутство", "liquidity|ліквідність",
+        "collateral|застава", "creditor|кредитор", "debtor|боржник", "capital|капітал", "fiscal|фіскальний; бюджетний",
+        "monetary|грошовий; монетарний", "audit|аудит; перевіряти", "valuation|оцінка вартості", "diversify|диверсифікувати",
+        "return on investment|рентабельність інвестицій"
+      ]
+    },
+    "lawadvanced": {
+      "en": "Legal language",
+      "uk": "Юридична мова",
+      "about": { "en": "Contracts, rights and courts.", "uk": "Договори, права й суди." },
+      "words": [
+        "clause|пункт (договору)", "breach|порушення; порушувати", "liable|відповідальний (юридично)", "plaintiff|позивач",
+        "litigation|судовий розгляд", "settlement|врегулювання; мирова угода", "precedent|прецедент", "jurisdiction|юрисдикція",
+        "statute|закон; статут", "legally binding|юридично обов'язковий", "null and void|недійсний", "intellectual property|інтелектуальна власність",
+        "copyright|авторське право", "patent|патент", "trademark|торговельна марка", "waiver|відмова (від права)",
+        "indemnity|відшкодування", "arbitration|арбітраж", "testimony|свідчення", "acquittal|виправдання (судом)",
+        "plea|заява (підсудного); благання", "enforce|забезпечувати виконання"
+      ]
+    },
+    "ethics": {
+      "en": "Philosophy and ethics",
+      "uk": "Філософія й етика",
+      "about": { "en": "Right, wrong and ideas.", "uk": "Добро, зло та ідеї." },
+      "words": [
+        "ethics|етика", "ethical|етичний", "moral|мораль; моральний", "morality|моральність", "dilemma|дилема",
+        "virtue|чеснота", "conscience|сумління", "free will|свобода волі", "existence|існування", "reality|реальність",
+        "logic|логіка", "reasoning|міркування", "belief|переконання; віра", "doctrine|доктрина", "ideology|ідеологія",
+        "utilitarian|утилітарний", "relativism|релятивізм", "metaphysics|метафізика", "philosopher|філософ",
+        "contemplate|розмірковувати", "rationale|обґрунтування; логіка", "inherently|за своєю суттю"
+      ]
+    },
+    "method": {
+      "en": "The scientific method",
+      "uk": "Науковий метод",
+      "about": { "en": "Testing ideas carefully.", "uk": "Як ретельно перевіряти ідеї." },
+      "words": [
+        "replicate|відтворювати", "control group|контрольна група", "placebo|плацебо", "bias in data|упередженість у даних",
+        "margin of error|похибка", "statistically|статистично", "quantitative|кількісний", "qualitative|якісний",
+        "longitudinal|лонгітюдний", "randomised|рандомізований", "falsify|спростовувати; фальсифікувати", "validate|підтверджувати",
+        "anomaly|аномалія", "outlier|викид (у даних)", "causation|причинність", "correlate|корелювати", "phenomenon|явище",
+        "conjecture|здогад; гіпотеза", "rigorous|суворий; ретельний", "inconclusive|непереконливий; незавершений",
+        "peer-reviewed|рецензований", "simulation|моделювання"
+      ]
+    },
+    "medicineplus": {
+      "en": "Medicine in depth",
+      "uk": "Медицина поглиблено",
+      "about": { "en": "Words used by doctors and in research.", "uk": "Слова лікарів і медичних досліджень." },
+      "words": [
+        "prognosis|прогноз (перебігу хвороби)", "pathology|патологія", "immunity|імунітет", "epidemic|епідемія",
+        "pandemic|пандемія", "outbreak|спалах (хвороби)", "mortality|смертність", "morbidity|захворюваність",
+        "benign|доброякісний", "malignant|злоякісний", "tumour|пухлина", "inflammation|запалення", "chronic pain|хронічний біль",
+        "remission|ремісія", "relapse|рецидив", "genetic|генетичний", "hereditary|спадковий", "clinical trial|клінічне випробування",
+        "therapeutic|терапевтичний", "palliative|паліативний", "dementia|деменція", "metabolism|метаболізм"
+      ]
+    },
+    "sustainability": {
+      "en": "Sustainability",
+      "uk": "Сталий розвиток",
+      "about": { "en": "Planning for a liveable future.", "uk": "Як планувати придатне для життя майбутнє." },
+      "words": [
+        "sustainability|сталість; сталий розвиток", "carbon neutral|вуглецево нейтральний", "net zero|нульові викиди",
+        "offset|компенсувати", "circular economy|циркулярна економіка", "biodegradable|біорозкладний", "resource depletion|виснаження ресурсів",
+        "mitigation|пом'якшення (наслідків)", "adaptation|адаптація", "geothermal|геотермальний", "hydroelectric|гідроелектричний",
+        "emission targets|цілі щодо викидів", "environmental impact|вплив на довкілля", "conserve|зберігати; заощаджувати",
+        "degradation|деградація", "desertification|опустелювання", "overfishing|надмірний вилов риби", "reforestation|відновлення лісів",
+        "green energy|зелена енергетика", "sustainably sourced|з відповідальних джерел", "ecological|екологічний", "regulation|регулювання; правило"
+      ]
+    },
+    "ai": {
+      "en": "Technology and AI",
+      "uk": "Технології й ШІ",
+      "about": { "en": "Computing and its effects.", "uk": "Обчислення та їхній вплив." },
+      "words": [
+        "algorithm|алгоритм", "machine learning|машинне навчання", "neural network|нейронна мережа", "dataset|набір даних",
+        "encryption|шифрування", "surveillance|стеження; нагляд", "automate|автоматизувати", "disruptive|руйнівний (для ринку)",
+        "interface|інтерфейс", "bandwidth|пропускна здатність", "computational|обчислювальний", "scalable|масштабований",
+        "user data|дані користувачів", "privacy breach|порушення конфіденційності", "open source|відкритий код",
+        "digital divide|цифровий розрив", "augmented reality|доповнена реальність", "biometric|біометричний",
+        "obsolescence|застарівання", "malfunction|збій; не працювати", "glitch|збій (дрібний)", "infrastructure upgrade|оновлення інфраструктури"
+      ]
+    },
+    "journalism": {
+      "en": "Journalism",
+      "uk": "Журналістика",
+      "about": { "en": "Reporting and the press.", "uk": "Репортажі й преса." },
+      "words": [
+        "correspondent|кореспондент", "editorial|редакційна стаття", "columnist|колумніст; оглядач", "exclusive|ексклюзивний; ексклюзив",
+        "scoop|сенсаційна новина", "investigative|розслідувальний", "anonymous source|анонімне джерело", "leak information|злити інформацію",
+        "press freedom|свобода преси", "propaganda|пропаганда", "disinformation|дезінформація", "fact-check|перевірка фактів",
+        "sensationalism|гонитва за сенсаціями", "libel|наклеп (письмовий)", "impartial|неупереджений", "objectivity|об'єктивність",
+        "circulation|наклад", "byline|підпис автора", "deadline-driven|під тиском дедлайну", "newsworthy|вартий новини",
+        "broadsheet|солідна газета", "retraction|спростування"
+      ]
+    },
+    "literature": {
+      "en": "Literature and writing",
+      "uk": "Література й письмо",
+      "about": { "en": "Talking about books and style.", "uk": "Як говорити про книжки й стиль." },
+      "words": [
+        "narrative|оповідь; наратив", "narrator|оповідач", "protagonist|головний герой", "antagonist|антагоніст",
+        "genre|жанр", "metaphor|метафора", "irony|іронія", "symbolism|символізм", "theme|тема", "prose|проза",
+        "verse|вірш; строфа", "fiction|художня література", "non-fiction|документальна література", "manuscript|рукопис",
+        "anthology|антологія", "allegory|алегорія", "foreshadowing|натяк на майбутні події", "climax|кульмінація",
+        "eloquent|красномовний", "satire|сатира", "memoir|мемуари", "draft|чернетка; складати чернетку"
+      ]
+    },
+    "linguistics": {
+      "en": "Language and linguistics",
+      "uk": "Мова й лінгвістика",
+      "about": { "en": "Words about language itself.", "uk": "Слова про саму мову." },
+      "words": [
+        "linguistics|лінгвістика", "grammar rule|граматичне правило", "vocabulary|лексика; словниковий запас", "pronunciation|вимова",
+        "accent|акцент", "dialect|діалект", "fluent|вільний (про мову)", "fluency|вільне володіння", "native speaker|носій мови",
+        "bilingual|двомовний", "syllable|склад", "vowel|голосний", "consonant|приголосний", "idiom|ідіома",
+        "slang|сленг", "jargon|жаргон", "etymology|етимологія", "synonym|синонім", "antonym|антонім",
+        "literal|буквальний", "figurative|переносний", "mother tongue|рідна мова"
+      ]
+    },
+    "psychologyplus": {
+      "en": "The mind in depth",
+      "uk": "Психологія поглиблено",
+      "about": { "en": "Thinking, feeling and behaviour.", "uk": "Мислення, почуття й поведінка." },
+      "words": [
+        "cognitive|когнітивний", "cognition|пізнання; мислення", "bias|упередження", "resilience|стійкість",
+        "introvert|інтроверт", "extrovert|екстраверт", "conformity|конформізм", "denial|заперечення", "projection|проєкція",
+        "repression|витіснення; придушення", "compulsive|нав'язливий", "impulsive|імпульсивний", "gratification|задоволення",
+        "procrastinate|зволікати", "self-awareness|самоусвідомлення", "subconsciously|підсвідомо", "temperament|темперамент",
+        "inhibition|стриманість; гальмування", "rapport|порозуміння", "manipulate|маніпулювати", "wellness|добре самопочуття",
+        "coping mechanism|механізм подолання"
+      ]
+    },
+    "sociology": {
+      "en": "Sociology",
+      "uk": "Соціологія",
+      "about": { "en": "How societies work.", "uk": "Як влаштовані суспільства." },
+      "words": [
+        "social mobility|соціальна мобільність", "stratification|розшарування", "marginalised|маргіналізований", "stereotype|стереотип",
+        "norm|норма", "deviance|відхилення від норми", "socialisation|соціалізація", "demographic|демографічний",
+        "affluent|заможний", "deprivation|позбавлення; злидні", "exclusion|виключення", "inclusion|інклюзія; включення",
+        "multicultural|багатокультурний", "assimilation|асиміляція", "ethnicity|етнічна приналежність", "kinship|спорідненість",
+        "patriarchy|патріархат", "civic|громадянський", "grassroots|низовий (рух)", "upbringing|виховання", "secular|світський",
+        "collective|колективний"
+      ]
+    },
+    "history": {
+      "en": "History",
+      "uk": "Історія",
+      "about": { "en": "The past and how we study it.", "uk": "Минуле і як його вивчають." },
+      "words": [
+        "era|епоха", "empire|імперія", "dynasty|династія", "monarchy|монархія", "revolution|революція",
+        "civilisation|цивілізація", "medieval|середньовічний", "colony|колонія", "independence|незалежність",
+        "archive|архів", "archaeology|археологія", "artefact|артефакт", "chronicle|хроніка; літопис", "decade|десятиліття",
+        "century|століття", "reign|правління; правити", "conquest|завоювання", "uprising|повстання", "legacy|спадщина",
+        "prehistoric|доісторичний", "turning point|поворотний момент", "historian|історик"
+      ]
+    },
+    "artcriticism": {
+      "en": "Talking about art",
+      "uk": "Розмова про мистецтво",
+      "about": { "en": "Describing and judging works of art.", "uk": "Як описувати й оцінювати твори мистецтва." },
+      "words": [
+        "aesthetic|естетичний; естетика", "abstract art|абстрактне мистецтво", "composition|композиція", "perspective drawing|перспектива (у малюнку)",
+        "contrast|контраст", "texture|фактура; текстура", "medium|техніка; матеріал", "canvas|полотно",
+        "brushstroke|мазок", "installation|інсталяція", "curator|куратор", "retrospective|ретроспектива",
+        "avant-garde|авангард; авангардний", "evocative|що викликає почуття; виразний", "derivative|вторинний",
+        "innovative style|новаторський стиль", "provocative|провокаційний", "acclaimed|визнаний", "critique|рецензія; критикувати",
+        "interpretation|інтерпретація", "patron|меценат", "connoisseur|знавець"
+      ]
+    },
+    "strategy": {
+      "en": "Business strategy",
+      "uk": "Бізнес-стратегія",
+      "about": { "en": "Planning how a company grows.", "uk": "Як планувати розвиток компанії." },
+      "words": [
+        "strategy|стратегія", "strategic|стратегічний", "stakeholder|зацікавлена сторона", "core business|основна діяльність",
+        "competitive advantage|конкурентна перевага", "benchmark|орієнтир; еталон", "forecasting|прогнозування",
+        "market research|дослідження ринку", "expansion|розширення", "acquisition|поглинання; придбання", "restructure|реструктуризувати",
+        "streamline|оптимізувати", "efficiency|ефективність", "productivity|продуктивність", "overhead|накладні витрати",
+        "niche|ніша", "scalability|масштабованість", "long-term|довгостроковий", "short-term|короткостроковий",
+        "risk assessment|оцінка ризиків", "mission statement|місія компанії", "objectives|цілі"
+      ]
+    },
+    "negotiating": {
+      "en": "Negotiating",
+      "uk": "Ведення переговорів",
+      "about": { "en": "Reaching a deal.", "uk": "Як дійти угоди." },
+      "words": [
+        "leverage|важіль впливу", "bargaining|торг", "concede|поступитися", "mediator|посередник", "mediation|посередництво",
+        "ultimatum|ультиматум", "stalemate|безвихідь", "breakthrough in talks|прорив у переговорах", "non-negotiable|що не обговорюється",
+        "flexible approach|гнучкий підхід", "win-win|вигідний обом", "bottom line|кінцевий результат; межа",
+        "make an offer|зробити пропозицію", "reject|відхиляти", "accept|приймати", "commit to|зобов'язатися",
+        "reconsider|переглянути", "persuasion|переконання", "assertive|наполегливий; впевнений", "diplomatic|дипломатичний",
+        "goodwill|добра воля", "reach a settlement|досягти врегулювання"
+      ]
+    },
+    "idioms": {
+      "en": "Advanced idioms",
+      "uk": "Складніші ідіоми",
+      "about": { "en": "Idioms that sound natural.", "uk": "Ідіоми, що звучать природно." },
+      "words": [
+        "a double-edged sword|палиця з двома кінцями", "add insult to injury|ще більше нашкодити", "at the drop of a hat|без вагань; одразу",
+        "barking up the wrong tree|шукати не там", "bury the hatchet|помиритися", "come full circle|повернутися до початку",
+        "cross that bridge when you come to it|вирішувати проблеми, коли вони постануть", "get a taste of your own medicine|отримати те саме, що робиш іншим",
+        "go down in flames|зазнати гучного провалу", "in the nick of time|в останню мить", "keep at arm's length|тримати на відстані",
+        "leave no stone unturned|зробити все можливе", "let sleeping dogs lie|не ворушити минуле", "move the goalposts|змінювати правила по ходу",
+        "not see the wood for the trees|за деревами не бачити лісу", "read between the lines|читати між рядками",
+        "steal the show|привернути всю увагу", "the tip of the iceberg|верхівка айсберга", "turn a blind eye|заплющувати очі на",
+        "a storm in a teacup|буря в склянці води", "the elephant in the room|очевидна проблема, про яку мовчать",
+        "on thin ice|у ризикованому становищі"
+      ]
+    },
+    "formallinking": {
+      "en": "Formal linking",
+      "uk": "Формальні зв'язки",
+      "about": { "en": "Connectors for formal writing.", "uk": "Зв'язки для офіційного письма." },
+      "words": [
+        "notwithstanding|попри; незважаючи на", "albeit|хоча й", "hence|звідси; тому", "thus|таким чином",
+        "accordingly|відповідно", "conversely|навпаки", "likewise|так само", "nonetheless|тим не менш",
+        "henceforth|відтепер", "insofar as|оскільки; наскільки", "inasmuch as|оскільки", "in light of|з огляду на",
+        "with regard to|щодо", "by virtue of|завдяки; на підставі", "in the event of|у разі", "as opposed to|на відміну від",
+        "to that end|з цією метою", "be that as it may|хай там як", "in essence|по суті", "subsequently|згодом",
+        "it follows that|з цього випливає, що", "on balance|зваживши все"
+      ]
+    },
+    "change": {
+      "en": "Describing change",
+      "uk": "Опис змін",
+      "about": { "en": "Words for how things develop.", "uk": "Слова про те, як усе розвивається." },
+      "words": [
+        "transform|перетворювати", "transformation|перетворення", "evolve|розвиватися; еволюціонувати", "evolution|еволюція",
+        "shift|зсув; змінювати", "transition|перехід", "deteriorate|погіршуватися", "escalate|загострюватися",
+        "diminish|зменшуватися", "surge|різке зростання", "plummet|стрімко падати", "soar|злітати; різко зростати",
+        "stagnate|застоюватися", "revive|відроджувати", "overhaul|капітальний перегляд; переробити", "phase out|поступово скасовувати",
+        "unprecedented|безпрецедентний", "irreversible|незворотний", "incremental|поступовий; приростовий", "upheaval|потрясіння",
+        "adapt to|пристосовуватися до", "momentum|імпульс; рушійна сила"
+      ]
+    },
+    "hedging": {
+      "en": "Emphasis and hedging",
+      "uk": "Наголос і обережні формулювання",
+      "about": { "en": "Sounding certain or careful.", "uk": "Як звучати впевнено чи обережно." },
+      "words": [
+        "arguably|можна стверджувати", "undoubtedly|безсумнівно", "admittedly|слід визнати", "evidently|очевидно",
+        "seemingly|здавалося б", "apparently|судячи з усього", "allegedly|нібито", "supposedly|начебто",
+        "to some extent|певною мірою", "by and large|загалом", "as far as I know|наскільки мені відомо",
+        "it is likely that|імовірно, що", "tend to|мати схильність", "indeed|справді; дійсно", "particularly|особливо",
+        "notably|зокрема; помітно", "crucially|що важливо", "essentially|по суті", "virtually|практично",
+        "somewhat|дещо", "relatively|відносно", "considerably|значно"
+      ]
+    },
+    "character": {
+      "en": "Character in depth",
+      "uk": "Характер поглиблено",
+      "about": { "en": "Precise words about people.", "uk": "Точні слова про людей." },
+      "words": [
+        "conscientious|сумлінний", "assertiveness|наполегливість; впевненість", "complacent|самовдоволений", "condescending|поблажливий; зверхній",
+        "diligent|старанний", "eccentric|ексцентричний", "gullible|довірливий; наївний", "impartial judge|неупереджений суддя",
+        "indecisive|нерішучий", "inquisitive|допитливий", "manipulative|маніпулятивний", "narrow-minded|обмежений",
+        "open-minded|відкритий до нового", "opinionated|категоричний", "persistent|наполегливий", "pretentious|претензійний",
+        "self-centred|егоцентричний", "tactful|тактовний", "tactless|нетактовний", "temperamental|запальний; примхливий",
+        "unassuming|скромний; невибагливий", "witty|дотепний"
+      ]
+    },
+    "diplomacy": {
+      "en": "Conflict and peace",
+      "uk": "Конфлікт і мир",
+      "about": { "en": "Wars, truces and rebuilding.", "uk": "Війни, перемир'я й відбудова." },
+      "words": [
+        "armed conflict|збройний конфлікт", "civilian|цивільний", "casualties|втрати (жертви)", "displaced|переміщений",
+        "reconstruction|відбудова", "truce|перемир'я", "disarmament|роззброєння", "deterrence|стримування",
+        "aggression|агресія", "resistance|опір", "atrocity|звірство", "war crime|воєнний злочин", "tribunal|трибунал",
+        "reparations|репарації", "refugee crisis|криза біженців", "peace talks|мирні переговори", "liberation|звільнення",
+        "martial law|воєнний стан", "mobilisation|мобілізація", "front line|лінія фронту", "resilient nation|стійка нація",
+        "reconciliation|примирення"
+      ]
+    },
+    "economics": {
+      "en": "Economics",
+      "uk": "Економічна теорія",
+      "about": { "en": "How economies are studied.", "uk": "Як вивчають економіку." },
+      "words": [
+        "macroeconomics|макроекономіка", "microeconomics|мікроекономіка", "gross domestic product|валовий внутрішній продукт",
+        "deflation|дефляція", "stagnation|стагнація", "monopoly|монополія", "free market|вільний ринок", "incentive|стимул",
+        "scarcity|дефіцит; рідкісність", "opportunity cost|альтернативна вартість", "equilibrium|рівновага", "elasticity|еластичність",
+        "purchasing power|купівельна спроможність", "tariff|тариф (мито)", "protectionism|протекціонізм", "globalisation|глобалізація",
+        "deficit|дефіцит (бюджету)", "surplus|профіцит; надлишок", "privatisation|приватизація", "nationalise|націоналізувати",
+        "labour market|ринок праці", "productivity growth|зростання продуктивності"
+      ]
+    }
+  }
+}

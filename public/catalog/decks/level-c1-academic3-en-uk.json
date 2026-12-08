@@ -1,0 +1,291 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-academic3-en-uk",
+  "name": "C1 · Academic words 3",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Words for analysis and argument.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-academic3-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-academic3-en-uk-1",
+   "term": "advocate",
+   "translations": [
+    "обстоювати",
+    "прихильник"
+   ],
+   "examples": [
+    {
+     "text": "I believe he is not an advocate.",
+     "translation": "Мені здається, він не адвокат."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-2",
+   "term": "assess",
+   "translations": [
+    "оцінювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-3",
+   "term": "clarification",
+   "translations": [
+    "роз'яснення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-4",
+   "term": "compile",
+   "translations": [
+    "укладати",
+    "збирати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-5",
+   "term": "conform",
+   "translations": [
+    "відповідати",
+    "підкорятися"
+   ],
+   "examples": [
+    {
+     "text": "We must conform to the rules.",
+     "translation": "Ми маємо дотримуватися правил."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-6",
+   "term": "controversial",
+   "translations": [
+    "суперечливий"
+   ],
+   "examples": [
+    {
+     "text": "This idea is controversial.",
+     "translation": "Це суперечлива ідея."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-7",
+   "term": "discrepancy",
+   "translations": [
+    "розбіжність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-8",
+   "term": "elaborate",
+   "translations": [
+    "детально розробляти",
+    "докладний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-9",
+   "term": "facilitate",
+   "translations": [
+    "сприяти",
+    "полегшувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-10",
+   "term": "fundamental",
+   "translations": [
+    "фундаментальний"
+   ],
+   "examples": [
+    {
+     "text": "The fundamental premise is wrong.",
+     "translation": "Оновна передумова невірна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-11",
+   "term": "hierarchy",
+   "translations": [
+    "ієрархія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-12",
+   "term": "hypothetical",
+   "translations": [
+    "гіпотетичний"
+   ],
+   "examples": [
+    {
+     "text": "This is all hypothetical.",
+     "translation": "Це все лише гіпотетично."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-13",
+   "term": "integral",
+   "translations": [
+    "невід'ємний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-14",
+   "term": "justification",
+   "translations": [
+    "обґрунтування"
+   ],
+   "examples": [
+    {
+     "text": "There's no justification for his behavior.",
+     "translation": "Його поведінці немає виправдання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-15",
+   "term": "marginal",
+   "translations": [
+    "незначний",
+    "маргінальний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-16",
+   "term": "objective",
+   "translations": [
+    "об'єктивний",
+    "мета"
+   ],
+   "examples": [
+    {
+     "text": "Just stay objective.",
+     "translation": "Просто залишайся об'єктивтим."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-17",
+   "term": "perspective",
+   "translations": [
+    "перспектива",
+    "погляд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-18",
+   "term": "predominant",
+   "translations": [
+    "переважаючий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-19",
+   "term": "presumably",
+   "translations": [
+    "імовірно"
+   ],
+   "examples": [
+    {
+     "text": "Both nocebo and placebo effects are presumably psychogenic.",
+     "translation": "Вважається, що ефекти ноцебо та плацебо - психогенні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-20",
+   "term": "scrutiny",
+   "translations": [
+    "ретельний розгляд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-21",
+   "term": "subjective",
+   "translations": [
+    "суб'єктивний"
+   ],
+   "examples": [
+    {
+     "text": "Beauty is subjective.",
+     "translation": "Краса суб'єктивна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic3-en-uk-22",
+   "term": "viable",
+   "translations": [
+    "життєздатний",
+    "здійсненний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

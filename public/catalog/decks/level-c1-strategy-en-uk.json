@@ -1,0 +1,254 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-strategy-en-uk",
+  "name": "C1 · Business strategy",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Planning how a company grows.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-strategy-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-strategy-en-uk-1",
+   "term": "strategy",
+   "translations": [
+    "стратегія"
+   ],
+   "examples": [
+    {
+     "text": "What's your strategy?",
+     "translation": "Яка в тебе стратегія?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-2",
+   "term": "strategic",
+   "translations": [
+    "стратегічний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-3",
+   "term": "stakeholder",
+   "translations": [
+    "зацікавлена сторона"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-4",
+   "term": "core business",
+   "translations": [
+    "основна діяльність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-5",
+   "term": "competitive advantage",
+   "translations": [
+    "конкурентна перевага"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-6",
+   "term": "benchmark",
+   "translations": [
+    "орієнтир",
+    "еталон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-7",
+   "term": "forecasting",
+   "translations": [
+    "прогнозування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-8",
+   "term": "market research",
+   "translations": [
+    "дослідження ринку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-9",
+   "term": "expansion",
+   "translations": [
+    "розширення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-10",
+   "term": "acquisition",
+   "translations": [
+    "поглинання",
+    "придбання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-11",
+   "term": "restructure",
+   "translations": [
+    "реструктуризувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-12",
+   "term": "streamline",
+   "translations": [
+    "оптимізувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-13",
+   "term": "efficiency",
+   "translations": [
+    "ефективність"
+   ],
+   "examples": [
+    {
+     "text": "He put forward a plan for improving office efficiency.",
+     "translation": "Він запропонував план підвищення ефективності роботи в офісі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-14",
+   "term": "productivity",
+   "translations": [
+    "продуктивність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-15",
+   "term": "overhead",
+   "translations": [
+    "накладні витрати"
+   ],
+   "examples": [
+    {
+     "text": "The sun shone brightly overhead.",
+     "translation": "Сонце яскраво світило над нами."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-16",
+   "term": "niche",
+   "translations": [
+    "ніша"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-17",
+   "term": "scalability",
+   "translations": [
+    "масштабованість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-18",
+   "term": "long-term",
+   "translations": [
+    "довгостроковий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-19",
+   "term": "short-term",
+   "translations": [
+    "короткостроковий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-20",
+   "term": "risk assessment",
+   "translations": [
+    "оцінка ризиків"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-21",
+   "term": "mission statement",
+   "translations": [
+    "місія компанії"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-strategy-en-uk-22",
+   "term": "objectives",
+   "translations": [
+    "цілі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

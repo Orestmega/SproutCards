@@ -1,0 +1,260 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-literature-en-uk",
+  "name": "C1 · Literature and writing",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Talking about books and style.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-literature-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-literature-en-uk-1",
+   "term": "narrative",
+   "translations": [
+    "оповідь",
+    "наратив"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-2",
+   "term": "narrator",
+   "translations": [
+    "оповідач"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-3",
+   "term": "protagonist",
+   "translations": [
+    "головний герой"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-4",
+   "term": "antagonist",
+   "translations": [
+    "антагоніст"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-5",
+   "term": "genre",
+   "translations": [
+    "жанр"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-6",
+   "term": "metaphor",
+   "translations": [
+    "метафора"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-7",
+   "term": "irony",
+   "translations": [
+    "іронія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-8",
+   "term": "symbolism",
+   "translations": [
+    "символізм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-9",
+   "term": "theme",
+   "translations": [
+    "тема"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-10",
+   "term": "prose",
+   "translations": [
+    "проза"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-11",
+   "term": "verse",
+   "translations": [
+    "вірш",
+    "строфа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-12",
+   "term": "fiction",
+   "translations": [
+    "художня література"
+   ],
+   "examples": [
+    {
+     "text": "I like science fiction better.",
+     "translation": "Мені більше подобається наукова фантастика."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-13",
+   "term": "non-fiction",
+   "translations": [
+    "документальна література"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-14",
+   "term": "manuscript",
+   "translations": [
+    "рукопис"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-15",
+   "term": "anthology",
+   "translations": [
+    "антологія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-16",
+   "term": "allegory",
+   "translations": [
+    "алегорія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-17",
+   "term": "foreshadowing",
+   "translations": [
+    "натяк на майбутні події"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-18",
+   "term": "climax",
+   "translations": [
+    "кульмінація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-19",
+   "term": "eloquent",
+   "translations": [
+    "красномовний"
+   ],
+   "examples": [
+    {
+     "text": "I'm not an eloquent man.",
+     "translation": "Я не красномовна людина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-20",
+   "term": "satire",
+   "translations": [
+    "сатира"
+   ],
+   "examples": [
+    {
+     "text": "It was a political satire.",
+     "translation": "Це була політична сатира."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-21",
+   "term": "memoir",
+   "translations": [
+    "мемуари"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-literature-en-uk-22",
+   "term": "draft",
+   "translations": [
+    "чернетка",
+    "складати чернетку"
+   ],
+   "examples": [
+    {
+     "text": "Your first draft was fine.",
+     "translation": "Твій перший варіант був у порядку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

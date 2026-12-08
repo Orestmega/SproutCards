@@ -1,0 +1,335 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-communication-en-uk",
+  "name": "B1 · Communication",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Talking, agreeing and disagreeing.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-communication-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-communication-en-uk-1",
+   "term": "discuss",
+   "translations": [
+    "обговорювати"
+   ],
+   "examples": [
+    {
+     "text": "They will discuss it.",
+     "translation": "Вони це обговорять."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-2",
+   "term": "discussion",
+   "translations": [
+    "обговорення"
+   ],
+   "examples": [
+    {
+     "text": "They began a discussion.",
+     "translation": "Вони розпочали дискусію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-3",
+   "term": "conversation",
+   "translations": [
+    "розмова"
+   ],
+   "examples": [
+    {
+     "text": "I recorded our conversation.",
+     "translation": "Я записав нашу розмову."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-4",
+   "term": "chat",
+   "translations": [
+    "балакати",
+    "чат"
+   ],
+   "examples": [
+    {
+     "text": "Chat with your friends.",
+     "translation": "Побалакай зі своїми друзями."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-5",
+   "term": "mention",
+   "translations": [
+    "згадувати"
+   ],
+   "examples": [
+    {
+     "text": "Don't mention that name.",
+     "translation": "Не згадуй це ім'я."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-6",
+   "term": "suggest",
+   "translations": [
+    "пропонувати"
+   ],
+   "examples": [
+    {
+     "text": "I suggest we hurry.",
+     "translation": "Пропоную пришвидшитися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-7",
+   "term": "advise",
+   "translations": [
+    "радити"
+   ],
+   "examples": [
+    {
+     "text": "What do you advise?",
+     "translation": "Що ти радиш?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-8",
+   "term": "advice",
+   "translations": [
+    "порада"
+   ],
+   "examples": [
+    {
+     "text": "I need your advice.",
+     "translation": "Мені потрібна твоя порада."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-9",
+   "term": "agree",
+   "translations": [
+    "погоджуватися"
+   ],
+   "examples": [
+    {
+     "text": "We agree with you.",
+     "translation": "Ми згодні з вами."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-10",
+   "term": "disagree",
+   "translations": [
+    "не погоджуватися"
+   ],
+   "examples": [
+    {
+     "text": "I disagree with you.",
+     "translation": "Я не згодний з тобою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-11",
+   "term": "opinion",
+   "translations": [
+    "думка"
+   ],
+   "examples": [
+    {
+     "text": "I have an opinion.",
+     "translation": "Я маю власну думку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-12",
+   "term": "point of view",
+   "translations": [
+    "точка зору"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-13",
+   "term": "persuade",
+   "translations": [
+    "переконувати"
+   ],
+   "examples": [
+    {
+     "text": "I failed to persuade her.",
+     "translation": "Я не зміг її переконати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-14",
+   "term": "apologise",
+   "translations": [
+    "вибачатися"
+   ],
+   "examples": [
+    {
+     "text": "I will not apologise.",
+     "translation": "Я не буду вибачатися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-15",
+   "term": "describe",
+   "translations": [
+    "описувати"
+   ],
+   "examples": [
+    {
+     "text": "Can you describe them?",
+     "translation": "Можеш їх описати?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-16",
+   "term": "repeat",
+   "translations": [
+    "повторювати"
+   ],
+   "examples": [
+    {
+     "text": "Don't repeat that.",
+     "translation": "Не повторюй цього."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-17",
+   "term": "whisper",
+   "translations": [
+    "шепотіти"
+   ],
+   "examples": [
+    {
+     "text": "What did she whisper to you?",
+     "translation": "Що вона тобі прошепотіла?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-18",
+   "term": "gossip",
+   "translations": [
+    "плітки",
+    "пліткувати"
+   ],
+   "examples": [
+    {
+     "text": "He loves to gossip.",
+     "translation": "Він любить розпускати плітки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-19",
+   "term": "argument",
+   "translations": [
+    "суперечка",
+    "аргумент"
+   ],
+   "examples": [
+    {
+     "text": "I won the argument.",
+     "translation": "Я переміг у суперечці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-20",
+   "term": "misunderstanding",
+   "translations": [
+    "непорозуміння"
+   ],
+   "examples": [
+    {
+     "text": "It's a misunderstanding.",
+     "translation": "Це непорозуміння."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-21",
+   "term": "explain clearly",
+   "translations": [
+    "чітко пояснити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-communication-en-uk-22",
+   "term": "body language",
+   "translations": [
+    "мова тіла"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

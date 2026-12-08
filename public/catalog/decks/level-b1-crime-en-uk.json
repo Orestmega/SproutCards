@@ -1,0 +1,323 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-crime-en-uk",
+  "name": "B1 · Crime",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Crimes and the people who deal with them.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-crime-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-crime-en-uk-1",
+   "term": "crime",
+   "translations": [
+    "злочин"
+   ],
+   "examples": [
+    {
+     "text": "Love isn't a crime.",
+     "translation": "Кохання — не злочин."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-2",
+   "term": "criminal",
+   "translations": [
+    "злочинець"
+   ],
+   "examples": [
+    {
+     "text": "You're a criminal.",
+     "translation": "Ти - злочинець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-3",
+   "term": "robbery",
+   "translations": [
+    "пограбування"
+   ],
+   "examples": [
+    {
+     "text": "We're planning a robbery.",
+     "translation": "Ми плануємо пограбування."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-4",
+   "term": "burglar",
+   "translations": [
+    "грабіжник (у будинку)"
+   ],
+   "examples": [
+    {
+     "text": "The police arrested the burglar.",
+     "translation": "Поліція заарештувала грабіжника."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-5",
+   "term": "burglary",
+   "translations": [
+    "квартирна крадіжка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-6",
+   "term": "murder",
+   "translations": [
+    "вбивство"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-7",
+   "term": "victim",
+   "translations": [
+    "жертва"
+   ],
+   "examples": [
+    {
+     "text": "I'm the victim here.",
+     "translation": "Жертва тут я."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-8",
+   "term": "witness",
+   "translations": [
+    "свідок"
+   ],
+   "examples": [
+    {
+     "text": "We have a witness.",
+     "translation": "У нас є свідок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-9",
+   "term": "arrest",
+   "translations": [
+    "заарештувати",
+    "арешт"
+   ],
+   "examples": [
+    {
+     "text": "You're under arrest.",
+     "translation": "Тебе заарештовано."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-10",
+   "term": "prison",
+   "translations": [
+    "в'язниця"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-11",
+   "term": "court",
+   "translations": [
+    "суд"
+   ],
+   "examples": [
+    {
+     "text": "The ball is in your court.",
+     "translation": "Ініціатива на вашому боці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-12",
+   "term": "judge",
+   "translations": [
+    "суддя"
+   ],
+   "examples": [
+    {
+     "text": "I won't judge you.",
+     "translation": "Я тебе не судитиму."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-13",
+   "term": "guilty",
+   "translations": [
+    "винний"
+   ],
+   "examples": [
+    {
+     "text": "You're not guilty.",
+     "translation": "Ти не винна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-14",
+   "term": "innocent",
+   "translations": [
+    "невинний"
+   ],
+   "examples": [
+    {
+     "text": "He must be innocent.",
+     "translation": "Він, мабуть, невинний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-15",
+   "term": "fine",
+   "translations": [
+    "штраф"
+   ],
+   "examples": [
+    {
+     "text": "That's fine by me.",
+     "translation": "Мене це влаштовує."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-16",
+   "term": "law",
+   "translations": [
+    "закон"
+   ],
+   "examples": [
+    {
+     "text": "Law is on my side.",
+     "translation": "Закон на моєму боці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-17",
+   "term": "illegal",
+   "translations": [
+    "незаконний"
+   ],
+   "examples": [
+    {
+     "text": "Isn't that illegal?",
+     "translation": "Хіба це не незаконно?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-18",
+   "term": "detective",
+   "translations": [
+    "детектив"
+   ],
+   "examples": [
+    {
+     "text": "He is a detective.",
+     "translation": "Він детектив."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-19",
+   "term": "evidence",
+   "translations": [
+    "докази"
+   ],
+   "examples": [
+    {
+     "text": "I've got evidence.",
+     "translation": "У мене є докази."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-20",
+   "term": "suspect",
+   "translations": [
+    "підозрюваний"
+   ],
+   "examples": [
+    {
+     "text": "Who do you suspect?",
+     "translation": "Кого ти підозрюєш?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-21",
+   "term": "shoplifting",
+   "translations": [
+    "крадіжка в магазині"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-crime-en-uk-22",
+   "term": "vandalism",
+   "translations": [
+    "вандалізм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

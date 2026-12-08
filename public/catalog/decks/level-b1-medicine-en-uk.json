@@ -1,0 +1,317 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-medicine-en-uk",
+  "name": "B1 · Health and medicine",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Illness, treatment and staying well.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-medicine-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-medicine-en-uk-1",
+   "term": "illness",
+   "translations": [
+    "хвороба"
+   ],
+   "examples": [
+    {
+     "text": "He cured my illness.",
+     "translation": "Він вилікував мою хворобу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-2",
+   "term": "disease",
+   "translations": [
+    "захворювання"
+   ],
+   "examples": [
+    {
+     "text": "It's a rare disease.",
+     "translation": "Це рідкісне захворювання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-3",
+   "term": "treatment",
+   "translations": [
+    "лікування"
+   ],
+   "examples": [
+    {
+     "text": "You need treatment.",
+     "translation": "Вам потрібне лікування."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-4",
+   "term": "cure",
+   "translations": [
+    "ліки",
+    "вилікувати"
+   ],
+   "examples": [
+    {
+     "text": "I hope they found a cure.",
+     "translation": "Сподіваюся, вони знайшли ліки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-5",
+   "term": "surgery",
+   "translations": [
+    "операція",
+    "хірургія"
+   ],
+   "examples": [
+    {
+     "text": "Do I need surgery?",
+     "translation": "Мені потрібна операція?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-6",
+   "term": "operation",
+   "translations": [
+    "операція"
+   ],
+   "examples": [
+    {
+     "text": "I had an operation.",
+     "translation": "Мені зробили операцію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-7",
+   "term": "infection",
+   "translations": [
+    "інфекція"
+   ],
+   "examples": [
+    {
+     "text": "The whole computer is a giant infection.",
+     "translation": "Увесь комп'ютер — це одна гігантська зараза."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-8",
+   "term": "virus",
+   "translations": [
+    "вірус"
+   ],
+   "examples": [
+    {
+     "text": "It must be a virus.",
+     "translation": "Це, мабуть, вірус."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-9",
+   "term": "vaccine",
+   "translations": [
+    "вакцина"
+   ],
+   "examples": [
+    {
+     "text": "We have a vaccine.",
+     "translation": "У нас є вакцина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-10",
+   "term": "blood pressure",
+   "translations": [
+    "тиск (кров'яний)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-11",
+   "term": "heart attack",
+   "translations": [
+    "серцевий напад"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-12",
+   "term": "diet",
+   "translations": [
+    "дієта",
+    "харчування"
+   ],
+   "examples": [
+    {
+     "text": "Are you on a diet?",
+     "translation": "Ти на дієті?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-13",
+   "term": "overweight",
+   "translations": [
+    "із зайвою вагою"
+   ],
+   "examples": [
+    {
+     "text": "You're overweight.",
+     "translation": "Ти огрядний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-14",
+   "term": "lose weight",
+   "translations": [
+    "схуднути"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-15",
+   "term": "stress",
+   "translations": [
+    "стрес"
+   ],
+   "examples": [
+    {
+     "text": "I'm always under stress.",
+     "translation": "Я завжди у стані стресу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-16",
+   "term": "mental health",
+   "translations": [
+    "психічне здоров'я"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-17",
+   "term": "pharmacist",
+   "translations": [
+    "фармацевт"
+   ],
+   "examples": [
+    {
+     "text": "He's a pharmacist.",
+     "translation": "Він аптекар."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-18",
+   "term": "side effect",
+   "translations": [
+    "побічна дія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-19",
+   "term": "sprain",
+   "translations": [
+    "розтягнення",
+    "розтягнути"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-20",
+   "term": "bruise",
+   "translations": [
+    "синець"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-21",
+   "term": "swollen",
+   "translations": [
+    "набряклий"
+   ],
+   "examples": [
+    {
+     "text": "Her eye was swollen.",
+     "translation": "ЇЇ око опухло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-medicine-en-uk-22",
+   "term": "heal",
+   "translations": [
+    "загоюватися",
+    "зцілювати"
+   ],
+   "examples": [
+    {
+     "text": "Time does not heal all wounds.",
+     "translation": "Час не лікує всі рани."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

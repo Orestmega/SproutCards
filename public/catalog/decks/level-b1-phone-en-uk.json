@@ -1,0 +1,285 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-phone-en-uk",
+  "name": "B1 · On the phone",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Calling and leaving messages.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-phone-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-phone-en-uk-1",
+   "term": "ring",
+   "translations": [
+    "дзвонити"
+   ],
+   "examples": [
+    {
+     "text": "I'll ring you back.",
+     "translation": "Я тобі перетелефоную."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-2",
+   "term": "dial",
+   "translations": [
+    "набирати (номер)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-3",
+   "term": "answer the phone",
+   "translations": [
+    "відповісти на дзвінок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-4",
+   "term": "voicemail",
+   "translations": [
+    "голосова пошта"
+   ],
+   "examples": [
+    {
+     "text": "Check your voicemail.",
+     "translation": "Перевір свою голосову пошту."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-5",
+   "term": "leave a message",
+   "translations": [
+    "залишити повідомлення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-6",
+   "term": "engaged",
+   "translations": [
+    "зайнято"
+   ],
+   "examples": [
+    {
+     "text": "They were engaged.",
+     "translation": "Вони були заручені."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-7",
+   "term": "extension",
+   "translations": [
+    "внутрішній номер"
+   ],
+   "examples": [
+    {
+     "text": "I need an extension cord.",
+     "translation": "Мені потрібний подовжувач."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-8",
+   "term": "speak up",
+   "translations": [
+    "говорити голосніше"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-9",
+   "term": "put through",
+   "translations": [
+    "з'єднати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-10",
+   "term": "call me back",
+   "translations": [
+    "передзвоніть мені"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-11",
+   "term": "hold the line",
+   "translations": [
+    "не кладіть слухавку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-12",
+   "term": "signal",
+   "translations": [
+    "сигнал",
+    "зв'язок"
+   ],
+   "examples": [
+    {
+     "text": "The signal was red.",
+     "translation": "Сигнал був червоний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-13",
+   "term": "reception",
+   "translations": [
+    "прийом (сигналу)",
+    "рецепція"
+   ],
+   "examples": [
+    {
+     "text": "They got a warm reception.",
+     "translation": "Їх тепло зустріли."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-14",
+   "term": "mobile",
+   "translations": [
+    "мобільний"
+   ],
+   "examples": [
+    {
+     "text": "Where's the mobile?",
+     "translation": "Де мобільний телефон?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-15",
+   "term": "landline",
+   "translations": [
+    "стаціонарний телефон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-16",
+   "term": "contact",
+   "translations": [
+    "контакт",
+    "зв'язатися"
+   ],
+   "examples": [
+    {
+     "text": "We'll contact you.",
+     "translation": "Ми з тобою зв'яжемося."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-17",
+   "term": "number",
+   "translations": [
+    "номер"
+   ],
+   "examples": [
+    {
+     "text": "What's the number?",
+     "translation": "Який номер?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-18",
+   "term": "missed call",
+   "translations": [
+    "пропущений дзвінок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-19",
+   "term": "video call",
+   "translations": [
+    "відеодзвінок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-20",
+   "term": "ringtone",
+   "translations": [
+    "рингтон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-21",
+   "term": "cut off",
+   "translations": [
+    "перервати (зв'язок)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-phone-en-uk-22",
+   "term": "get through",
+   "translations": [
+    "додзвонитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

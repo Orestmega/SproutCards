@@ -1,0 +1,251 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-method-en-uk",
+  "name": "C1 · The scientific method",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Testing ideas carefully.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-method-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-method-en-uk-1",
+   "term": "replicate",
+   "translations": [
+    "відтворювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-2",
+   "term": "control group",
+   "translations": [
+    "контрольна група"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-3",
+   "term": "placebo",
+   "translations": [
+    "плацебо"
+   ],
+   "examples": [
+    {
+     "text": "It's just a placebo.",
+     "translation": "Це лише плацебо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-4",
+   "term": "bias in data",
+   "translations": [
+    "упередженість у даних"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-5",
+   "term": "margin of error",
+   "translations": [
+    "похибка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-6",
+   "term": "statistically",
+   "translations": [
+    "статистично"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-7",
+   "term": "quantitative",
+   "translations": [
+    "кількісний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-8",
+   "term": "qualitative",
+   "translations": [
+    "якісний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-9",
+   "term": "longitudinal",
+   "translations": [
+    "лонгітюдний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-10",
+   "term": "randomised",
+   "translations": [
+    "рандомізований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-11",
+   "term": "falsify",
+   "translations": [
+    "спростовувати",
+    "фальсифікувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-12",
+   "term": "validate",
+   "translations": [
+    "підтверджувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-13",
+   "term": "anomaly",
+   "translations": [
+    "аномалія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-14",
+   "term": "outlier",
+   "translations": [
+    "викид (у даних)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-15",
+   "term": "causation",
+   "translations": [
+    "причинність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-16",
+   "term": "correlate",
+   "translations": [
+    "корелювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-17",
+   "term": "phenomenon",
+   "translations": [
+    "явище"
+   ],
+   "examples": [
+    {
+     "text": "A rainbow is a natural phenomenon.",
+     "translation": "Веселка — природний феномен."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-18",
+   "term": "conjecture",
+   "translations": [
+    "здогад",
+    "гіпотеза"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-19",
+   "term": "rigorous",
+   "translations": [
+    "суворий",
+    "ретельний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-20",
+   "term": "inconclusive",
+   "translations": [
+    "непереконливий",
+    "незавершений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-21",
+   "term": "peer-reviewed",
+   "translations": [
+    "рецензований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-method-en-uk-22",
+   "term": "simulation",
+   "translations": [
+    "моделювання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

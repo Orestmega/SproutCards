@@ -1,0 +1,275 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-advertising-en-uk",
+  "name": "B2 · Media and advertising",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "How brands reach us.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-advertising-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-advertising-en-uk-1",
+   "term": "commercial",
+   "translations": [
+    "рекламний ролик"
+   ],
+   "examples": [
+    {
+     "text": "I love that commercial.",
+     "translation": "Обожнюю цю рекламу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-2",
+   "term": "slogan",
+   "translations": [
+    "гасло"
+   ],
+   "examples": [
+    {
+     "text": "What's your favorite slogan?",
+     "translation": "Яке твоє улюблене гасло?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-3",
+   "term": "logo",
+   "translations": [
+    "логотип"
+   ],
+   "examples": [
+    {
+     "text": "Have you ever seen this logo before?",
+     "translation": "Ти колись бачив цей логотип?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-4",
+   "term": "sponsor",
+   "translations": [
+    "спонсор",
+    "спонсорувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-5",
+   "term": "campaign budget",
+   "translations": [
+    "бюджет кампанії"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-6",
+   "term": "target audience",
+   "translations": [
+    "цільова аудиторія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-7",
+   "term": "consumerism",
+   "translations": [
+    "споживацтво"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-8",
+   "term": "persuasive",
+   "translations": [
+    "переконливий"
+   ],
+   "examples": [
+    {
+     "text": "You're persuasive.",
+     "translation": "Ти переконливий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-9",
+   "term": "misleading",
+   "translations": [
+    "оманливий"
+   ],
+   "examples": [
+    {
+     "text": "This graph is misleading.",
+     "translation": "Цей графік вводить в оману."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-10",
+   "term": "billboard",
+   "translations": [
+    "білборд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-11",
+   "term": "influencer",
+   "translations": [
+    "інфлюенсер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-12",
+   "term": "endorse",
+   "translations": [
+    "рекламувати",
+    "схвалювати"
+   ],
+   "examples": [
+    {
+     "text": "I will endorse it.",
+     "translation": "Я це підтримаю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-13",
+   "term": "publicity",
+   "translations": [
+    "розголос",
+    "реклама"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-14",
+   "term": "press release",
+   "translations": [
+    "прес-реліз"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-15",
+   "term": "coverage",
+   "translations": [
+    "висвітлення (в медіа)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-16",
+   "term": "censorship",
+   "translations": [
+    "цензура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-17",
+   "term": "bias",
+   "translations": [
+    "упередженість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-18",
+   "term": "media outlet",
+   "translations": [
+    "медіа (видання)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-19",
+   "term": "tabloid",
+   "translations": [
+    "таблоїд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-20",
+   "term": "viewer",
+   "translations": [
+    "глядач"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-21",
+   "term": "ratings",
+   "translations": [
+    "рейтинги"
+   ],
+   "examples": [
+    {
+     "text": "Our ratings are down.",
+     "translation": "Наші рейтинги пішли вниз."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-advertising-en-uk-22",
+   "term": "promote",
+   "translations": [
+    "просувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

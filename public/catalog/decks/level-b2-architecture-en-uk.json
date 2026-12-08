@@ -1,0 +1,295 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-architecture-en-uk",
+  "name": "B2 · Buildings and architecture",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Describing buildings and cities.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-architecture-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-architecture-en-uk-1",
+   "term": "architect",
+   "translations": [
+    "архітектор"
+   ],
+   "examples": [
+    {
+     "text": "I'm going to be an architect.",
+     "translation": "Я буду архітектором."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-2",
+   "term": "architecture",
+   "translations": [
+    "архітектура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-3",
+   "term": "skyscraper",
+   "translations": [
+    "хмарочос"
+   ],
+   "examples": [
+    {
+     "text": "The elevators in a skyscraper are vital systems.",
+     "translation": "Ліфт у хмарочосі життєво необхідний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-4",
+   "term": "facade",
+   "translations": [
+    "фасад"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-5",
+   "term": "column",
+   "translations": [
+    "колона"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-6",
+   "term": "arch",
+   "translations": [
+    "арка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-7",
+   "term": "dome",
+   "translations": [
+    "купол"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-8",
+   "term": "construction",
+   "translations": [
+    "будівництво"
+   ],
+   "examples": [
+    {
+     "text": "The road is under construction.",
+     "translation": "Дорога ремонтується."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-9",
+   "term": "design",
+   "translations": [
+    "дизайн",
+    "проєктувати"
+   ],
+   "examples": [
+    {
+     "text": "She likes the design on the plate.",
+     "translation": "Їй подобається дизайн тарілки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-10",
+   "term": "structure",
+   "translations": [
+    "споруда",
+    "структура"
+   ],
+   "examples": [
+    {
+     "text": "The structure of the brain is complicated.",
+     "translation": "Мозок має складну структуру."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-11",
+   "term": "foundation",
+   "translations": [
+    "фундамент"
+   ],
+   "examples": [
+    {
+     "text": "The rumor was without foundation.",
+     "translation": "Це була безпідставна плітка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-12",
+   "term": "storey",
+   "translations": [
+    "поверх"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-13",
+   "term": "renovate",
+   "translations": [
+    "реконструювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-14",
+   "term": "restore",
+   "translations": [
+    "реставрувати"
+   ],
+   "examples": [
+    {
+     "text": "We restore antique furniture.",
+     "translation": "Ми реставруємо старовинні меблі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-15",
+   "term": "landmark",
+   "translations": [
+    "орієнтир",
+    "пам'ятка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-16",
+   "term": "historic",
+   "translations": [
+    "історичний"
+   ],
+   "examples": [
+    {
+     "text": "This is a historic city.",
+     "translation": "Це історичне місто."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-17",
+   "term": "contemporary",
+   "translations": [
+    "сучасний"
+   ],
+   "examples": [
+    {
+     "text": "The professor is familiar with contemporary literature.",
+     "translation": "Професор знайомий із сучасною літературою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-18",
+   "term": "residential",
+   "translations": [
+    "житловий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-19",
+   "term": "industrial",
+   "translations": [
+    "промисловий"
+   ],
+   "examples": [
+    {
+     "text": "Japan is an industrial country.",
+     "translation": "Японія — промислова країна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-20",
+   "term": "urban planning",
+   "translations": [
+    "містобудування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-21",
+   "term": "cathedral",
+   "translations": [
+    "собор"
+   ],
+   "examples": [
+    {
+     "text": "Where is the cathedral located?",
+     "translation": "Де знаходиться собор?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-architecture-en-uk-22",
+   "term": "glass tower",
+   "translations": [
+    "скляна вежа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,260 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-psychologyplus-en-uk",
+  "name": "C1 · The mind in depth",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Thinking, feeling and behaviour.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-psychologyplus-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-psychologyplus-en-uk-1",
+   "term": "cognitive",
+   "translations": [
+    "когнітивний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-2",
+   "term": "cognition",
+   "translations": [
+    "пізнання",
+    "мислення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-3",
+   "term": "resilience",
+   "translations": [
+    "стійкість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-4",
+   "term": "introvert",
+   "translations": [
+    "інтроверт"
+   ],
+   "examples": [
+    {
+     "text": "I am an introvert.",
+     "translation": "Я інтроверт."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-5",
+   "term": "extrovert",
+   "translations": [
+    "екстраверт"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-6",
+   "term": "conformity",
+   "translations": [
+    "конформізм"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-7",
+   "term": "denial",
+   "translations": [
+    "заперечення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-8",
+   "term": "projection",
+   "translations": [
+    "проєкція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-9",
+   "term": "repression",
+   "translations": [
+    "витіснення",
+    "придушення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-10",
+   "term": "compulsive",
+   "translations": [
+    "нав'язливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-11",
+   "term": "impulsive",
+   "translations": [
+    "імпульсивний"
+   ],
+   "examples": [
+    {
+     "text": "I'm very impulsive.",
+     "translation": "Я дуже імпульсивний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-12",
+   "term": "gratification",
+   "translations": [
+    "задоволення"
+   ],
+   "examples": [
+    {
+     "text": "Sociopaths would do anything for instant gratification.",
+     "translation": "Соціопати можуть зробити все для миттєвого задоволення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-13",
+   "term": "procrastinate",
+   "translations": [
+    "зволікати"
+   ],
+   "examples": [
+    {
+     "text": "I tend to procrastinate.",
+     "translation": "Я схильний до прокрастинації."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-14",
+   "term": "self-awareness",
+   "translations": [
+    "самоусвідомлення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-15",
+   "term": "subconsciously",
+   "translations": [
+    "підсвідомо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-16",
+   "term": "temperament",
+   "translations": [
+    "темперамент"
+   ],
+   "examples": [
+    {
+     "text": "Success often depends on one's temperament.",
+     "translation": "Успіх часто залежить від темпераменту."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-17",
+   "term": "inhibition",
+   "translations": [
+    "стриманість",
+    "гальмування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-18",
+   "term": "rapport",
+   "translations": [
+    "порозуміння"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-19",
+   "term": "manipulate",
+   "translations": [
+    "маніпулювати"
+   ],
+   "examples": [
+    {
+     "text": "You know how to manipulate me.",
+     "translation": "Ти знаєш, як маніпулювати мною."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-20",
+   "term": "wellness",
+   "translations": [
+    "добре самопочуття"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-psychologyplus-en-uk-21",
+   "term": "coping mechanism",
+   "translations": [
+    "механізм подолання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

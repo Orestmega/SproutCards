@@ -1,0 +1,277 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-nuanced-en-uk",
+  "name": "C1 · Nuanced adjectives",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Precise words to describe things.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-nuanced-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-nuanced-en-uk-1",
+   "term": "meticulous",
+   "translations": [
+    "ретельний",
+    "скрупульозний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-2",
+   "term": "pragmatic",
+   "translations": [
+    "прагматичний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-3",
+   "term": "candid",
+   "translations": [
+    "відвертий"
+   ],
+   "examples": [
+    {
+     "text": "Listen to his candid opinion.",
+     "translation": "Вислухай його відверту думку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-4",
+   "term": "elusive",
+   "translations": [
+    "невловимий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-5",
+   "term": "tedious",
+   "translations": [
+    "нудний",
+    "виснажливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-6",
+   "term": "prolific",
+   "translations": [
+    "плідний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-7",
+   "term": "profound",
+   "translations": [
+    "глибокий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-8",
+   "term": "superficial",
+   "translations": [
+    "поверховий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-9",
+   "term": "conspicuous",
+   "translations": [
+    "помітний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-10",
+   "term": "inconspicuous",
+   "translations": [
+    "непомітний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-11",
+   "term": "intricate",
+   "translations": [
+    "складний",
+    "заплутаний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-12",
+   "term": "lucrative",
+   "translations": [
+    "прибутковий"
+   ],
+   "examples": [
+    {
+     "text": "I think that could be a lucrative deal.",
+     "translation": "Я думаю, це може бути вигідною угодою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-13",
+   "term": "obscure",
+   "translations": [
+    "маловідомий",
+    "незрозумілий"
+   ],
+   "examples": [
+    {
+     "text": "The meaning of this sentence is obscure.",
+     "translation": "Значення цього речення незрозуміле."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-14",
+   "term": "plausible",
+   "translations": [
+    "правдоподібний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-15",
+   "term": "redundant information",
+   "translations": [
+    "зайва інформація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-16",
+   "term": "resilient",
+   "translations": [
+    "стійкий",
+    "витривалий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-17",
+   "term": "subtle",
+   "translations": [
+    "тонкий",
+    "ледь помітний"
+   ],
+   "examples": [
+    {
+     "text": "Her exotic perfume has a subtle scent.",
+     "translation": "Її екзотичні парфуми мають тонкий запах."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-18",
+   "term": "tentative",
+   "translations": [
+    "попередній",
+    "несміливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-19",
+   "term": "versatile",
+   "translations": [
+    "різнобічний",
+    "універсальний"
+   ],
+   "examples": [
+    {
+     "text": "You're very versatile.",
+     "translation": "Ти дуже різнобічний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-20",
+   "term": "vivid",
+   "translations": [
+    "яскравий",
+    "живий"
+   ],
+   "examples": [
+    {
+     "text": "The colors are vivid.",
+     "translation": "Кольори живі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-21",
+   "term": "volatile",
+   "translations": [
+    "мінливий",
+    "нестабільний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-nuanced-en-uk-22",
+   "term": "compelling",
+   "translations": [
+    "переконливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

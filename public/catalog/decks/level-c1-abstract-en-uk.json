@@ -1,0 +1,290 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-abstract-en-uk",
+  "name": "C1 · Abstract nouns",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Ideas, qualities and states.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-abstract-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-abstract-en-uk-1",
+   "term": "integrity",
+   "translations": [
+    "чесність",
+    "цілісність"
+   ],
+   "examples": [
+    {
+     "text": "Are you questioning my integrity?",
+     "translation": "Ти сумніваєшся у моїй чесності?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-2",
+   "term": "ambiguity",
+   "translations": [
+    "неоднозначність"
+   ],
+   "examples": [
+    {
+     "text": "Life is full of ambiguity.",
+     "translation": "Життя повне неоднозначностей."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-3",
+   "term": "autonomy",
+   "translations": [
+    "автономія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-4",
+   "term": "complacency",
+   "translations": [
+    "самовдоволення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-5",
+   "term": "consciousness",
+   "translations": [
+    "свідомість"
+   ],
+   "examples": [
+    {
+     "text": "I lost consciousness.",
+     "translation": "Я знепритомнів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-6",
+   "term": "dignity",
+   "translations": [
+    "гідність"
+   ],
+   "examples": [
+    {
+     "text": "I've lost my dignity.",
+     "translation": "Я втратив гідність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-7",
+   "term": "empathy",
+   "translations": [
+    "емпатія"
+   ],
+   "examples": [
+    {
+     "text": "Sociopaths lack empathy.",
+     "translation": "Соціопатам бракує емпатії."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-8",
+   "term": "enlightenment",
+   "translations": [
+    "просвітлення",
+    "просвітництво"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-9",
+   "term": "hostility",
+   "translations": [
+    "ворожість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-10",
+   "term": "humility",
+   "translations": [
+    "скромність",
+    "смирення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-11",
+   "term": "intuition",
+   "translations": [
+    "інтуїція"
+   ],
+   "examples": [
+    {
+     "text": "My intuition says yes.",
+     "translation": "Моя інтуїція каже так."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-12",
+   "term": "legitimacy",
+   "translations": [
+    "легітимність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-13",
+   "term": "nostalgia",
+   "translations": [
+    "ностальгія"
+   ],
+   "examples": [
+    {
+     "text": "Nostalgia ain't what it used to be.",
+     "translation": "За Польщу і місяць краще світив."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-14",
+   "term": "obsession",
+   "translations": [
+    "одержимість"
+   ],
+   "examples": [
+    {
+     "text": "It's an obsession of his.",
+     "translation": "Це його нав'язлива ідея."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-15",
+   "term": "perseverance",
+   "translations": [
+    "наполегливість"
+   ],
+   "examples": [
+    {
+     "text": "Perseverance has surprising effects.",
+     "translation": "Наполегливість має дивовижні ефекти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-16",
+   "term": "prosperity",
+   "translations": [
+    "процвітання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-17",
+   "term": "solidarity",
+   "translations": [
+    "солідарність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-18",
+   "term": "tranquillity",
+   "translations": [
+    "спокій"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-19",
+   "term": "uncertainty",
+   "translations": [
+    "невизначеність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-20",
+   "term": "vulnerability",
+   "translations": [
+    "вразливість"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-21",
+   "term": "wisdom",
+   "translations": [
+    "мудрість"
+   ],
+   "examples": [
+    {
+     "text": "My wisdom tooth hurts.",
+     "translation": "Мій зуб мудрості болить."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-abstract-en-uk-22",
+   "term": "wellbeing",
+   "translations": [
+    "добробут"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,283 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-traditions-en-uk",
+  "name": "B1 · Customs and traditions",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "How people mark special days.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-traditions-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-traditions-en-uk-1",
+   "term": "custom",
+   "translations": [
+    "звичай"
+   ],
+   "examples": [
+    {
+     "text": "I am acquainted with the custom.",
+     "translation": "Ця традиція мені знайома."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-2",
+   "term": "ceremony",
+   "translations": [
+    "церемонія"
+   ],
+   "examples": [
+    {
+     "text": "The ceremony was simple.",
+     "translation": "Церемонія була простою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-3",
+   "term": "religion",
+   "translations": [
+    "релігія"
+   ],
+   "examples": [
+    {
+     "text": "Religion is a lie.",
+     "translation": "Релігія — це брехня."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-4",
+   "term": "religious",
+   "translations": [
+    "релігійний"
+   ],
+   "examples": [
+    {
+     "text": "Are you religious?",
+     "translation": "Ти релігійний?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-5",
+   "term": "national holiday",
+   "translations": [
+    "державне свято"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-6",
+   "term": "parade",
+   "translations": [
+    "парад"
+   ],
+   "examples": [
+    {
+     "text": "There was a big parade today.",
+     "translation": "Сьогодні був великий парад."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-7",
+   "term": "feast",
+   "translations": [
+    "бенкет",
+    "свято"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-8",
+   "term": "pray",
+   "translations": [
+    "молитися"
+   ],
+   "examples": [
+    {
+     "text": "I'll pray for him.",
+     "translation": "Я буду за нього молитися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-9",
+   "term": "bride",
+   "translations": [
+    "наречена"
+   ],
+   "examples": [
+    {
+     "text": "You may kiss the bride.",
+     "translation": "Можете поцілувати наречену."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-10",
+   "term": "groom",
+   "translations": [
+    "наречений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-11",
+   "term": "honeymoon",
+   "translations": [
+    "медовий місяць"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-12",
+   "term": "funeral",
+   "translations": [
+    "похорон"
+   ],
+   "examples": [
+    {
+     "text": "I attended his funeral.",
+     "translation": "Я був на похованні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-13",
+   "term": "ancestor",
+   "translations": [
+    "предок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-14",
+   "term": "heritage",
+   "translations": [
+    "спадщина"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-15",
+   "term": "folk",
+   "translations": [
+    "народний"
+   ],
+   "examples": [
+    {
+     "text": "I like folk songs.",
+     "translation": "Мені подобаються народні пісні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-16",
+   "term": "souvenir",
+   "translations": [
+    "сувенір"
+   ],
+   "examples": [
+    {
+     "text": "Is there any souvenir shop around here?",
+     "translation": "Десь тут є якийсь магазин сувенірів?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-17",
+   "term": "carnival",
+   "translations": [
+    "карнавал"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-18",
+   "term": "bonfire",
+   "translations": [
+    "багаття"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-19",
+   "term": "wish someone well",
+   "translations": [
+    "побажати комусь добра"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-20",
+   "term": "mark an occasion",
+   "translations": [
+    "відзначити подію"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traditions-en-uk-21",
+   "term": "generation",
+   "translations": [
+    "покоління"
+   ],
+   "examples": [
+    {
+     "text": "You belong to the next generation.",
+     "translation": "Ви належите до наступного покоління."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

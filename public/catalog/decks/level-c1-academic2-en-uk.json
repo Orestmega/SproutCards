@@ -1,0 +1,264 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-academic2-en-uk",
+  "name": "C1 · Academic words 2",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "More words for serious texts.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-academic2-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-academic2-en-uk-1",
+   "term": "allocate",
+   "translations": [
+    "розподіляти",
+    "виділяти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-2",
+   "term": "ambiguous",
+   "translations": [
+    "неоднозначний"
+   ],
+   "examples": [
+    {
+     "text": "That's an ambiguous word.",
+     "translation": "Це двозначне слово."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-3",
+   "term": "attribute",
+   "translations": [
+    "приписувати",
+    "ознака"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-4",
+   "term": "coherent",
+   "translations": [
+    "послідовний",
+    "зв'язний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-5",
+   "term": "component",
+   "translations": [
+    "складник"
+   ],
+   "examples": [
+    {
+     "text": "Thread is the basic component of fabric.",
+     "translation": "Нитка — це основний компонент тканини."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-6",
+   "term": "constitute",
+   "translations": [
+    "становити"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-7",
+   "term": "correlation",
+   "translations": [
+    "кореляція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-8",
+   "term": "denote",
+   "translations": [
+    "позначати"
+   ],
+   "examples": [
+    {
+     "text": "We use the symbol “⊂” to denote proper inclusion.",
+     "translation": "Ми використовуємо символ «⊂» для позначення строгого включення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-9",
+   "term": "deviation",
+   "translations": [
+    "відхилення"
+   ],
+   "examples": [
+    {
+     "text": "Let's have a look at the standard deviation.",
+     "translation": "Розгляньмо стандартне відхилення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-10",
+   "term": "empirical",
+   "translations": [
+    "емпіричний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-11",
+   "term": "explicit",
+   "translations": [
+    "явний",
+    "чіткий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-12",
+   "term": "implicit",
+   "translations": [
+    "неявний",
+    "прихований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-13",
+   "term": "inherent",
+   "translations": [
+    "властивий",
+    "невід'ємний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-14",
+   "term": "notion",
+   "translations": [
+    "уявлення",
+    "поняття"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-15",
+   "term": "parameter",
+   "translations": [
+    "параметр"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-16",
+   "term": "paradigm",
+   "translations": [
+    "парадигма"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-17",
+   "term": "precede",
+   "translations": [
+    "передувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-18",
+   "term": "subsequent",
+   "translations": [
+    "подальший"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-19",
+   "term": "substantial",
+   "translations": [
+    "суттєвий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-20",
+   "term": "thereby",
+   "translations": [
+    "тим самим"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-21",
+   "term": "undergo",
+   "translations": [
+    "зазнавати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-academic2-en-uk-22",
+   "term": "infer",
+   "translations": [
+    "робити висновок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

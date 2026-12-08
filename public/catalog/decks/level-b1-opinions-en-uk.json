@@ -1,0 +1,324 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-opinions-en-uk",
+  "name": "B1 · Giving opinions",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Adjectives for good and bad.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-opinions-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-opinions-en-uk-1",
+   "term": "amazing",
+   "translations": [
+    "дивовижний"
+   ],
+   "examples": [
+    {
+     "text": "Boston is amazing.",
+     "translation": "Бостон неймовірний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-2",
+   "term": "awful",
+   "translations": [
+    "жахливий"
+   ],
+   "examples": [
+    {
+     "text": "It was just awful.",
+     "translation": "Це було просто жахливо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-3",
+   "term": "brilliant",
+   "translations": [
+    "блискучий"
+   ],
+   "examples": [
+    {
+     "text": "That's a brilliant idea.",
+     "translation": "Це чудова ідея!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-4",
+   "term": "fantastic",
+   "translations": [
+    "фантастичний"
+   ],
+   "examples": [
+    {
+     "text": "You look fantastic.",
+     "translation": "Чудово виглядаєш."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-5",
+   "term": "excellent",
+   "translations": [
+    "відмінний"
+   ],
+   "examples": [
+    {
+     "text": "They're excellent.",
+     "translation": "Вони неперевершені."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-6",
+   "term": "great",
+   "translations": [
+    "чудовий",
+    "великий"
+   ],
+   "examples": [
+    {
+     "text": "That sounds great.",
+     "translation": "Звучить чудово."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-7",
+   "term": "horrible",
+   "translations": [
+    "жахливий"
+   ],
+   "examples": [
+    {
+     "text": "It's really horrible.",
+     "translation": "Це справді жахливо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-8",
+   "term": "disgusting",
+   "translations": [
+    "огидний"
+   ],
+   "examples": [
+    {
+     "text": "You're disgusting!",
+     "translation": "Ти огидний!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-9",
+   "term": "impressive",
+   "translations": [
+    "вражаючий"
+   ],
+   "examples": [
+    {
+     "text": "Impressive, right?",
+     "translation": "Вражає, чи не так?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-10",
+   "term": "ridiculous",
+   "translations": [
+    "безглуздий"
+   ],
+   "examples": [
+    {
+     "text": "That's ridiculous.",
+     "translation": "Це безглуздя."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-11",
+   "term": "pleasant",
+   "translations": [
+    "приємний"
+   ],
+   "examples": [
+    {
+     "text": "It was quite pleasant.",
+     "translation": "Це було доволі приємно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-12",
+   "term": "unpleasant",
+   "translations": [
+    "неприємний"
+   ],
+   "examples": [
+    {
+     "text": "The smell was unpleasant.",
+     "translation": "Запах був неприємний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-13",
+   "term": "useful",
+   "translations": [
+    "корисний"
+   ],
+   "examples": [
+    {
+     "text": "Do something useful.",
+     "translation": "Зроби щось корисне."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-14",
+   "term": "useless",
+   "translations": [
+    "марний"
+   ],
+   "examples": [
+    {
+     "text": "They're useless now.",
+     "translation": "Зараз вони нікчемні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-15",
+   "term": "worth it",
+   "translations": [
+    "вартий того"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-16",
+   "term": "fair",
+   "translations": [
+    "справедливий"
+   ],
+   "examples": [
+    {
+     "text": "I think it's fair.",
+     "translation": "Гадаю, це справедливо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-17",
+   "term": "unfair",
+   "translations": [
+    "несправедливий"
+   ],
+   "examples": [
+    {
+     "text": "Life is so unfair.",
+     "translation": "Життя таке несправедливе."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-18",
+   "term": "reasonable",
+   "translations": [
+    "розумний",
+    "помірний"
+   ],
+   "examples": [
+    {
+     "text": "You're reasonable.",
+     "translation": "Ти розсудливий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-19",
+   "term": "unusual",
+   "translations": [
+    "незвичайний"
+   ],
+   "examples": [
+    {
+     "text": "Isn't that unusual?",
+     "translation": "Хіба це не незвично?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-20",
+   "term": "ordinary",
+   "translations": [
+    "звичайний"
+   ],
+   "examples": [
+    {
+     "text": "I am an ordinary person.",
+     "translation": "Я звичайна людина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-opinions-en-uk-21",
+   "term": "in my opinion",
+   "translations": [
+    "на мою думку"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

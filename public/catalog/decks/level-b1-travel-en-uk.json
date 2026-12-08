@@ -1,0 +1,283 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-travel-en-uk",
+  "name": "B1 · Holidays abroad",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Planning and enjoying a trip.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-travel-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-travel-en-uk-1",
+   "term": "abroad",
+   "translations": [
+    "за кордоном"
+   ],
+   "examples": [
+    {
+     "text": "He studied abroad.",
+     "translation": "Він вчився за кордоном."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-2",
+   "term": "destination",
+   "translations": [
+    "пункт призначення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-3",
+   "term": "sightseeing",
+   "translations": [
+    "огляд пам'яток"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-4",
+   "term": "attraction",
+   "translations": [
+    "визначна пам'ятка"
+   ],
+   "examples": [
+    {
+     "text": "The attraction was mutual.",
+     "translation": "Симпатія була взаємною."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-5",
+   "term": "excursion",
+   "translations": [
+    "екскурсія"
+   ],
+   "examples": [
+    {
+     "text": "The excursion was canceled.",
+     "translation": "Екскурсію скасували."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-6",
+   "term": "package holiday",
+   "translations": [
+    "пакетний тур"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-7",
+   "term": "resort",
+   "translations": [
+    "курорт"
+   ],
+   "examples": [
+    {
+     "text": "Sami was at a resort.",
+     "translation": "Самі був на курорті."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-8",
+   "term": "accommodation",
+   "translations": [
+    "житло",
+    "помешкання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-9",
+   "term": "hostel",
+   "translations": [
+    "хостел"
+   ],
+   "examples": [
+    {
+     "text": "Is there a youth hostel here?",
+     "translation": "Тут є молодіжний хостел?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-10",
+   "term": "self-catering",
+   "translations": [
+    "з самостійним харчуванням"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-11",
+   "term": "all-inclusive",
+   "translations": [
+    "все включено"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-12",
+   "term": "travel agent",
+   "translations": [
+    "турагент"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-13",
+   "term": "itinerary",
+   "translations": [
+    "маршрут"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-14",
+   "term": "backpack",
+   "translations": [
+    "рюкзак"
+   ],
+   "examples": [
+    {
+     "text": "Take this backpack.",
+     "translation": "Візьми цей рюкзак."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-15",
+   "term": "sunbathe",
+   "translations": [
+    "засмагати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-16",
+   "term": "suncream",
+   "translations": [
+    "сонцезахисний крем"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-17",
+   "term": "scenery",
+   "translations": [
+    "краєвид"
+   ],
+   "examples": [
+    {
+     "text": "It was sublime scenery.",
+     "translation": "Пейзаж був вражаючим."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-18",
+   "term": "local",
+   "translations": [
+    "місцевий"
+   ],
+   "examples": [
+    {
+     "text": "They're not local.",
+     "translation": "Вони не місцеві."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-19",
+   "term": "foreign",
+   "translations": [
+    "іноземний"
+   ],
+   "examples": [
+    {
+     "text": "He has a foreign car.",
+     "translation": "У нього іноземна машина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-20",
+   "term": "go abroad",
+   "translations": [
+    "поїхати за кордон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-21",
+   "term": "book in advance",
+   "translations": [
+    "забронювати заздалегідь"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-travel-en-uk-22",
+   "term": "high season",
+   "translations": [
+    "високий сезон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

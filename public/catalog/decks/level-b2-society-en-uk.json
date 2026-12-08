@@ -1,0 +1,306 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-society-en-uk",
+  "name": "B2 · Society",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Social issues and communities.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-society-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-society-en-uk-1",
+   "term": "community",
+   "translations": [
+    "спільнота",
+    "громада"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-2",
+   "term": "inequality",
+   "translations": [
+    "нерівність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-3",
+   "term": "equality",
+   "translations": [
+    "рівність"
+   ],
+   "examples": [
+    {
+     "text": "He was in favor of equality for all.",
+     "translation": "Він виступав за загальну рівність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-4",
+   "term": "discrimination",
+   "translations": [
+    "дискримінація"
+   ],
+   "examples": [
+    {
+     "text": "That's discrimination.",
+     "translation": "Це дискримінація."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-5",
+   "term": "racism",
+   "translations": [
+    "расизм"
+   ],
+   "examples": [
+    {
+     "text": "I know that you were a victim of racism when you were a kid.",
+     "translation": "Я знаю, що ти був жертвою расизму в ранньому віці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-6",
+   "term": "gender",
+   "translations": [
+    "ґендер",
+    "стать"
+   ],
+   "examples": [
+    {
+     "text": "Grammatical gender is not universal.",
+     "translation": "Граматичний рід — не універсальне поняття."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-7",
+   "term": "homeless",
+   "translations": [
+    "безпритульний"
+   ],
+   "examples": [
+    {
+     "text": "Are y'all homeless?",
+     "translation": "Ви бездомні?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-8",
+   "term": "charity",
+   "translations": [
+    "благодійність",
+    "благодійна організація"
+   ],
+   "examples": [
+    {
+     "text": "Charity begins at home.",
+     "translation": "Благодійність починається вдома."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-9",
+   "term": "volunteer",
+   "translations": [
+    "волонтер",
+    "зголошуватися"
+   ],
+   "examples": [
+    {
+     "text": "I need a volunteer.",
+     "translation": "Мені потрібний доброволець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-10",
+   "term": "welfare",
+   "translations": [
+    "соціальне забезпечення"
+   ],
+   "examples": [
+    {
+     "text": "He lives on welfare.",
+     "translation": "Він живе на соціальну допомогу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-11",
+   "term": "immigrant",
+   "translations": [
+    "іммігрант"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-12",
+   "term": "refugee",
+   "translations": [
+    "біженець"
+   ],
+   "examples": [
+    {
+     "text": "I'm not a refugee.",
+     "translation": "Я не біженець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-13",
+   "term": "population",
+   "translations": [
+    "населення"
+   ],
+   "examples": [
+    {
+     "text": "The population is increasing.",
+     "translation": "Населення зростає."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-14",
+   "term": "elderly people",
+   "translations": [
+    "літні люди"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-15",
+   "term": "youth",
+   "translations": [
+    "молодь"
+   ],
+   "examples": [
+    {
+     "text": "The youth are bored.",
+     "translation": "Молодь нудиться."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-16",
+   "term": "social class",
+   "translations": [
+    "соціальний клас"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-17",
+   "term": "integrate",
+   "translations": [
+    "інтегруватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-18",
+   "term": "tolerance",
+   "translations": [
+    "толерантність"
+   ],
+   "examples": [
+    {
+     "text": "Peace cannot exist without tolerance.",
+     "translation": "Миру не може бути без терпимості."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-19",
+   "term": "prejudice",
+   "translations": [
+    "упередження"
+   ],
+   "examples": [
+    {
+     "text": "Prejudice will continue to exist.",
+     "translation": "Упередження продовжать існувати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-20",
+   "term": "poverty line",
+   "translations": [
+    "межа бідності"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-21",
+   "term": "lifestyle choice",
+   "translations": [
+    "вибір способу життя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-society-en-uk-22",
+   "term": "urbanisation",
+   "translations": [
+    "урбанізація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

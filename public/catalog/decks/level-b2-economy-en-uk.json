@@ -1,0 +1,309 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-economy-en-uk",
+  "name": "B2 · The economy",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Growth, prices and jobs.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-economy-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-economy-en-uk-1",
+   "term": "economy",
+   "translations": [
+    "економіка"
+   ],
+   "examples": [
+    {
+     "text": "The economy is growing fast.",
+     "translation": "Економіка швидко зростає."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-2",
+   "term": "economic",
+   "translations": [
+    "економічний"
+   ],
+   "examples": [
+    {
+     "text": "The economic situation grew worse.",
+     "translation": "Економічна ситуація погіршилася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-3",
+   "term": "inflation",
+   "translations": [
+    "інфляція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-4",
+   "term": "recession",
+   "translations": [
+    "рецесія",
+    "спад"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-5",
+   "term": "growth",
+   "translations": [
+    "зростання"
+   ],
+   "examples": [
+    {
+     "text": "The medicine hastened the process of growth.",
+     "translation": "Ліки прискорили процес росту."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-6",
+   "term": "unemployment",
+   "translations": [
+    "безробіття"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-7",
+   "term": "wage",
+   "translations": [
+    "заробітна плата (погодинна)"
+   ],
+   "examples": [
+    {
+     "text": "Germany has no minimum wage.",
+     "translation": "У Німеччині немає мінімальної зарплатні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-8",
+   "term": "cost of living",
+   "translations": [
+    "вартість життя"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-9",
+   "term": "demand",
+   "translations": [
+    "попит"
+   ],
+   "examples": [
+    {
+     "text": "We demand justice.",
+     "translation": "Ми вимагаємо справедливості!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-10",
+   "term": "supply",
+   "translations": [
+    "пропозиція",
+    "постачання"
+   ],
+   "examples": [
+    {
+     "text": "Our water supply is very short.",
+     "translation": "У нас дуже малий запас води."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-11",
+   "term": "export",
+   "translations": [
+    "експорт",
+    "експортувати"
+   ],
+   "examples": [
+    {
+     "text": "Arms export was prohibited.",
+     "translation": "Експорт зброї було заборонено."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-12",
+   "term": "import",
+   "translations": [
+    "імпорт",
+    "імпортувати"
+   ],
+   "examples": [
+    {
+     "text": "A wheat import ban was enacted.",
+     "translation": "Було прийнято закон про заборону ввезення пшениці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-13",
+   "term": "trade",
+   "translations": [
+    "торгівля",
+    "торгувати"
+   ],
+   "examples": [
+    {
+     "text": "We had to depend on trade.",
+     "translation": "Ми мали покладатися на торгівлю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-14",
+   "term": "currency exchange",
+   "translations": [
+    "обмін валют"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-15",
+   "term": "stock market",
+   "translations": [
+    "фондовий ринок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-16",
+   "term": "interest rate",
+   "translations": [
+    "процентна ставка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-17",
+   "term": "taxpayer",
+   "translations": [
+    "платник податків"
+   ],
+   "examples": [
+    {
+     "text": "They want to steal our hard-earned taxpayer money.",
+     "translation": "Вони хочуть вкрасти наші зароблені тяжкою працею гроші платників податків."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-18",
+   "term": "poverty",
+   "translations": [
+    "бідність"
+   ],
+   "examples": [
+    {
+     "text": "Capitalism is poverty.",
+     "translation": "Капіталізм — це бідність."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-19",
+   "term": "wealth",
+   "translations": [
+    "багатство"
+   ],
+   "examples": [
+    {
+     "text": "Health is above wealth.",
+     "translation": "Здоров'я важливіше за багатство."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-20",
+   "term": "afford to",
+   "translations": [
+    "мати змогу (фінансово)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-21",
+   "term": "boom",
+   "translations": [
+    "бум",
+    "піднесення"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-economy-en-uk-22",
+   "term": "decline",
+   "translations": [
+    "спад",
+    "занепадати"
+   ],
+   "examples": [
+    {
+     "text": "It is very impolite of her to decline our invitation.",
+     "translation": "З її боку дуже неввічливо відхилии наше запрошення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

@@ -1,0 +1,273 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-artcriticism-en-uk",
+  "name": "C1 · Talking about art",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Describing and judging works of art.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-artcriticism-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-artcriticism-en-uk-1",
+   "term": "aesthetic",
+   "translations": [
+    "естетичний",
+    "естетика"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-2",
+   "term": "abstract art",
+   "translations": [
+    "абстрактне мистецтво"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-3",
+   "term": "composition",
+   "translations": [
+    "композиція"
+   ],
+   "examples": [
+    {
+     "text": "There are no mistakes in your composition.",
+     "translation": "В твоєму творі нема помилок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-4",
+   "term": "perspective drawing",
+   "translations": [
+    "перспектива (у малюнку)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-5",
+   "term": "contrast",
+   "translations": [
+    "контраст"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-6",
+   "term": "texture",
+   "translations": [
+    "фактура",
+    "текстура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-7",
+   "term": "medium",
+   "translations": [
+    "техніка",
+    "матеріал"
+   ],
+   "examples": [
+    {
+     "text": "A large or medium-sized one?",
+     "translation": "Великий чи середній?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-8",
+   "term": "canvas",
+   "translations": [
+    "полотно"
+   ],
+   "examples": [
+    {
+     "text": "This world is but canvas to our imaginations.",
+     "translation": "Цей світ - лишень полотно для нашої уяви."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-9",
+   "term": "brushstroke",
+   "translations": [
+    "мазок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-10",
+   "term": "installation",
+   "translations": [
+    "інсталяція"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-11",
+   "term": "curator",
+   "translations": [
+    "куратор"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-12",
+   "term": "retrospective",
+   "translations": [
+    "ретроспектива"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-13",
+   "term": "avant-garde",
+   "translations": [
+    "авангард",
+    "авангардний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-14",
+   "term": "evocative",
+   "translations": [
+    "що викликає почуття",
+    "виразний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-15",
+   "term": "derivative",
+   "translations": [
+    "вторинний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-16",
+   "term": "innovative style",
+   "translations": [
+    "новаторський стиль"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-17",
+   "term": "provocative",
+   "translations": [
+    "провокаційний"
+   ],
+   "examples": [
+    {
+     "text": "He's very provocative.",
+     "translation": "Він надзвичайно задирливий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-18",
+   "term": "acclaimed",
+   "translations": [
+    "визнаний"
+   ],
+   "examples": [
+    {
+     "text": "He was acclaimed as the best writer of the year.",
+     "translation": "Він був визнаний найкращим письменником року."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-19",
+   "term": "critique",
+   "translations": [
+    "рецензія",
+    "критикувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-20",
+   "term": "interpretation",
+   "translations": [
+    "інтерпретація"
+   ],
+   "examples": [
+    {
+     "text": "Every observation is an interpretation.",
+     "translation": "Будь-яке спостереження — це інтерпретація."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-21",
+   "term": "patron",
+   "translations": [
+    "меценат"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-artcriticism-en-uk-22",
+   "term": "connoisseur",
+   "translations": [
+    "знавець"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

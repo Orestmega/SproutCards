@@ -1,0 +1,312 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-psychology-en-uk",
+  "name": "B2 · Psychology",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "The mind and behaviour.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-psychology-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-psychology-en-uk-1",
+   "term": "behaviour",
+   "translations": [
+    "поведінка"
+   ],
+   "examples": [
+    {
+     "text": "I can't take his behaviour.",
+     "translation": "Я не сприймаю його поведінку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-2",
+   "term": "personality trait",
+   "translations": [
+    "риса характеру"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-3",
+   "term": "motivation",
+   "translations": [
+    "мотивація"
+   ],
+   "examples": [
+    {
+     "text": "He lacks motivation.",
+     "translation": "У нього недостатньо мотивації."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-4",
+   "term": "self-esteem",
+   "translations": [
+    "самооцінка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-5",
+   "term": "confidence",
+   "translations": [
+    "впевненість"
+   ],
+   "examples": [
+    {
+     "text": "He lacks confidence.",
+     "translation": "Йому не вистачає впевненості."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-6",
+   "term": "anxiety",
+   "translations": [
+    "тривожність"
+   ],
+   "examples": [
+    {
+     "text": "I have social anxiety.",
+     "translation": "У мене соціофобія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-7",
+   "term": "depression",
+   "translations": [
+    "депресія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-8",
+   "term": "therapy",
+   "translations": [
+    "терапія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-9",
+   "term": "therapist",
+   "translations": [
+    "терапевт (психолог)"
+   ],
+   "examples": [
+    {
+     "text": "I'm seeing a therapist.",
+     "translation": "Я ходжу на прийом до терапевта."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-10",
+   "term": "memory",
+   "translations": [
+    "пам'ять"
+   ],
+   "examples": [
+    {
+     "text": "Refresh my memory.",
+     "translation": "Нагадай-но мені."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-11",
+   "term": "perception",
+   "translations": [
+    "сприйняття"
+   ],
+   "examples": [
+    {
+     "text": "Our perception of beauty has changed over time.",
+     "translation": "Наше сприйняття краси з часом змінилося."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-12",
+   "term": "subconscious",
+   "translations": [
+    "підсвідомість"
+   ],
+   "examples": [
+    {
+     "text": "What is the subconscious?",
+     "translation": "Що таке підсвідомість?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-13",
+   "term": "instinct",
+   "translations": [
+    "інстинкт"
+   ],
+   "examples": [
+    {
+     "text": "The instinct of self-defense is inherent in any animal.",
+     "translation": "Інстинкт само-збереження є вродженою властивістю буь-якої тварини."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-14",
+   "term": "reaction",
+   "translations": [
+    "реакція"
+   ],
+   "examples": [
+    {
+     "text": "I had a similar reaction.",
+     "translation": "У мене була схожа реакція."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-15",
+   "term": "cope with",
+   "translations": [
+    "справлятися з"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-16",
+   "term": "overcome",
+   "translations": [
+    "долати"
+   ],
+   "examples": [
+    {
+     "text": "We'll overcome it.",
+     "translation": "Ми здолаємо це."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-17",
+   "term": "phobia",
+   "translations": [
+    "фобія"
+   ],
+   "examples": [
+    {
+     "text": "I have social phobia.",
+     "translation": "У мене соціофобія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-18",
+   "term": "emotional",
+   "translations": [
+    "емоційний"
+   ],
+   "examples": [
+    {
+     "text": "We are emotional creatures.",
+     "translation": "Ми емоційні створіння."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-19",
+   "term": "rational",
+   "translations": [
+    "раціональний"
+   ],
+   "examples": [
+    {
+     "text": "No one is rational.",
+     "translation": "Ніхто не є раціональним."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-20",
+   "term": "attitude",
+   "translations": [
+    "ставлення"
+   ],
+   "examples": [
+    {
+     "text": "My attitude towards him changed.",
+     "translation": "Моє відношення до нього змінилося."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-21",
+   "term": "peer pressure",
+   "translations": [
+    "тиск однолітків"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-psychology-en-uk-22",
+   "term": "trauma",
+   "translations": [
+    "травма (психологічна)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

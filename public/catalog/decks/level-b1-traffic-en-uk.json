@@ -1,0 +1,299 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-traffic-en-uk",
+  "name": "B1 · Roads and driving",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "On the road.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-traffic-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-traffic-en-uk-1",
+   "term": "driving licence",
+   "translations": [
+    "посвідчення водія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-2",
+   "term": "speed limit",
+   "translations": [
+    "обмеження швидкості"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-3",
+   "term": "motorway",
+   "translations": [
+    "автомагістраль"
+   ],
+   "examples": [
+    {
+     "text": "There's a traffic jam on the motorway.",
+     "translation": "На автомагістралі затор."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-4",
+   "term": "roundabout",
+   "translations": [
+    "кільцева розв'язка"
+   ],
+   "examples": [
+    {
+     "text": "He lost control of the car at a roundabout and it flipped.",
+     "translation": "Він не впорався з керуванням на кільцевому перехресті, і машина перекинулася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-5",
+   "term": "junction",
+   "translations": [
+    "перехрестя"
+   ],
+   "examples": [
+    {
+     "text": "This junction is dangerous.",
+     "translation": "Це перехрестя небезпечне."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-6",
+   "term": "lane",
+   "translations": [
+    "смуга (руху)"
+   ],
+   "examples": [
+    {
+     "text": "Stay in your lane.",
+     "translation": "Залишайся у своїй смузі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-7",
+   "term": "pavement",
+   "translations": [
+    "тротуар"
+   ],
+   "examples": [
+    {
+     "text": "The pavement is slippery.",
+     "translation": "Тротуар слизький."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-8",
+   "term": "pedestrian",
+   "translations": [
+    "пішохід"
+   ],
+   "examples": [
+    {
+     "text": "The bus driver didn't see the pedestrian.",
+     "translation": "Водій автобуса не бачив пішохода."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-9",
+   "term": "seat belt",
+   "translations": [
+    "пасок безпеки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-10",
+   "term": "brake",
+   "translations": [
+    "гальмо",
+    "гальмувати"
+   ],
+   "examples": [
+    {
+     "text": "The brake didn't work.",
+     "translation": "Гальма не спрацювали."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-11",
+   "term": "overtake",
+   "translations": [
+    "обганяти"
+   ],
+   "examples": [
+    {
+     "text": "You can't overtake that lorry now.",
+     "translation": "Цю вантажівку зараз не обігнати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-12",
+   "term": "reverse",
+   "translations": [
+    "задній хід",
+    "здавати назад"
+   ],
+   "examples": [
+    {
+     "text": "Put the car in reverse.",
+     "translation": "Переключись на задню передачу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-13",
+   "term": "fuel tank",
+   "translations": [
+    "бак"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-14",
+   "term": "rush hour",
+   "translations": [
+    "година пік"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-15",
+   "term": "speed camera",
+   "translations": [
+    "камера швидкості"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-16",
+   "term": "toll",
+   "translations": [
+    "плата за проїзд"
+   ],
+   "examples": [
+    {
+     "text": "Time takes its toll.",
+     "translation": "Роки беруть своє."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-17",
+   "term": "signpost",
+   "translations": [
+    "дорожній покажчик"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-18",
+   "term": "breakdown",
+   "translations": [
+    "поломка"
+   ],
+   "examples": [
+    {
+     "text": "Did your sister have a nervous breakdown?",
+     "translation": "У твоєї сестри був нервовий зрив?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-19",
+   "term": "tow",
+   "translations": [
+    "буксирувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-20",
+   "term": "parking ticket",
+   "translations": [
+    "штраф за паркування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-21",
+   "term": "commuter",
+   "translations": [
+    "той, хто їздить на роботу"
+   ],
+   "examples": [
+    {
+     "text": "Where can I find a commuter bus?",
+     "translation": "Як мені знайти приміський автобус?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-traffic-en-uk-22",
+   "term": "accelerate",
+   "translations": [
+    "прискорюватися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

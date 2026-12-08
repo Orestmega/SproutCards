@@ -1,0 +1,281 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-renting-en-uk",
+  "name": "B1 · Renting a home",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Flats, landlords and bills.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-renting-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-renting-en-uk-1",
+   "term": "rent",
+   "translations": [
+    "оренда",
+    "орендувати"
+   ],
+   "examples": [
+    {
+     "text": "I need to rent a car.",
+     "translation": "Мені потрібно взяти напрокат машину."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-2",
+   "term": "landlord",
+   "translations": [
+    "власник (житла)"
+   ],
+   "examples": [
+    {
+     "text": "Why did my sixty-year-old landlord buy a trampoline?",
+     "translation": "Навіщо ж мій шестидесятирічний домовласник придбав батут?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-3",
+   "term": "tenant",
+   "translations": [
+    "орендар"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-4",
+   "term": "flatmate",
+   "translations": [
+    "сусід по квартирі"
+   ],
+   "examples": [
+    {
+     "text": "My flatmate is too talkative.",
+     "translation": "Мій сусід по кімнаті занадто балакучий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-5",
+   "term": "lease",
+   "translations": [
+    "договір оренди"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-6",
+   "term": "furnished",
+   "translations": [
+    "мебльований"
+   ],
+   "examples": [
+    {
+     "text": "The room is fully furnished.",
+     "translation": "Кімната повністю мебльована."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-7",
+   "term": "unfurnished",
+   "translations": [
+    "без меблів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-8",
+   "term": "move in",
+   "translations": [
+    "в'їжджати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-9",
+   "term": "move out",
+   "translations": [
+    "виїжджати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-10",
+   "term": "estate agent",
+   "translations": [
+    "агент з нерухомості"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-11",
+   "term": "property",
+   "translations": [
+    "нерухомість",
+    "власність"
+   ],
+   "examples": [
+    {
+     "text": "Property is theft.",
+     "translation": "Власність є крадіжка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-12",
+   "term": "detached house",
+   "translations": [
+    "окремий будинок"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-13",
+   "term": "terraced house",
+   "translations": [
+    "будинок у ряду"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-14",
+   "term": "studio flat",
+   "translations": [
+    "квартира-студія"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-15",
+   "term": "utility bills",
+   "translations": [
+    "комунальні платежі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-16",
+   "term": "electricity",
+   "translations": [
+    "електрика"
+   ],
+   "examples": [
+    {
+     "text": "I received my electricity bill.",
+     "translation": "Я отримав рахунок за електроенергію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-17",
+   "term": "maintenance",
+   "translations": [
+    "обслуговування",
+    "ремонт"
+   ],
+   "examples": [
+    {
+     "text": "The maintenance of the house costs a lot.",
+     "translation": "Утримання будинку обходиться в копієчку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-18",
+   "term": "leak",
+   "translations": [
+    "протікання",
+    "протікати"
+   ],
+   "examples": [
+    {
+     "text": "I've found the leak.",
+     "translation": "Я знайшов течу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-19",
+   "term": "spacious",
+   "translations": [
+    "просторий"
+   ],
+   "examples": [
+    {
+     "text": "The room was fairly spacious.",
+     "translation": "Кімната була доволі простора."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-20",
+   "term": "cosy",
+   "translations": [
+    "затишний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-renting-en-uk-21",
+   "term": "location",
+   "translations": [
+    "розташування"
+   ],
+   "examples": [
+    {
+     "text": "She asked about the location of the house.",
+     "translation": "Вона запитала про місце розташування будинку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

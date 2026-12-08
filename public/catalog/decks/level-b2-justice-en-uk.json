@@ -1,0 +1,315 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-justice-en-uk",
+  "name": "B2 · Law and justice",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Courts, trials and rights.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-justice-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-justice-en-uk-1",
+   "term": "trial",
+   "translations": [
+    "судовий процес"
+   ],
+   "examples": [
+    {
+     "text": "It was just a trial balloon.",
+     "translation": "Це була просто пробна куля."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-2",
+   "term": "jury",
+   "translations": [
+    "присяжні"
+   ],
+   "examples": [
+    {
+     "text": "It took the jury less than three hours to reach a verdict.",
+     "translation": "Для ухвалення вердикту присяжним знадобилося менше трьох годин."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-3",
+   "term": "lawyer's fee",
+   "translations": [
+    "гонорар адвоката"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-4",
+   "term": "defendant",
+   "translations": [
+    "відповідач",
+    "підсудний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-5",
+   "term": "prosecute",
+   "translations": [
+    "притягати до суду"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-6",
+   "term": "sentence",
+   "translations": [
+    "вирок",
+    "засудити"
+   ],
+   "examples": [
+    {
+     "text": "What's a sentence?",
+     "translation": "Що таке речення?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-7",
+   "term": "verdict",
+   "translations": [
+    "вердикт"
+   ],
+   "examples": [
+    {
+     "text": "I agreed with the verdict.",
+     "translation": "Я погодився з вердиктом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-8",
+   "term": "appeal",
+   "translations": [
+    "апеляція",
+    "оскаржувати"
+   ],
+   "examples": [
+    {
+     "text": "The students were animated by the agitator's appeal.",
+     "translation": "Студенти були пожвавлені закликами агітатора."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-9",
+   "term": "convict",
+   "translations": [
+    "засудити",
+    "засуджений"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-10",
+   "term": "accuse",
+   "translations": [
+    "звинувачувати"
+   ],
+   "examples": [
+    {
+     "text": "Why do you accuse my son?",
+     "translation": "Чому ти звинувачуєш мого сина?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-11",
+   "term": "charge",
+   "translations": [
+    "звинувачення",
+    "висунути обвинувачення"
+   ],
+   "examples": [
+    {
+     "text": "Who was in charge?",
+     "translation": "Хто був відповідальним?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-12",
+   "term": "legal",
+   "translations": [
+    "законний",
+    "правовий"
+   ],
+   "examples": [
+    {
+     "text": "How legal is that?",
+     "translation": "Наскільки це законно?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-13",
+   "term": "lawsuit",
+   "translations": [
+    "позов"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-14",
+   "term": "sue",
+   "translations": [
+    "подати до суду"
+   ],
+   "examples": [
+    {
+     "text": "You should sue them.",
+     "translation": "Мусиш подати на них у суд."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-15",
+   "term": "rule",
+   "translations": [
+    "правило",
+    "ухвалювати"
+   ],
+   "examples": [
+    {
+     "text": "You broke the rule.",
+     "translation": "Ти порушив правило."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-16",
+   "term": "obey",
+   "translations": [
+    "підкорятися"
+   ],
+   "examples": [
+    {
+     "text": "Always obey your father.",
+     "translation": "Завжди слухайся свого батька."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-17",
+   "term": "break the law",
+   "translations": [
+    "порушити закон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-18",
+   "term": "punishment",
+   "translations": [
+    "покарання"
+   ],
+   "examples": [
+    {
+     "text": "He deserves the punishment.",
+     "translation": "Він заслуговує на покарання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-19",
+   "term": "justice",
+   "translations": [
+    "справедливість",
+    "правосуддя"
+   ],
+   "examples": [
+    {
+     "text": "She wants justice.",
+     "translation": "Вона хоче справедливості."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-20",
+   "term": "testify",
+   "translations": [
+    "давати свідчення"
+   ],
+   "examples": [
+    {
+     "text": "Sami has agreed to testify.",
+     "translation": "Самі погодився свідчити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-21",
+   "term": "release",
+   "translations": [
+    "звільнити (з-під варти)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-justice-en-uk-22",
+   "term": "bail",
+   "translations": [
+    "застава"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

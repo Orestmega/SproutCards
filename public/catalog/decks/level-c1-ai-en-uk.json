@@ -1,0 +1,254 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-c1-ai-en-uk",
+  "name": "C1 · Technology and AI",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Computing and its effects.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-c1-ai-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-c1-ai-en-uk-1",
+   "term": "algorithm",
+   "translations": [
+    "алгоритм"
+   ],
+   "examples": [
+    {
+     "text": "It's a complex algorithm.",
+     "translation": "Це складний алгоритм."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-2",
+   "term": "machine learning",
+   "translations": [
+    "машинне навчання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-3",
+   "term": "neural network",
+   "translations": [
+    "нейронна мережа"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-4",
+   "term": "dataset",
+   "translations": [
+    "набір даних"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-5",
+   "term": "encryption",
+   "translations": [
+    "шифрування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-6",
+   "term": "surveillance",
+   "translations": [
+    "стеження",
+    "нагляд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-7",
+   "term": "automate",
+   "translations": [
+    "автоматизувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-8",
+   "term": "disruptive",
+   "translations": [
+    "руйнівний (для ринку)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-9",
+   "term": "interface",
+   "translations": [
+    "інтерфейс"
+   ],
+   "examples": [
+    {
+     "text": "This program has an unintuitive user interface.",
+     "translation": "Ця програма має неінтуїтивний інтерфейс користувача."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-10",
+   "term": "bandwidth",
+   "translations": [
+    "пропускна здатність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-11",
+   "term": "computational",
+   "translations": [
+    "обчислювальний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-12",
+   "term": "scalable",
+   "translations": [
+    "масштабований"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-13",
+   "term": "user data",
+   "translations": [
+    "дані користувачів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-14",
+   "term": "privacy breach",
+   "translations": [
+    "порушення конфіденційності"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-15",
+   "term": "open source",
+   "translations": [
+    "відкритий код"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-16",
+   "term": "digital divide",
+   "translations": [
+    "цифровий розрив"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-17",
+   "term": "augmented reality",
+   "translations": [
+    "доповнена реальність"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-18",
+   "term": "biometric",
+   "translations": [
+    "біометричний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-19",
+   "term": "obsolescence",
+   "translations": [
+    "застарівання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-20",
+   "term": "malfunction",
+   "translations": [
+    "збій",
+    "не працювати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-21",
+   "term": "glitch",
+   "translations": [
+    "збій (дрібний)"
+   ],
+   "examples": [
+    {
+     "text": "I think it might be a glitch.",
+     "translation": "Гадаю, це може бути глюком."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-c1-ai-en-uk-22",
+   "term": "infrastructure upgrade",
+   "translations": [
+    "оновлення інфраструктури"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

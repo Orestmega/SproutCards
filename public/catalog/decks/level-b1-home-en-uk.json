@@ -1,0 +1,321 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-home-en-uk",
+  "name": "B1 · Around the house",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Fixing and improving your home.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-home-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-home-en-uk-1",
+   "term": "decorate a room",
+   "translations": [
+    "робити ремонт у кімнаті"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-2",
+   "term": "paint",
+   "translations": [
+    "фарба",
+    "фарбувати"
+   ],
+   "examples": [
+    {
+     "text": "Use acrylic paint.",
+     "translation": "Скористайся акриловою фарбою."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-3",
+   "term": "wallpaper",
+   "translations": [
+    "шпалери"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-4",
+   "term": "drill",
+   "translations": [
+    "дриль",
+    "свердлити"
+   ],
+   "examples": [
+    {
+     "text": "You know the drill.",
+     "translation": "Ти знаєш, що робити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-5",
+   "term": "hammer",
+   "translations": [
+    "молоток"
+   ],
+   "examples": [
+    {
+     "text": "Hand me that hammer.",
+     "translation": "Подай мені он той молоток."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-6",
+   "term": "nail",
+   "translations": [
+    "цвях"
+   ],
+   "examples": [
+    {
+     "text": "A nail punctured the tire.",
+     "translation": "Шину пробив цвях."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-7",
+   "term": "screw",
+   "translations": [
+    "гвинт",
+    "шуруп"
+   ],
+   "examples": [
+    {
+     "text": "Go screw yourself!",
+     "translation": "Іди на хуй!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-8",
+   "term": "ladder",
+   "translations": [
+    "драбина"
+   ],
+   "examples": [
+    {
+     "text": "I need the ladder.",
+     "translation": "Мені потрібна ця драбина."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-9",
+   "term": "tool",
+   "translations": [
+    "інструмент"
+   ],
+   "examples": [
+    {
+     "text": "This tool is good for nothing.",
+     "translation": "Цей інструмент ні до чого не придатний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-10",
+   "term": "toolbox",
+   "translations": [
+    "ящик з інструментами"
+   ],
+   "examples": [
+    {
+     "text": "My toolbox is in the trunk.",
+     "translation": "Мої інструменти у багажнику."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-11",
+   "term": "fix",
+   "translations": [
+    "лагодити"
+   ],
+   "examples": [
+    {
+     "text": "I'm in a real fix.",
+     "translation": "У мене великі проблеми."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-12",
+   "term": "replace",
+   "translations": [
+    "замінювати"
+   ],
+   "examples": [
+    {
+     "text": "They can't replace you.",
+     "translation": "Вони не можуть замінити тебе."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-13",
+   "term": "install",
+   "translations": [
+    "встановлювати"
+   ],
+   "examples": [
+    {
+     "text": "The man tried to install his own antenna.",
+     "translation": "Чоловік спробував установити власну антену."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-14",
+   "term": "pipe",
+   "translations": [
+    "труба"
+   ],
+   "examples": [
+    {
+     "text": "This isn't a pipe.",
+     "translation": "Це не трубка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-15",
+   "term": "wire",
+   "translations": [
+    "дріт"
+   ],
+   "examples": [
+    {
+     "text": "This cage is made of wire.",
+     "translation": "Ця клітка зроблена з дроту."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-16",
+   "term": "bulb",
+   "translations": [
+    "лампочка"
+   ],
+   "examples": [
+    {
+     "text": "The light bulb burned out.",
+     "translation": "Лампочка перегоріла."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-17",
+   "term": "lock",
+   "translations": [
+    "замок",
+    "замикати"
+   ],
+   "examples": [
+    {
+     "text": "I picked the lock.",
+     "translation": "Я відімкнув замóк без ключа."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-18",
+   "term": "alarm system",
+   "translations": [
+    "сигналізація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-19",
+   "term": "garden shed",
+   "translations": [
+    "садовий сарай"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-20",
+   "term": "lawn",
+   "translations": [
+    "газон"
+   ],
+   "examples": [
+    {
+     "text": "I'm watering the lawn.",
+     "translation": "Я поливаю газон."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-21",
+   "term": "mow the lawn",
+   "translations": [
+    "косити газон"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-home-en-uk-22",
+   "term": "DIY",
+   "translations": [
+    "зроби сам (ремонт своїми руками)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

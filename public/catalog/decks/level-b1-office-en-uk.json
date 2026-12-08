@@ -1,0 +1,295 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-office-en-uk",
+  "name": "B1 · At the office",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Everyday work words.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-office-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-office-en-uk-1",
+   "term": "deadline",
+   "translations": [
+    "кінцевий термін"
+   ],
+   "examples": [
+    {
+     "text": "The deadline was yesterday.",
+     "translation": "Останній термін був учора."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-2",
+   "term": "department",
+   "translations": [
+    "відділ"
+   ],
+   "examples": [
+    {
+     "text": "That's your department.",
+     "translation": "Це твій відділ."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-3",
+   "term": "employee",
+   "translations": [
+    "працівник"
+   ],
+   "examples": [
+    {
+     "text": "I was employee of the year for three years.",
+     "translation": "Я був працівником року протягом трьох років."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-4",
+   "term": "employer",
+   "translations": [
+    "роботодавець"
+   ],
+   "examples": [
+    {
+     "text": "You should speak with your employer.",
+     "translation": "Тобі слід поговорити зі своїм роботодавцем."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-5",
+   "term": "staff",
+   "translations": [
+    "персонал"
+   ],
+   "examples": [
+    {
+     "text": "Is the staff professional?",
+     "translation": "Чи персонал професійний?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-6",
+   "term": "client",
+   "translations": [
+    "клієнт"
+   ],
+   "examples": [
+    {
+     "text": "I'm with a client.",
+     "translation": "Я з клієнтом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-7",
+   "term": "contract",
+   "translations": [
+    "контракт",
+    "договір"
+   ],
+   "examples": [
+    {
+     "text": "The contract was signed.",
+     "translation": "Контракт було підписано."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-8",
+   "term": "agenda",
+   "translations": [
+    "порядок денний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-9",
+   "term": "presentation",
+   "translations": [
+    "презентація"
+   ],
+   "examples": [
+    {
+     "text": "This presentation is really good.",
+     "translation": "Ця презентація дійсно хороша."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-10",
+   "term": "schedule a meeting",
+   "translations": [
+    "призначити зустріч"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-11",
+   "term": "attend",
+   "translations": [
+    "відвідувати",
+    "бути присутнім"
+   ],
+   "examples": [
+    {
+     "text": "To attend is important!",
+     "translation": "Важливо взяти участь!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-12",
+   "term": "colleague's desk",
+   "translations": [
+    "робоче місце колеги"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-13",
+   "term": "overtime",
+   "translations": [
+    "понаднормова робота"
+   ],
+   "examples": [
+    {
+     "text": "I don't get paid overtime.",
+     "translation": "Мені не платять понаднормові."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-14",
+   "term": "shift",
+   "translations": [
+    "зміна (робоча)"
+   ],
+   "examples": [
+    {
+     "text": "My shift ends at five.",
+     "translation": "Моя зміна закінчується о п'ятій."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-15",
+   "term": "promotion",
+   "translations": [
+    "підвищення (на посаді)"
+   ],
+   "examples": [
+    {
+     "text": "I got a promotion.",
+     "translation": "Мене підвищили."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-16",
+   "term": "pay rise",
+   "translations": [
+    "підвищення зарплати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-17",
+   "term": "part-time",
+   "translations": [
+    "неповний робочий день"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-18",
+   "term": "full-time",
+   "translations": [
+    "повний робочий день"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-19",
+   "term": "retire",
+   "translations": [
+    "виходити на пенсію"
+   ],
+   "examples": [
+    {
+     "text": "When did you retire?",
+     "translation": "Коли ви пішли на пенсію?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-20",
+   "term": "responsible for",
+   "translations": [
+    "відповідальний за"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-office-en-uk-21",
+   "term": "in charge of",
+   "translations": [
+    "керує",
+    "відповідає за"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

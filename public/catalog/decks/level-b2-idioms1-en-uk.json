@@ -1,0 +1,237 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-idioms1-en-uk",
+  "name": "B2 · Idioms 1",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Everyday English idioms.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-idioms1-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-idioms1-en-uk-1",
+   "term": "a piece of cake",
+   "translations": [
+    "простіше простого"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-2",
+   "term": "break the ice",
+   "translations": [
+    "розтопити лід (почати розмову)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-3",
+   "term": "under the weather",
+   "translations": [
+    "нездужати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-4",
+   "term": "hit the books",
+   "translations": [
+    "сісти за книжки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-5",
+   "term": "on cloud nine",
+   "translations": [
+    "на сьомому небі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-6",
+   "term": "cost an arm and a leg",
+   "translations": [
+    "коштувати шалені гроші"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-7",
+   "term": "once in a blue moon",
+   "translations": [
+    "дуже рідко"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-8",
+   "term": "call it a day",
+   "translations": [
+    "на сьогодні досить"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-9",
+   "term": "spill the beans",
+   "translations": [
+    "вибовкати секрет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-10",
+   "term": "the last straw",
+   "translations": [
+    "остання крапля"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-11",
+   "term": "a blessing in disguise",
+   "translations": [
+    "не було б щастя, та нещастя допомогло"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-12",
+   "term": "get cold feet",
+   "translations": [
+    "злякатися в останню мить"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-13",
+   "term": "let the cat out of the bag",
+   "translations": [
+    "видати таємницю"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-14",
+   "term": "in hot water",
+   "translations": [
+    "у халепі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-15",
+   "term": "keep an eye on",
+   "translations": [
+    "наглядати за"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-16",
+   "term": "over the moon",
+   "translations": [
+    "невимовно щасливий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-17",
+   "term": "pull someone's leg",
+   "translations": [
+    "розігрувати когось"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-18",
+   "term": "see eye to eye",
+   "translations": [
+    "дотримуватися однієї думки"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-19",
+   "term": "a drop in the ocean",
+   "translations": [
+    "крапля в морі"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-20",
+   "term": "by heart",
+   "translations": [
+    "напам'ять"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-21",
+   "term": "out of the blue",
+   "translations": [
+    "як грім серед ясного неба"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-idioms1-en-uk-22",
+   "term": "no pain, no gain",
+   "translations": [
+    "без праці нема вигоди"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

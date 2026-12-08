@@ -1,0 +1,289 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b1-interview-en-uk",
+  "name": "B1 · Job interviews",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Looking for a job.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b1-interview-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b1-interview-en-uk-1",
+   "term": "CV",
+   "translations": [
+    "резюме"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-2",
+   "term": "cover letter",
+   "translations": [
+    "супровідний лист"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-3",
+   "term": "vacancy",
+   "translations": [
+    "вакансія"
+   ],
+   "examples": [
+    {
+     "text": "Do you have a vacancy?",
+     "translation": "У вас є вакансія?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-4",
+   "term": "candidate",
+   "translations": [
+    "кандидат"
+   ],
+   "examples": [
+    {
+     "text": "We voted for the candidate.",
+     "translation": "Ми проголосовули за цього кандидата."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-5",
+   "term": "application form",
+   "translations": [
+    "анкета",
+    "заява"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-6",
+   "term": "interviewer",
+   "translations": [
+    "інтерв'юер"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-7",
+   "term": "experience",
+   "translations": [
+    "досвід"
+   ],
+   "examples": [
+    {
+     "text": "I lack experience.",
+     "translation": "Мені бракує досвіду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-8",
+   "term": "skill",
+   "translations": [
+    "навичка"
+   ],
+   "examples": [
+    {
+     "text": "Critical thinking is an important skill for any career.",
+     "translation": "Критичне мислення — це необхідне вміння для будь-якої кар'єри."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-9",
+   "term": "qualification",
+   "translations": [
+    "кваліфікація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-10",
+   "term": "strength",
+   "translations": [
+    "сильна сторона"
+   ],
+   "examples": [
+    {
+     "text": "Strength in unity.",
+     "translation": "В єдності сила."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-11",
+   "term": "weakness",
+   "translations": [
+    "слабка сторона"
+   ],
+   "examples": [
+    {
+     "text": "Overcome weakness.",
+     "translation": "Подолай слабкість!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-12",
+   "term": "reference",
+   "translations": [
+    "рекомендація"
+   ],
+   "examples": [
+    {
+     "text": "With reference to your request, I will support.",
+     "translation": "Стосовно Вашого запиту, то я підтримаю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-13",
+   "term": "hire",
+   "translations": [
+    "наймати"
+   ],
+   "examples": [
+    {
+     "text": "We should hire her.",
+     "translation": "Нам потрібно взяти її на роботу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-14",
+   "term": "unemployed",
+   "translations": [
+    "безробітний"
+   ],
+   "examples": [
+    {
+     "text": "They're unemployed.",
+     "translation": "Вони безробітні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-15",
+   "term": "trainee",
+   "translations": [
+    "стажист"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-16",
+   "term": "internship",
+   "translations": [
+    "стажування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-17",
+   "term": "probation",
+   "translations": [
+    "випробувальний термін"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-18",
+   "term": "benefits",
+   "translations": [
+    "пільги"
+   ],
+   "examples": [
+    {
+     "text": "Who benefits from it?",
+     "translation": "Кому це вигідно?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-19",
+   "term": "job offer",
+   "translations": [
+    "пропозиція роботи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-20",
+   "term": "negotiate",
+   "translations": [
+    "домовлятися",
+    "вести переговори"
+   ],
+   "examples": [
+    {
+     "text": "I don't negotiate.",
+     "translation": "Я не веду переговорів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b1-interview-en-uk-21",
+   "term": "achievement",
+   "translations": [
+    "досягнення"
+   ],
+   "examples": [
+    {
+     "text": "What an achievement!",
+     "translation": "Яке досягнення!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

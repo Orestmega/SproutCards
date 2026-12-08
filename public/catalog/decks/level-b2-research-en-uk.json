@@ -1,0 +1,294 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-research-en-uk",
+  "name": "B2 · Science and research",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "How scientists work.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-research-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-research-en-uk-1",
+   "term": "hypothesis",
+   "translations": [
+    "гіпотеза"
+   ],
+   "examples": [
+    {
+     "text": "Is it a hypothesis?",
+     "translation": "Це гіпотеза?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-2",
+   "term": "analysis",
+   "translations": [
+    "аналіз"
+   ],
+   "examples": [
+    {
+     "text": "Your analysis is correct.",
+     "translation": "Ваш аналіз правильний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-3",
+   "term": "analyse",
+   "translations": [
+    "аналізувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-4",
+   "term": "evidence-based",
+   "translations": [
+    "доказовий"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-5",
+   "term": "sample",
+   "translations": [
+    "зразок",
+    "вибірка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-6",
+   "term": "survey",
+   "translations": [
+    "опитування"
+   ],
+   "examples": [
+    {
+     "text": "In the absence of sufficient data, the survey was given up.",
+     "translation": "Через відсутність достатніх даних дослідження було скасовано."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-7",
+   "term": "findings",
+   "translations": [
+    "результати (дослідження)"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-8",
+   "term": "conclusion",
+   "translations": [
+    "висновок"
+   ],
+   "examples": [
+    {
+     "text": "The conclusion is simple.",
+     "translation": "Висновок простий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-9",
+   "term": "observe",
+   "translations": [
+    "спостерігати"
+   ],
+   "examples": [
+    {
+     "text": "I like to observe people.",
+     "translation": "Мені подобається спостерігати за людьми."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-10",
+   "term": "observation",
+   "translations": [
+    "спостереження"
+   ],
+   "examples": [
+    {
+     "text": "Science rests upon observation.",
+     "translation": "Наука ґрунтується на спостереженні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-11",
+   "term": "method",
+   "translations": [
+    "метод"
+   ],
+   "examples": [
+    {
+     "text": "Our method is simple.",
+     "translation": "Наш метод простий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-12",
+   "term": "variable",
+   "translations": [
+    "змінна"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-13",
+   "term": "accurate",
+   "translations": [
+    "точний"
+   ],
+   "examples": [
+    {
+     "text": "My watch is accurate.",
+     "translation": "Мій годинник точний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-14",
+   "term": "reliable data",
+   "translations": [
+    "надійні дані"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-15",
+   "term": "breakthrough",
+   "translations": [
+    "прорив"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-16",
+   "term": "researcher",
+   "translations": [
+    "дослідник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-17",
+   "term": "journal",
+   "translations": [
+    "журнал (науковий)"
+   ],
+   "examples": [
+    {
+     "text": "Do you keep a journal?",
+     "translation": "Ти ведеш журнал?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-18",
+   "term": "peer review",
+   "translations": [
+    "рецензування"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-19",
+   "term": "funding",
+   "translations": [
+    "фінансування"
+   ],
+   "examples": [
+    {
+     "text": "Who's funding the project?",
+     "translation": "Хто фінансує проект?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-20",
+   "term": "trial run",
+   "translations": [
+    "пробний запуск"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-21",
+   "term": "investigate",
+   "translations": [
+    "досліджувати",
+    "розслідувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-research-en-uk-22",
+   "term": "significant",
+   "translations": [
+    "значущий"
+   ],
+   "examples": [
+    {
+     "text": "This is a significant finding.",
+     "translation": "Це важливе відкриття."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

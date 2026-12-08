@@ -1,0 +1,279 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-b2-treatment-en-uk",
+  "name": "B2 · Medical treatment",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Hospitals and treatment.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-b2-treatment-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-b2-treatment-en-uk-1",
+   "term": "diagnosis",
+   "translations": [
+    "діагноз"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-2",
+   "term": "diagnose",
+   "translations": [
+    "діагностувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-3",
+   "term": "specialist",
+   "translations": [
+    "фахівець"
+   ],
+   "examples": [
+    {
+     "text": "What did the specialist say?",
+     "translation": "Що сказав спеціаліст?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-4",
+   "term": "surgeon",
+   "translations": [
+    "хірург"
+   ],
+   "examples": [
+    {
+     "text": "I want to be a surgeon.",
+     "translation": "Я хочу бути хірургом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-5",
+   "term": "ward",
+   "translations": [
+    "палата"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-6",
+   "term": "intensive care",
+   "translations": [
+    "реанімація"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-7",
+   "term": "transplant",
+   "translations": [
+    "трансплантація"
+   ],
+   "examples": [
+    {
+     "text": "I need a kidney transplant.",
+     "translation": "Мені потрібна пересадка нирки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-8",
+   "term": "anaesthetic",
+   "translations": [
+    "анестезія",
+    "знеболювальне"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-9",
+   "term": "stitches",
+   "translations": [
+    "шви"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-10",
+   "term": "X-ray",
+   "translations": [
+    "рентген"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-11",
+   "term": "scan",
+   "translations": [
+    "сканування",
+    "обстеження"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-12",
+   "term": "chronic",
+   "translations": [
+    "хронічний"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-13",
+   "term": "acute",
+   "translations": [
+    "гострий (стан)"
+   ],
+   "examples": [
+    {
+     "text": "You have very acute hearing.",
+     "translation": "У тебе дуже гострий слух."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-14",
+   "term": "contagious",
+   "translations": [
+    "заразний"
+   ],
+   "examples": [
+    {
+     "text": "You're contagious.",
+     "translation": "Ти заразний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-15",
+   "term": "symptoms appear",
+   "translations": [
+    "з'являються симптоми"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-16",
+   "term": "dose",
+   "translations": [
+    "доза"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-17",
+   "term": "painkiller",
+   "translations": [
+    "знеболювальне"
+   ],
+   "examples": [
+    {
+     "text": "I need a stronger painkiller.",
+     "translation": "Мені потрібне дієвіше знеболююче."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-18",
+   "term": "antibiotic",
+   "translations": [
+    "антибіотик"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-19",
+   "term": "recovery",
+   "translations": [
+    "одужання"
+   ],
+   "examples": [
+    {
+     "text": "I wish you a quick recovery.",
+     "translation": "Бажаю тобі швидкого одужання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-20",
+   "term": "rehabilitation centre",
+   "translations": [
+    "реабілітаційний центр"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-21",
+   "term": "first aid",
+   "translations": [
+    "перша допомога"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-b2-treatment-en-uk-22",
+   "term": "consult",
+   "translations": [
+    "консультуватися"
+   ],
+   "examples": [
+    {
+     "text": "Consult your pharmacist.",
+     "translation": "Проконсультуйся зі своїм аптекарем."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}
