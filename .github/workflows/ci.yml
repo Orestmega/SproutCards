@@ -3,6 +3,10 @@ on:
   pull_request:
   push:
     branches: [main]
+# a new push replaces the checks of the previous one that are still waiting or running
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   checks:
     runs-on: ubuntu-latest
