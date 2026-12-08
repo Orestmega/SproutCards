@@ -329,8 +329,6 @@ export const en = {
   'stats.chartLabel': 'Reviews per day over the last {days} days',
   'stats.dayReviews': '{date}: {count}',
   'stats.decks': 'Progress by deck',
-  'stats.learnedHint':
-    'A word is learned after its first clean answer (a leaf); after 2 correct reviews in a row it becomes a bush.',
   'stats.empty.title': 'No statistics yet',
   'stats.empty.text': 'Study a few cards and your numbers will appear here.',
   'error.crash.title': 'Something went wrong',
@@ -444,7 +442,6 @@ export const en = {
   'settings.sound': 'Sounds for answers',
   'settings.haptics': 'Vibration',
   'settings.autoSpeak': 'Read each word aloud automatically',
-  'stats.garden': 'Your garden',
   'stats.bestStreak': 'Longest streak',
   'stats.forecast': 'Reviews, next 7 days',
   'stats.achievements': 'Achievements',

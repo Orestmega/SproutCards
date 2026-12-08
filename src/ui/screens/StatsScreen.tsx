@@ -1,13 +1,11 @@
 import { deckName } from '../../core/catalog';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Link } from 'react-router-dom';
-import { GROWTH_STAGES, growthCounts } from '../../core/garden';
+import { bestRepsByCard } from '../../core/garden';
 import { heatmapWeeks, reviewForecast } from '../../core/habit';
 import { accuracy } from '../../core/stats';
 import { useI18n } from '../../i18n';
 import { useState } from 'react';
 import { useRepo } from '../AppProviders';
-import { GrowthBar, GrowthLegend } from '../components/GrowthBar';
 import { Icon } from '../components/Icons';
 import { PageHeader } from '../components/Layout';
 import { EmptyState } from '../components/Notice';
@@ -34,13 +32,18 @@ export function StatsScreen() {
 
   const { now, decks, cardIdsByDeck, progress, logs, totalReviews } = data;
   const times = logs.map((log) => log.at);
-  const perDeck = decks.map((deck) => ({
-    deck,
-    growth: growthCounts(cardIdsByDeck[deck.id] ?? [], progress),
-  }));
-  const growth = growthCounts(Object.values(cardIdsByDeck).flat(), progress);
+  // learned = answered right at least once (the same rule as the rank and the flowers)
+  const best = bestRepsByCard(progress);
+  const perDeck = decks.map((deck) => {
+    const ids = cardIdsByDeck[deck.id] ?? [];
+    return {
+      deck,
+      total: ids.length,
+      learned: ids.filter((id) => (best.get(id) ?? 0) >= 1).length,
+    };
+  });
   const { achievements } = garden;
-  const best = garden.facts.bestStreak;
+  const bestStreak = garden.facts.bestStreak;
   const reached = achievements.filter((a) => a.done).length;
   const achievementsBlock = (
     <section className="section" aria-labelledby="stats-achievements">
@@ -111,19 +114,9 @@ export function StatsScreen() {
     <>
       <PageHeader title={t('stats.title')} />
 
-      <section className="card stack" aria-labelledby="stats-garden">
-        <h2 className="section__title" id="stats-garden">
-          {t('stats.garden')}
-        </h2>
-        <GrowthBar growth={growth} />
-        <GrowthLegend growth={growth} />
-        <p className="muted">{t('stats.learnedHint')}</p>
-        <Link to="/garden">{t('garden.open')}</Link>
-      </section>
-
       <div className="stats stats--two" role="group" aria-label={t('stats.numbers')}>
         <Stat value={String(garden.streak.current)} label={t('stats.streak')} />
-        <Stat value={String(best)} label={t('stats.bestStreak')} />
+        <Stat value={String(bestStreak)} label={t('stats.bestStreak')} />
         <Stat value={String(totalReviews)} label={t('stats.reviews')} />
         <Stat
           value={weekAccuracy === null ? '–' : percent.format(weekAccuracy)}
@@ -209,15 +202,14 @@ export function StatsScreen() {
             {t('stats.decks')}
           </h2>
           <ul className="list">
-            {perDeck.map(({ deck, growth: deckGrowth }) => (
+            {perDeck.map(({ deck, total, learned }) => (
               <li className="list-row stages-row" key={deck.id}>
                 <strong className="list-row__title">{deckName(deck, language)}</strong>
-                <GrowthBar growth={deckGrowth} />
-                <span className="muted">
-                  {GROWTH_STAGES.map(
-                    (stage) => `${t(`growth.${stage}`)}: ${deckGrowth[stage]}`,
-                  ).join(' · ')}
-                </span>
+                <ProgressBar
+                  value={total === 0 ? 0 : learned / total}
+                  label={t('deck.grown', { learned, total })}
+                />
+                <span className="muted">{t('deck.grown', { learned, total })}</span>
               </li>
             ))}
           </ul>

@@ -351,8 +351,6 @@ export const uk: Record<Keys, string> & Record<string, string> = {
   'stats.chartLabel': 'Повторень на день за останні {days} днів',
   'stats.dayReviews': '{date}: {count}',
   'stats.decks': 'Прогрес за колодами',
-  'stats.learnedHint':
-    'Слово вивчене після першої відповіді без помилок (листочок); після 2 правильних повторень поспіль воно стає кущиком.',
   'stats.empty.title': 'Статистики ще немає',
   'stats.empty.text': 'Повчи кілька карток, і тут з’являться твої числа.',
   'error.crash.title': 'Щось пішло не так',
@@ -471,7 +469,6 @@ export const uk: Record<Keys, string> & Record<string, string> = {
   'settings.sound': 'Звуки відповідей',
   'settings.haptics': 'Вібрація',
   'settings.autoSpeak': 'Читати кожне слово вголос автоматично',
-  'stats.garden': 'Твій сад',
   'stats.bestStreak': 'Найдовша серія',
   'stats.forecast': 'Повторення на 7 днів',
   'stats.achievements': 'Досягнення',
