@@ -267,6 +267,606 @@
    "file": "decks/topic-verbs-en-uk.json",
    "attribution": "attribution/topic-verbs-en-uk.tsv",
    "reviewed": false
+  },
+  {
+   "id": "level-a2-routine-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Daily routine",
+    "uk": "A2 · Розпорядок дня"
+   },
+   "description": {
+    "en": "From waking up to going to bed.",
+    "uk": "Від пробудження до сну."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 17,
+   "file": "decks/level-a2-routine-en-uk.json",
+   "attribution": "attribution/level-a2-routine-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-cooking-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Cooking",
+    "uk": "A2 · Готування"
+   },
+   "description": {
+    "en": "Ways to cook and what you need.",
+    "uk": "Як готувати і що для цього треба."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 19,
+   "file": "decks/level-a2-cooking-en-uk.json",
+   "attribution": "attribution/level-a2-cooking-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-shopping-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Shopping",
+    "uk": "A2 · Покупки"
+   },
+   "description": {
+    "en": "In shops and at the till.",
+    "uk": "У магазинах і на касі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 16,
+   "file": "decks/level-a2-shopping-en-uk.json",
+   "attribution": "attribution/level-a2-shopping-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-clothes-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Clothes",
+    "uk": "A2 · Одяг"
+   },
+   "description": {
+    "en": "What we wear every day.",
+    "uk": "Що ми носимо щодня."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 21,
+   "file": "decks/level-a2-clothes-en-uk.json",
+   "attribution": "attribution/level-a2-clothes-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-furniture-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Furniture and rooms",
+    "uk": "A2 · Меблі й кімнати"
+   },
+   "description": {
+    "en": "Things in a flat and where they stand.",
+    "uk": "Речі в квартирі й де вони стоять."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 17,
+   "file": "decks/level-a2-furniture-en-uk.json",
+   "attribution": "attribution/level-a2-furniture-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-relationships-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Friends and relationships",
+    "uk": "A2 · Друзі й стосунки"
+   },
+   "description": {
+    "en": "People close to you.",
+    "uk": "Близькі тобі люди."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 17,
+   "file": "decks/level-a2-relationships-en-uk.json",
+   "attribution": "attribution/level-a2-relationships-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-doctor-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · At the doctor's",
+    "uk": "A2 · У лікаря"
+   },
+   "description": {
+    "en": "Describing how you feel.",
+    "uk": "Як розповісти про самопочуття."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 16,
+   "file": "decks/level-a2-doctor-en-uk.json",
+   "attribution": "attribution/level-a2-doctor-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-celebrations-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Holidays and celebrations",
+    "uk": "A2 · Свята й урочистості"
+   },
+   "description": {
+    "en": "Parties, gifts and special days.",
+    "uk": "Вечірки, подарунки й особливі дні."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 15,
+   "file": "decks/level-a2-celebrations-en-uk.json",
+   "attribution": "attribution/level-a2-celebrations-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-transport-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Transport",
+    "uk": "A2 · Транспорт"
+   },
+   "description": {
+    "en": "Getting around town and further.",
+    "uk": "Як дістатися містом і далі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 20,
+   "exampleCount": 13,
+   "file": "decks/level-a2-transport-en-uk.json",
+   "attribution": "attribution/level-a2-transport-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-places-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Places in town",
+    "uk": "A2 · Місця в місті"
+   },
+   "description": {
+    "en": "Where to go and what is there.",
+    "uk": "Куди піти і що там є."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 14,
+   "file": "decks/level-a2-places-en-uk.json",
+   "attribution": "attribution/level-a2-places-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-school-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · School subjects",
+    "uk": "A2 · Шкільні предмети"
+   },
+   "description": {
+    "en": "Lessons and life at school.",
+    "uk": "Уроки й шкільне життя."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 19,
+   "file": "decks/level-a2-school-en-uk.json",
+   "attribution": "attribution/level-a2-school-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-jobs-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Jobs",
+    "uk": "A2 · Професії"
+   },
+   "description": {
+    "en": "What people do for a living.",
+    "uk": "Чим люди заробляють на життя."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 20,
+   "exampleCount": 16,
+   "file": "decks/level-a2-jobs-en-uk.json",
+   "attribution": "attribution/level-a2-jobs-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-hobbies-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Hobbies",
+    "uk": "A2 · Хобі"
+   },
+   "description": {
+    "en": "What you do in your free time.",
+    "uk": "Чим займаєшся у вільний час."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 16,
+   "file": "decks/level-a2-hobbies-en-uk.json",
+   "attribution": "attribution/level-a2-hobbies-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-sports-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Sports",
+    "uk": "A2 · Спорт"
+   },
+   "description": {
+    "en": "Games, teams and training.",
+    "uk": "Ігри, команди й тренування."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 19,
+   "exampleCount": 19,
+   "file": "decks/level-a2-sports-en-uk.json",
+   "attribution": "attribution/level-a2-sports-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-animals-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Animals",
+    "uk": "A2 · Тварини"
+   },
+   "description": {
+    "en": "Pets, farm and wild animals.",
+    "uk": "Домашні, свійські й дикі тварини."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 20,
+   "file": "decks/level-a2-animals-en-uk.json",
+   "attribution": "attribution/level-a2-animals-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-countryside-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · In the countryside",
+    "uk": "A2 · За містом"
+   },
+   "description": {
+    "en": "Fields, farms and villages.",
+    "uk": "Поля, ферми й села."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 20,
+   "file": "decks/level-a2-countryside-en-uk.json",
+   "attribution": "attribution/level-a2-countryside-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-technology-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Phones and computers",
+    "uk": "A2 · Телефони й комп'ютери"
+   },
+   "description": {
+    "en": "Everyday technology.",
+    "uk": "Техніка щодня."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 19,
+   "file": "decks/level-a2-technology-en-uk.json",
+   "attribution": "attribution/level-a2-technology-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-restaurant-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · At a restaurant",
+    "uk": "A2 · У ресторані"
+   },
+   "description": {
+    "en": "Ordering a meal and paying.",
+    "uk": "Замовити страву й розрахуватися."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 18,
+   "file": "decks/level-a2-restaurant-en-uk.json",
+   "attribution": "attribution/level-a2-restaurant-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-appearance-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Describing people",
+    "uk": "A2 · Зовнішність"
+   },
+   "description": {
+    "en": "How someone looks.",
+    "uk": "Як хтось виглядає."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 15,
+   "file": "decks/level-a2-appearance-en-uk.json",
+   "attribution": "attribution/level-a2-appearance-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-colours-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Colours and shapes",
+    "uk": "A2 · Кольори й форми"
+   },
+   "description": {
+    "en": "Describing what things look like.",
+    "uk": "Як описати, який вигляд мають речі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 20,
+   "exampleCount": 20,
+   "file": "decks/level-a2-colours-en-uk.json",
+   "attribution": "attribution/level-a2-colours-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-tableware-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Kitchen things",
+    "uk": "A2 · Кухонні речі"
+   },
+   "description": {
+    "en": "What you find in a kitchen.",
+    "uk": "Що є на кухні."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 15,
+   "file": "decks/level-a2-tableware-en-uk.json",
+   "attribution": "attribution/level-a2-tableware-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-movement-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Moving around",
+    "uk": "A2 · Рух"
+   },
+   "description": {
+    "en": "Verbs for moving.",
+    "uk": "Дієслова руху."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 17,
+   "file": "decks/level-a2-movement-en-uk.json",
+   "attribution": "attribution/level-a2-movement-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-adjectives-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Useful adjectives",
+    "uk": "A2 · Корисні прикметники"
+   },
+   "description": {
+    "en": "Words to describe things.",
+    "uk": "Слова, щоб описувати речі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 22,
+   "file": "decks/level-a2-adjectives-en-uk.json",
+   "attribution": "attribution/level-a2-adjectives-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-entertainment-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Music and films",
+    "uk": "A2 · Музика й кіно"
+   },
+   "description": {
+    "en": "Songs, films and shows.",
+    "uk": "Пісні, фільми й шоу."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 18,
+   "file": "decks/level-a2-entertainment-en-uk.json",
+   "attribution": "attribution/level-a2-entertainment-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-money-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Money",
+    "uk": "A2 · Гроші"
+   },
+   "description": {
+    "en": "Paying, saving and spending.",
+    "uk": "Платити, заощаджувати й витрачати."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 15,
+   "file": "decks/level-a2-money-en-uk.json",
+   "attribution": "attribution/level-a2-money-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-housework-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Housework",
+    "uk": "A2 · Хатня робота"
+   },
+   "description": {
+    "en": "Keeping a home clean and tidy.",
+    "uk": "Як тримати дім у чистоті."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 14,
+   "file": "decks/level-a2-housework-en-uk.json",
+   "attribution": "attribution/level-a2-housework-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-problems-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Problems and emergencies",
+    "uk": "A2 · Проблеми й надзвичайні ситуації"
+   },
+   "description": {
+    "en": "When something goes wrong.",
+    "uk": "Коли щось пішло не так."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 21,
+   "exampleCount": 16,
+   "file": "decks/level-a2-problems-en-uk.json",
+   "attribution": "attribution/level-a2-problems-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-materials-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Materials",
+    "uk": "A2 · Матеріали"
+   },
+   "description": {
+    "en": "What things are made of.",
+    "uk": "З чого зроблені речі."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 19,
+   "exampleCount": 16,
+   "file": "decks/level-a2-materials-en-uk.json",
+   "attribution": "attribution/level-a2-materials-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-directions-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Directions and position",
+    "uk": "A2 · Напрямки й розташування"
+   },
+   "description": {
+    "en": "Where things are and how to get there.",
+    "uk": "Де що розташоване і як туди дійти."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 17,
+   "file": "decks/level-a2-directions-en-uk.json",
+   "attribution": "attribution/level-a2-directions-en-uk.tsv",
+   "reviewed": false
+  },
+  {
+   "id": "level-a2-opposites-en-uk",
+   "kind": "topic",
+   "level": "A2",
+   "title": {
+    "en": "A2 · Opposites",
+    "uk": "A2 · Протилежності"
+   },
+   "description": {
+    "en": "Pairs of words with opposite meanings.",
+    "uk": "Пари слів із протилежним значенням."
+   },
+   "learningLang": "en",
+   "translationLang": "uk",
+   "cardCount": 22,
+   "exampleCount": 19,
+   "file": "decks/level-a2-opposites-en-uk.json",
+   "attribution": "attribution/level-a2-opposites-en-uk.tsv",
+   "reviewed": false
   }
  ]
 }

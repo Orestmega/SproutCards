@@ -77,40 +77,14 @@ describe('garden screen', () => {
     ).toBeInTheDocument();
   });
 
-  it('"Study now" before watering: one deck opens it, several decks ask which one', async () => {
-    const user = userEvent.setup();
-    const { repo, deck } = await seed();
-    const first = open('/garden');
-    // one deck with words: the button goes straight to it (and words are not shown as plants)
+  it('"Study now" before watering leads to the Decks tab (words are not shown as plants)', async () => {
+    await seed();
+    open('/garden');
     expect(await screen.findByRole('link', { name: 'Study now' })).toHaveAttribute(
       'href',
-      `#/decks/${deck.id}/learn`,
+      '#/decks',
     );
     expect(screen.queryByRole('heading', { name: 'Beds' })).toBeNull();
-    first.unmount();
-
-    // a second deck with words, and an empty one (nothing to learn there)
-    const second = await repo.createDeck({
-      name: 'Animals',
-      learningLang: 'en',
-      translationLang: 'uk',
-    });
-    await repo.addCard(second.id, { term: 'cat', translations: ['кіт'] });
-    await repo.createDeck({ name: 'Empty', learningLang: 'en', translationLang: 'uk' });
-    open('/garden');
-    await user.click(await screen.findByRole('button', { name: 'Study now' }));
-    const dialog = await screen.findByRole('dialog', { name: 'Which deck to study?' });
-    expect(within(dialog).getByRole('link', { name: 'Fruit' })).toHaveAttribute(
-      'href',
-      `#/decks/${deck.id}/learn`,
-    );
-    expect(within(dialog).getByRole('link', { name: 'Animals' })).toHaveAttribute(
-      'href',
-      `#/decks/${second.id}/learn`,
-    );
-    expect(within(dialog).queryByRole('link', { name: 'Empty' })).toBeNull();
-    await user.click(within(dialog).getByRole('button', { name: 'Cancel' }));
-    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
   });
 
   it('watering opens once the goal is reached and stays done for the day', async () => {

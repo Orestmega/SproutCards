@@ -1,0 +1,325 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-directions-en-uk",
+  "name": "A2 · Directions and position",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Where things are and how to get there.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-directions-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-directions-en-uk-1",
+   "term": "straight on",
+   "translations": [
+    "прямо"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-2",
+   "term": "turn left",
+   "translations": [
+    "повернути ліворуч"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-3",
+   "term": "turn right",
+   "translations": [
+    "повернути праворуч"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-4",
+   "term": "opposite",
+   "translations": [
+    "навпроти"
+   ],
+   "examples": [
+    {
+     "text": "He did the opposite.",
+     "translation": "Він зробив протилежне."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-5",
+   "term": "next to",
+   "translations": [
+    "поруч з"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-6",
+   "term": "behind",
+   "translations": [
+    "позаду"
+   ],
+   "examples": [
+    {
+     "text": "She looked behind.",
+     "translation": "Вона озирнулася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-7",
+   "term": "in front of",
+   "translations": [
+    "перед"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-8",
+   "term": "between",
+   "translations": [
+    "між"
+   ],
+   "examples": [
+    {
+     "text": "This is between us.",
+     "translation": "Це між нами."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-9",
+   "term": "above",
+   "translations": [
+    "над"
+   ],
+   "examples": [
+    {
+     "text": "He lives above me.",
+     "translation": "Він мешкає наді мною."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-10",
+   "term": "below",
+   "translations": [
+    "під",
+    "нижче"
+   ],
+   "examples": [
+    {
+     "text": "It's six degrees below zero.",
+     "translation": "Зараз мінус шість градусів."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-11",
+   "term": "under",
+   "translations": [
+    "під"
+   ],
+   "examples": [
+    {
+     "text": "Am I under arrest?",
+     "translation": "Мене заарештовано?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-12",
+   "term": "inside",
+   "translations": [
+    "всередині"
+   ],
+   "examples": [
+    {
+     "text": "Please step inside.",
+     "translation": "Заходь, будь ласка!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-13",
+   "term": "outside",
+   "translations": [
+    "надворі",
+    "ззовні"
+   ],
+   "examples": [
+    {
+     "text": "Someone's outside.",
+     "translation": "Хтось надворі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-14",
+   "term": "around",
+   "translations": [
+    "навколо"
+   ],
+   "examples": [
+    {
+     "text": "She looked around.",
+     "translation": "Вона озирнулася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-15",
+   "term": "along",
+   "translations": [
+    "вздовж"
+   ],
+   "examples": [
+    {
+     "text": "Come along with me.",
+     "translation": "Ходімо зі мною."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-16",
+   "term": "across",
+   "translations": [
+    "через",
+    "навпроти"
+   ],
+   "examples": [
+    {
+     "text": "It's across the street.",
+     "translation": "Це через дорогу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-17",
+   "term": "towards",
+   "translations": [
+    "у напрямку"
+   ],
+   "examples": [
+    {
+     "text": "He acted fairly towards me.",
+     "translation": "Він повівся зі мною справедливо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-18",
+   "term": "north",
+   "translations": [
+    "північ"
+   ],
+   "examples": [
+    {
+     "text": "We're heading north.",
+     "translation": "Ми прямуємо на північ."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-19",
+   "term": "south",
+   "translations": [
+    "південь"
+   ],
+   "examples": [
+    {
+     "text": "The wind blows south.",
+     "translation": "Вітер віє на південь."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-20",
+   "term": "east",
+   "translations": [
+    "схід"
+   ],
+   "examples": [
+    {
+     "text": "The plane flew east.",
+     "translation": "Літак полетів на схід."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-21",
+   "term": "west",
+   "translations": [
+    "захід"
+   ],
+   "examples": [
+    {
+     "text": "The sun sets in the west.",
+     "translation": "Сонце заходить на заході."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-directions-en-uk-22",
+   "term": "distance",
+   "translations": [
+    "відстань"
+   ],
+   "examples": [
+    {
+     "text": "He watched from a distance.",
+     "translation": "Він спостерігав здалеку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

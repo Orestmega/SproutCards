@@ -1,0 +1,321 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-entertainment-en-uk",
+  "name": "A2 · Music and films",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Songs, films and shows.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-entertainment-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-entertainment-en-uk-1",
+   "term": "song",
+   "translations": [
+    "пісня"
+   ],
+   "examples": [
+    {
+     "text": "We know this song.",
+     "translation": "Ми знаємо цю пісню."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-2",
+   "term": "singer",
+   "translations": [
+    "співак",
+    "співачка"
+   ],
+   "examples": [
+    {
+     "text": "Keiko is a singer.",
+     "translation": "Кейко - співачка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-3",
+   "term": "band",
+   "translations": [
+    "гурт"
+   ],
+   "examples": [
+    {
+     "text": "Aren't you in a band?",
+     "translation": "Хіба ти не у музичній групі?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-4",
+   "term": "concert",
+   "translations": [
+    "концерт"
+   ],
+   "examples": [
+    {
+     "text": "How was the concert?",
+     "translation": "Як пройшов концерт?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-5",
+   "term": "album",
+   "translations": [
+    "альбом"
+   ],
+   "examples": [
+    {
+     "text": "He showed me his album.",
+     "translation": "Він показав мені свій альбом."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-6",
+   "term": "film",
+   "translations": [
+    "фільм"
+   ],
+   "examples": [
+    {
+     "text": "Let's make a film.",
+     "translation": "Давайте знімемо кіно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-7",
+   "term": "movie",
+   "translations": [
+    "фільм"
+   ],
+   "examples": [
+    {
+     "text": "That movie stinks!",
+     "translation": "Цей фільм — лайно!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-8",
+   "term": "actor",
+   "translations": [
+    "актор"
+   ],
+   "examples": [
+    {
+     "text": "I am a famous actor.",
+     "translation": "Я відомий актор."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-9",
+   "term": "actress",
+   "translations": [
+    "акторка"
+   ],
+   "examples": [
+    {
+     "text": "She is an actress.",
+     "translation": "Вона актриса."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-10",
+   "term": "comedy",
+   "translations": [
+    "комедія"
+   ],
+   "examples": [
+    {
+     "text": "Tim is a huge fan of satirical comedy.",
+     "translation": "Тим - великий прихильник сатиричної комедії."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-11",
+   "term": "cartoon",
+   "translations": [
+    "мультфільм"
+   ],
+   "examples": [
+    {
+     "text": "I like this cartoon.",
+     "translation": "Мені подобається цей комікс."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-12",
+   "term": "horror film",
+   "translations": [
+    "фільм жахів"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-13",
+   "term": "series",
+   "translations": [
+    "серіал"
+   ],
+   "examples": [
+    {
+     "text": "The harmonic series diverges.",
+     "translation": "Гармонічний ряд розходиться."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-14",
+   "term": "episode",
+   "translations": [
+    "серія",
+    "епізод"
+   ],
+   "examples": [
+    {
+     "text": "Do you want to watch another episode?",
+     "translation": "Хочеш подивитися ще одну серію?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-15",
+   "term": "programme",
+   "translations": [
+    "програма",
+    "передача"
+   ],
+   "examples": [
+    {
+     "text": "This programme is broadcast fortnightly.",
+     "translation": "Ця програма виходить раз на два тижні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-16",
+   "term": "audience",
+   "translations": [
+    "глядачі",
+    "публіка"
+   ],
+   "examples": [
+    {
+     "text": "The audience is young.",
+     "translation": "Аудиторія молода."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-17",
+   "term": "stage",
+   "translations": [
+    "сцена"
+   ],
+   "examples": [
+    {
+     "text": "I fell off the stage.",
+     "translation": "Я впав зі сцени."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-18",
+   "term": "ticket office",
+   "translations": [
+    "каса"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-19",
+   "term": "director",
+   "translations": [
+    "режисер"
+   ],
+   "examples": [
+    {
+     "text": "I became a director.",
+     "translation": "Я став директором."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-20",
+   "term": "popcorn",
+   "translations": [
+    "попкорн"
+   ],
+   "examples": [
+    {
+     "text": "Where's my popcorn?",
+     "translation": "Де мій попкорн?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-entertainment-en-uk-21",
+   "term": "dance floor",
+   "translations": [
+    "танцмайданчик"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

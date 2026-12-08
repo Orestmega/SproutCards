@@ -3,7 +3,7 @@
 // Run (after fetch-tatoeba.ts and candidates.ts): node scripts/build-catalog.ts
 //
 // The output is deterministic: running it again on the same input gives byte-identical files.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import {
   buildExampleCandidates,
   buildPairs,
@@ -31,6 +31,22 @@ interface Translations {
     }
   >;
 }
+/**
+ * Level decks (scripts/data/levels/<level>.json): for each CEFR level, topic decks whose words were chosen
+ * for that level and translated by an AI assistant (an estimate, not an official CEFR list).
+ * A word is "term|translation; another translation".
+ */
+interface LevelFile {
+  level: 'A2' | 'B1' | 'B2' | 'C1';
+  decks: Record<
+    string,
+    { en: string; uk: string; about: { en: string; uk: string }; words: string[] }
+  >;
+}
+const LEVELS = ['a2', 'b1', 'b2', 'c1'] as const;
+/** A level deck that lost too many words as duplicates of earlier decks is a mistake in the data. */
+const MIN_LEVEL_CARDS = 15;
+
 interface Candidates {
   words: { word: string; count: number }[];
 }
@@ -83,6 +99,7 @@ const travel: BuiltCard[] = translations.travel.map((t) => ({ ...t, pair: exampl
 interface DeckSpec {
   id: string;
   kind: 'frequent' | 'topic';
+  level?: LevelFile['level'];
   title: { en: string; uk: string };
   description: { en: string; uk: string };
   cards: BuiltCard[];
@@ -125,6 +142,42 @@ const decks: DeckSpec[] = [
     }),
   ),
 ];
+
+// the level decks come last, so the examples of the decks above do not change; a word already in an
+// earlier deck is left out (the same word twice in the catalog would only be learned twice)
+const seenTerms = new Set(decks.flatMap((d) => d.cards.map((c) => c.term.toLowerCase())));
+for (const name of LEVELS) {
+  const file = new URL(`./data/levels/${name}.json`, import.meta.url);
+  if (!existsSync(file)) continue;
+  const data: LevelFile = JSON.parse(readFileSync(file, 'utf8'));
+  for (const [key, topic] of Object.entries(data.decks)) {
+    const id = `level-${name}-${key}-en-uk`;
+    const cards: BuiltCard[] = [];
+    for (const word of topic.words) {
+      const [term = '', list = ''] = word.split('|').map((part) => part.trim());
+      const translations = list
+        .split(';')
+        .map((t) => t.trim())
+        .filter(Boolean);
+      if (!term || translations.length === 0) throw new Error(`${id}: bad word "${word}"`);
+      if (seenTerms.has(term.toLowerCase())) {
+        console.warn(`${id}: "${term}" is already in an earlier deck, left out`);
+        continue;
+      }
+      seenTerms.add(term.toLowerCase());
+      cards.push({ term, translations, pair: exampleFor(term) });
+    }
+    if (cards.length < MIN_LEVEL_CARDS) throw new Error(`${id}: only ${cards.length} new words`);
+    decks.push({
+      id,
+      kind: 'topic',
+      level: data.level,
+      title: { en: `${data.level} · ${topic.en}`, uk: `${data.level} · ${topic.uk}` },
+      description: topic.about,
+      cards,
+    });
+  }
+}
 
 mkdirSync(new URL('decks/', OUT), { recursive: true });
 mkdirSync(new URL('attribution/', OUT), { recursive: true });
@@ -176,6 +229,7 @@ for (const spec of decks) {
   index.push({
     id: spec.id,
     kind: spec.kind,
+    ...(spec.level && { level: spec.level }),
     title: spec.title,
     description: spec.description,
     learningLang: 'en',

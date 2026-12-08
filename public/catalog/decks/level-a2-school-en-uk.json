@@ -1,0 +1,325 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-school-en-uk",
+  "name": "A2 · School subjects",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Lessons and life at school.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-school-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-school-en-uk-1",
+   "term": "maths",
+   "translations": [
+    "математика"
+   ],
+   "examples": [
+    {
+     "text": "Maths is really hard.",
+     "translation": "Математика дуже складна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-2",
+   "term": "history",
+   "translations": [
+    "історія"
+   ],
+   "examples": [
+    {
+     "text": "History is my major.",
+     "translation": "Моя спеціалізація - історія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-3",
+   "term": "geography",
+   "translations": [
+    "географія"
+   ],
+   "examples": [
+    {
+     "text": "I teach geography.",
+     "translation": "Я викладаю географію."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-4",
+   "term": "biology",
+   "translations": [
+    "біологія"
+   ],
+   "examples": [
+    {
+     "text": "I'm a biology major.",
+     "translation": "Моя спеціалізація — біологія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-5",
+   "term": "chemistry",
+   "translations": [
+    "хімія"
+   ],
+   "examples": [
+    {
+     "text": "Do you study chemistry?",
+     "translation": "Ти вивчаєш хімію?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-6",
+   "term": "physics",
+   "translations": [
+    "фізика"
+   ],
+   "examples": [
+    {
+     "text": "He understands physics.",
+     "translation": "Він розуміє фізику."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-7",
+   "term": "art",
+   "translations": [
+    "мистецтво",
+    "малювання"
+   ],
+   "examples": [
+    {
+     "text": "Trolling is a art.",
+     "translation": "Тролінг — це мыстецтво."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-8",
+   "term": "music",
+   "translations": [
+    "музика"
+   ],
+   "examples": [
+    {
+     "text": "My hobby is music.",
+     "translation": "Моє хобі - музика."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-9",
+   "term": "PE",
+   "translations": [
+    "фізкультура"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-10",
+   "term": "subject",
+   "translations": [
+    "предмет"
+   ],
+   "examples": [
+    {
+     "text": "This subject is taboo.",
+     "translation": "Ця тема — табу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-11",
+   "term": "break",
+   "translations": [
+    "перерва"
+   ],
+   "examples": [
+    {
+     "text": "The break is over.",
+     "translation": "Перерва закінчилася."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-12",
+   "term": "classroom",
+   "translations": [
+    "клас (кімната)"
+   ],
+   "examples": [
+    {
+     "text": "I am in the classroom.",
+     "translation": "Я в класній кімнаті."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-13",
+   "term": "board",
+   "translations": [
+    "дошка"
+   ],
+   "examples": [
+    {
+     "text": "How thick is the board?",
+     "translation": "Яка товщина цієї дошки?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-14",
+   "term": "ruler",
+   "translations": [
+    "лінійка"
+   ],
+   "examples": [
+    {
+     "text": "Could I borrow your ruler?",
+     "translation": "Я можу позичити твою лінійку?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-15",
+   "term": "rubber",
+   "translations": [
+    "гумка"
+   ],
+   "examples": [
+    {
+     "text": "Where is the rubber duck?",
+     "translation": "Де гумова качечка?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-16",
+   "term": "dictionary",
+   "translations": [
+    "словник"
+   ],
+   "examples": [
+    {
+     "text": "It's a dictionary.",
+     "translation": "Це словник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-17",
+   "term": "mark",
+   "translations": [
+    "оцінка"
+   ],
+   "examples": [
+    {
+     "text": "Mark will sell the car.",
+     "translation": "Марк продасть машину."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-18",
+   "term": "pass",
+   "translations": [
+    "скласти (іспит)"
+   ],
+   "examples": [
+    {
+     "text": "Do you have a pass?",
+     "translation": "У тебе є пропуск?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-19",
+   "term": "fail",
+   "translations": [
+    "не скласти",
+    "провалити"
+   ],
+   "examples": [
+    {
+     "text": "This is an epic fail.",
+     "translation": "Це епічний провал."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-20",
+   "term": "pupil",
+   "translations": [
+    "учень",
+    "учениця"
+   ],
+   "examples": [
+    {
+     "text": "She's the best pupil.",
+     "translation": "Вона найкраща учениця."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-school-en-uk-21",
+   "term": "head teacher",
+   "translations": [
+    "директор школи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

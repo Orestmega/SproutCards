@@ -1,0 +1,323 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-hobbies-en-uk",
+  "name": "A2 · Hobbies",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "What you do in your free time.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-hobbies-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-hobbies-en-uk-1",
+   "term": "hobby",
+   "translations": [
+    "хобі"
+   ],
+   "examples": [
+    {
+     "text": "What's your hobby?",
+     "translation": "Яке у тебе хобі?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-2",
+   "term": "free time",
+   "translations": [
+    "вільний час"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-3",
+   "term": "painting",
+   "translations": [
+    "живопис",
+    "малювання"
+   ],
+   "examples": [
+    {
+     "text": "He's painting his house.",
+     "translation": "Він фарбує свій будинок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-4",
+   "term": "drawing",
+   "translations": [
+    "малювання (олівцем)"
+   ],
+   "examples": [
+    {
+     "text": "I like his drawing.",
+     "translation": "Мені подобається його малюнок."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-5",
+   "term": "photography",
+   "translations": [
+    "фотографія"
+   ],
+   "examples": [
+    {
+     "text": "I enjoy photography.",
+     "translation": "Мені подобається фотографія."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-6",
+   "term": "gardening",
+   "translations": [
+    "садівництво"
+   ],
+   "examples": [
+    {
+     "text": "I enjoy gardening.",
+     "translation": "Мені подобається садівництво."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-7",
+   "term": "fishing",
+   "translations": [
+    "риболовля"
+   ],
+   "examples": [
+    {
+     "text": "I'm going fishing.",
+     "translation": "Я йду на риболовлю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-8",
+   "term": "camping",
+   "translations": [
+    "кемпінг"
+   ],
+   "examples": [
+    {
+     "text": "Let's go camping this coming weekend.",
+     "translation": "Давайте підемо в похід на найближчих вихідних."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-9",
+   "term": "hiking",
+   "translations": [
+    "піші походи"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-10",
+   "term": "knitting",
+   "translations": [
+    "в'язання"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-11",
+   "term": "chess",
+   "translations": [
+    "шахи"
+   ],
+   "examples": [
+    {
+     "text": "Do you play chess?",
+     "translation": "Ти граєш у шахи?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-12",
+   "term": "board game",
+   "translations": [
+    "настільна гра"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-13",
+   "term": "collect",
+   "translations": [
+    "колекціонувати",
+    "збирати"
+   ],
+   "examples": [
+    {
+     "text": "I collect antiques.",
+     "translation": "Я колекціоную антикваріат."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-14",
+   "term": "dance",
+   "translations": [
+    "танцювати",
+    "танець"
+   ],
+   "examples": [
+    {
+     "text": "He wants to dance.",
+     "translation": "Він хоче танцювати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-15",
+   "term": "guitar",
+   "translations": [
+    "гітара"
+   ],
+   "examples": [
+    {
+     "text": "I play the guitar.",
+     "translation": "Я граю на гітарі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-16",
+   "term": "piano",
+   "translations": [
+    "піаніно"
+   ],
+   "examples": [
+    {
+     "text": "I can't play piano.",
+     "translation": "Я не вмію грати на піаніно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-17",
+   "term": "draw",
+   "translations": [
+    "малювати"
+   ],
+   "examples": [
+    {
+     "text": "Did you draw that?",
+     "translation": "Це ти намалював?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-18",
+   "term": "join",
+   "translations": [
+    "приєднатися",
+    "вступити"
+   ],
+   "examples": [
+    {
+     "text": "I want to join you.",
+     "translation": "Я хочу приєднатися до тебе."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-19",
+   "term": "club",
+   "translations": [
+    "клуб",
+    "гурток"
+   ],
+   "examples": [
+    {
+     "text": "Welcome to the club.",
+     "translation": "Ласкаво просимо до клубу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-20",
+   "term": "enjoy",
+   "translations": [
+    "насолоджуватися",
+    "любити"
+   ],
+   "examples": [
+    {
+     "text": "They enjoy movies.",
+     "translation": "Їм подобається кіно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-21",
+   "term": "interested in",
+   "translations": [
+    "зацікавлений у"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-hobbies-en-uk-22",
+   "term": "keen on",
+   "translations": [
+    "захоплений чимось"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

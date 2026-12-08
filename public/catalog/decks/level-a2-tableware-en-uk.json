@@ -1,0 +1,304 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-tableware-en-uk",
+  "name": "A2 · Kitchen things",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "What you find in a kitchen.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-tableware-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-tableware-en-uk-1",
+   "term": "kettle",
+   "translations": [
+    "чайник"
+   ],
+   "examples": [
+    {
+     "text": "The kettle is boiling.",
+     "translation": "Чайник кипить."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-2",
+   "term": "toaster",
+   "translations": [
+    "тостер"
+   ],
+   "examples": [
+    {
+     "text": "She has broken the toaster again.",
+     "translation": "Вона знову зламала тостер."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-3",
+   "term": "microwave",
+   "translations": [
+    "мікрохвильовка"
+   ],
+   "examples": [
+    {
+     "text": "I don't have a microwave oven.",
+     "translation": "У мене немає мікрохвильової пічки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-4",
+   "term": "dishwasher",
+   "translations": [
+    "посудомийка"
+   ],
+   "examples": [
+    {
+     "text": "Sami ruined the dishwasher.",
+     "translation": "Самі зруйнував посудомийну машину."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-5",
+   "term": "freezer",
+   "translations": [
+    "морозилка"
+   ],
+   "examples": [
+    {
+     "text": "There's ice cream in the freezer.",
+     "translation": "У морозилці є морозиво."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-6",
+   "term": "jar",
+   "translations": [
+    "банка"
+   ],
+   "examples": [
+    {
+     "text": "What's in this jar?",
+     "translation": "Що у цій банці?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-7",
+   "term": "tin",
+   "translations": [
+    "бляшанка",
+    "консерва"
+   ],
+   "examples": [
+    {
+     "text": "Can you tell silver and tin apart?",
+     "translation": "Ти можеш відрізнити срібло від олова?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-8",
+   "term": "lid",
+   "translations": [
+    "кришка"
+   ],
+   "examples": [
+    {
+     "text": "The lid is closed.",
+     "translation": "Кришка закрита."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-9",
+   "term": "mug",
+   "translations": [
+    "кухоль",
+    "горнятко"
+   ],
+   "examples": [
+    {
+     "text": "Has anyone seen my beer mug?",
+     "translation": "Хтось бачив мою пивну кружку?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-10",
+   "term": "saucer",
+   "translations": [
+    "блюдце"
+   ],
+   "examples": [
+    {
+     "text": "I've seen a flying saucer.",
+     "translation": "Я бачив літаючу тарілку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-11",
+   "term": "tray",
+   "translations": [
+    "таця"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-12",
+   "term": "tablecloth",
+   "translations": [
+    "скатертина"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-13",
+   "term": "chopping board",
+   "translations": [
+    "обробна дошка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-14",
+   "term": "rubbish",
+   "translations": [
+    "сміття"
+   ],
+   "examples": [
+    {
+     "text": "Take the rubbish out.",
+     "translation": "Викинь сміття."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-15",
+   "term": "bin",
+   "translations": [
+    "смітник"
+   ],
+   "examples": [
+    {
+     "text": "Your bin is on fire.",
+     "translation": "У тебе загорівся смітник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-16",
+   "term": "tap",
+   "translations": [
+    "кран"
+   ],
+   "examples": [
+    {
+     "text": "I turned the tap on.",
+     "translation": "Я включив воду."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-17",
+   "term": "wash up",
+   "translations": [
+    "мити посуд"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-18",
+   "term": "teaspoon",
+   "translations": [
+    "чайна ложка"
+   ],
+   "examples": [
+    {
+     "text": "A tablespoon or a teaspoon?",
+     "translation": "Столову чи чайну ложку?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-19",
+   "term": "frying pan",
+   "translations": [
+    "сковорідка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-20",
+   "term": "cooker",
+   "translations": [
+    "плита"
+   ],
+   "examples": [
+    {
+     "text": "I put the kettle on the cooker.",
+     "translation": "Я поставив чайник на плиту."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-tableware-en-uk-21",
+   "term": "kitchen roll",
+   "translations": [
+    "паперовий рушник"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

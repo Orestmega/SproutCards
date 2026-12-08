@@ -1,0 +1,390 @@
+{
+  "level": "A2",
+  "decks": {
+    "routine": {
+      "en": "Daily routine",
+      "uk": "Розпорядок дня",
+      "about": { "en": "From waking up to going to bed.", "uk": "Від пробудження до сну." },
+      "words": [
+        "wake up|прокидатися", "get up|вставати", "get dressed|одягатися", "brush|чистити (щіткою)",
+        "wash|мити; митися", "shave|голитися", "comb|розчісувати", "alarm|будильник",
+        "routine|розпорядок; звичка", "commute|дорога на роботу", "nap|короткий сон; подрімати",
+        "snack|перекус", "chores|хатні справи", "usually|зазвичай", "daily|щоденний; щодня",
+        "weekend|вихідні", "bedtime|час спати", "hurry|поспішати", "relax|відпочивати; розслаблятися",
+        "schedule|розклад", "get home|повертатися додому", "go out|виходити (з дому); гуляти"
+      ]
+    },
+    "cooking": {
+      "en": "Cooking",
+      "uk": "Готування",
+      "about": { "en": "Ways to cook and what you need.", "uk": "Як готувати і що для цього треба." },
+      "words": [
+        "boil|варити; кип'ятити", "fry|смажити", "bake|пекти", "roast|запікати", "grill|готувати на грилі",
+        "chop|нарізати; рубати", "slice|нарізати скибками; скибка", "peel|чистити (від шкірки)",
+        "mix|змішувати", "stir|помішувати", "pour|наливати; лити", "taste|куштувати; смак",
+        "recipe|рецепт", "ingredient|інгредієнт", "pan|сковорідка", "pot|каструля", "bowl|миска",
+        "flour|борошно", "oil|олія", "garlic|часник", "onion|цибуля", "raw|сирий"
+      ]
+    },
+    "shopping": {
+      "en": "Shopping",
+      "uk": "Покупки",
+      "about": { "en": "In shops and at the till.", "uk": "У магазинах і на касі." },
+      "words": [
+        "shop assistant|продавець; продавчиня", "customer|покупець; клієнт", "receipt|чек",
+        "discount|знижка", "sale|розпродаж", "till|каса", "queue|черга", "basket|кошик",
+        "trolley|візок", "change|решта", "refund|повернення грошей", "try on|приміряти",
+        "fitting room|примірочна", "brand|бренд; марка", "bargain|вигідна покупка",
+        "shopping centre|торговий центр", "supermarket|супермаркет", "bakery|пекарня",
+        "butcher|м'ясник; м'ясна крамниця", "open hours|години роботи", "afford|дозволити собі (купити)",
+        "spend|витрачати"
+      ]
+    },
+    "clothes": {
+      "en": "Clothes",
+      "uk": "Одяг",
+      "about": { "en": "What we wear every day.", "uk": "Що ми носимо щодня." },
+      "words": [
+        "jacket|куртка; піджак", "coat|пальто", "sweater|светр", "jeans|джинси", "trousers|штани",
+        "skirt|спідниця", "T-shirt|футболка", "socks|шкарпетки", "boots|чоботи", "trainers|кросівки",
+        "hat|капелюх; шапка", "scarf|шарф", "gloves|рукавички", "belt|ремінь; пасок",
+        "pocket|кишеня", "button|ґудзик", "zip|блискавка (застібка)", "tie|краватка",
+        "suit|костюм", "pyjamas|піжама", "uniform|форма; уніформа", "wear|носити (одяг)"
+      ]
+    },
+    "furniture": {
+      "en": "Furniture and rooms",
+      "uk": "Меблі й кімнати",
+      "about": { "en": "Things in a flat and where they stand.", "uk": "Речі в квартирі й де вони стоять." },
+      "words": [
+        "wardrobe|шафа (для одягу)", "armchair|крісло", "desk|письмовий стіл", "cupboard|шафка; буфет",
+        "drawer|шухляда", "curtain|штора; фіранка", "rug|килимок", "bookcase|книжкова шафа",
+        "balcony|балкон", "hall|передпокій; коридор", "living room|вітальня", "dining room|їдальня",
+        "toilet|туалет", "ceiling|стеля", "corridor|коридор", "garage|гараж", "basement|підвал",
+        "furniture|меблі", "heating|опалення", "light switch|вимикач", "socket|розетка",
+        "comfortable|зручний"
+      ]
+    },
+    "relationships": {
+      "en": "Friends and relationships",
+      "uk": "Друзі й стосунки",
+      "about": { "en": "People close to you.", "uk": "Близькі тобі люди." },
+      "words": [
+        "boyfriend|хлопець (коханий)", "girlfriend|дівчина (кохана)", "partner|партнер; партнерка",
+        "best friend|найкращий друг; найкраща подруга", "classmate|однокласник; одногрупник",
+        "relative|родич", "stranger|незнайомець", "date|побачення", "invite|запрошувати",
+        "visit|відвідувати; візит", "meet up|зустрічатися", "get on well|ладнати",
+        "argue|сваритися; сперечатися", "trust|довіряти; довіра", "share|ділитися",
+        "support|підтримувати; підтримка", "fall in love|закохатися", "get married|одружитися",
+        "divorced|розлучений", "single|неодружений; самотній", "hug|обіймати; обійми",
+        "kiss|цілувати; поцілунок"
+      ]
+    },
+    "doctor": {
+      "en": "At the doctor's",
+      "uk": "У лікаря",
+      "about": { "en": "Describing how you feel.", "uk": "Як розповісти про самопочуття." },
+      "words": [
+        "appointment|запис (до лікаря); зустріч", "patient|пацієнт", "symptom|симптом",
+        "headache|головний біль", "toothache|зубний біль", "sore throat|біль у горлі",
+        "temperature|температура", "flu|грип", "injury|травма", "bandage|бинт; пов'язка",
+        "pill|пігулка", "prescription|рецепт (від лікаря)", "dentist|стоматолог",
+        "ambulance|швидка допомога", "allergy|алергія", "check-up|медогляд",
+        "feel sick|почуватися погано; нудити", "dizzy|запаморочений", "recover|одужувати",
+        "painful|болісний", "cut|поріз; порізати", "plaster|пластир"
+      ]
+    },
+    "celebrations": {
+      "en": "Holidays and celebrations",
+      "uk": "Свята й урочистості",
+      "about": { "en": "Parties, gifts and special days.", "uk": "Вечірки, подарунки й особливі дні." },
+      "words": [
+        "celebrate|святкувати", "present|подарунок", "gift|подарунок", "candle|свічка",
+        "balloon|повітряна кулька", "invitation|запрошення", "guest list|список гостей",
+        "Christmas|Різдво", "Easter|Великдень", "New Year|Новий рік", "anniversary|річниця",
+        "fireworks|феєрверк", "decorate|прикрашати", "wrap|загортати", "card|листівка",
+        "congratulations|вітаю; вітання", "toast|тост", "festival|фестиваль", "tradition|традиція",
+        "costume|костюм (карнавальний)", "surprise party|вечірка-сюрприз", "celebration|святкування"
+      ]
+    },
+    "transport": {
+      "en": "Transport",
+      "uk": "Транспорт",
+      "about": { "en": "Getting around town and further.", "uk": "Як дістатися містом і далі." },
+      "words": [
+        "underground|метро", "tram|трамвай", "motorbike|мотоцикл", "van|фургон", "lorry|вантажівка",
+        "bus stop|зупинка автобуса", "timetable|розклад (руху)", "fare|вартість проїзду",
+        "driver|водій", "traffic|рух (транспорту)", "traffic jam|затор", "traffic lights|світлофор",
+        "petrol|бензин", "parking|паркування", "park|паркувати", "get on|сідати (в транспорт)",
+        "get off|виходити (з транспорту)", "miss|запізнитися (на транспорт)", "one-way|в один бік",
+        "return ticket|квиток туди й назад", "helmet|шолом", "crossing|пішохідний перехід"
+      ]
+    },
+    "places": {
+      "en": "Places in town",
+      "uk": "Місця в місті",
+      "about": { "en": "Where to go and what is there.", "uk": "Куди піти і що там є." },
+      "words": [
+        "post office|пошта", "bookshop|книгарня", "swimming pool|басейн", "stadium|стадіон",
+        "gallery|галерея", "zoo|зоопарк", "castle|замок", "tower|вежа", "town hall|ратуша; мерія",
+        "factory|фабрика; завод", "petrol station|автозаправка", "car park|парковка",
+        "playground|дитячий майданчик", "café|кафе", "hairdresser|перукарня; перукар",
+        "dry cleaner's|хімчистка", "fountain|фонтан", "monument|пам'ятник", "harbour|гавань",
+        "suburb|передмістя", "neighbourhood|район; околиця", "downtown|центр міста"
+      ]
+    },
+    "school": {
+      "en": "School subjects",
+      "uk": "Шкільні предмети",
+      "about": { "en": "Lessons and life at school.", "uk": "Уроки й шкільне життя." },
+      "words": [
+        "maths|математика", "history|історія", "geography|географія", "biology|біологія",
+        "chemistry|хімія", "physics|фізика", "art|мистецтво; малювання", "music|музика",
+        "PE|фізкультура", "subject|предмет", "timetable|розклад уроків", "break|перерва",
+        "classroom|клас (кімната)", "board|дошка", "ruler|лінійка", "rubber|гумка",
+        "dictionary|словник", "mark|оцінка", "pass|скласти (іспит)", "fail|не скласти; провалити",
+        "pupil|учень; учениця", "head teacher|директор школи"
+      ]
+    },
+    "jobs": {
+      "en": "Jobs",
+      "uk": "Професії",
+      "about": { "en": "What people do for a living.", "uk": "Чим люди заробляють на життя." },
+      "words": [
+        "engineer|інженер", "lawyer|юрист; адвокат", "farmer|фермер", "cook|кухар; кухарка",
+        "waiter|офіціант", "pilot|пілот", "mechanic|механік", "electrician|електрик",
+        "plumber|сантехнік", "builder|будівельник", "firefighter|пожежник", "police officer|поліцейський",
+        "journalist|журналіст", "artist|художник; митець", "musician|музикант",
+        "scientist|науковець", "receptionist|адміністратор (на рецепції)", "cleaner|прибиральник",
+        "accountant|бухгалтер", "programmer|програміст", "vet|ветеринар", "hairdresser|перукар"
+      ]
+    },
+    "hobbies": {
+      "en": "Hobbies",
+      "uk": "Хобі",
+      "about": { "en": "What you do in your free time.", "uk": "Чим займаєшся у вільний час." },
+      "words": [
+        "hobby|хобі", "free time|вільний час", "painting|живопис; малювання", "drawing|малювання (олівцем)",
+        "photography|фотографія", "gardening|садівництво", "fishing|риболовля", "camping|кемпінг",
+        "hiking|піші походи", "knitting|в'язання", "chess|шахи", "board game|настільна гра",
+        "collect|колекціонувати; збирати", "dance|танцювати; танець", "guitar|гітара",
+        "piano|піаніно", "draw|малювати", "join|приєднатися; вступити", "club|клуб; гурток",
+        "enjoy|насолоджуватися; любити", "interested in|зацікавлений у", "keen on|захоплений чимось"
+      ]
+    },
+    "sports": {
+      "en": "Sports",
+      "uk": "Спорт",
+      "about": { "en": "Games, teams and training.", "uk": "Ігри, команди й тренування." },
+      "words": [
+        "football|футбол", "basketball|баскетбол", "tennis|теніс", "volleyball|волейбол",
+        "skiing|лижний спорт", "cycling|велоспорт", "running|біг", "team|команда", "player|гравець",
+        "coach|тренер", "match|матч", "goal|гол; мета", "score|рахунок; забити", "race|перегони; забіг",
+        "champion|чемпіон", "practise|тренуватися; практикувати", "train|тренуватися",
+        "gym|спортзал", "ball|м'яч", "net|сітка", "lose|програвати", "draw|нічия"
+      ]
+    },
+    "animals": {
+      "en": "Animals",
+      "uk": "Тварини",
+      "about": { "en": "Pets, farm and wild animals.", "uk": "Домашні, свійські й дикі тварини." },
+      "words": [
+        "pet|домашній улюбленець", "puppy|цуценя", "kitten|кошеня", "rabbit|кролик",
+        "mouse|миша", "sheep|вівця", "pig|свиня", "goat|коза", "duck|качка", "hen|курка",
+        "lion|лев", "tiger|тигр", "elephant|слон", "monkey|мавпа", "bear|ведмідь", "wolf|вовк",
+        "fox|лисиця", "snake|змія", "frog|жаба", "bee|бджола", "butterfly|метелик", "feed|годувати"
+      ]
+    },
+    "countryside": {
+      "en": "In the countryside",
+      "uk": "За містом",
+      "about": { "en": "Fields, farms and villages.", "uk": "Поля, ферми й села." },
+      "words": [
+        "village|село", "farm|ферма", "field|поле", "hill|пагорб", "valley|долина", "path|стежка",
+        "fence|паркан", "gate|хвіртка; ворота", "barn|сарай; комора", "pond|ставок",
+        "stream|струмок", "wood|ліс; гай", "bush|кущ", "leaf|листок", "branch|гілка",
+        "mud|бруд; багнюка", "picnic|пікнік", "tent|намет", "sunrise|схід сонця",
+        "sunset|захід сонця", "fresh air|свіже повітря", "peaceful|спокійний; мирний"
+      ]
+    },
+    "technology": {
+      "en": "Phones and computers",
+      "uk": "Телефони й комп'ютери",
+      "about": { "en": "Everyday technology.", "uk": "Техніка щодня." },
+      "words": [
+        "laptop|ноутбук", "tablet|планшет", "screen|екран", "keyboard|клавіатура", "mouse|мишка (комп'ютерна)",
+        "charger|зарядний пристрій", "battery|батарея; акумулятор", "password|пароль",
+        "website|вебсайт", "app|застосунок", "download|завантажувати", "upload|вивантажувати",
+        "message|повідомлення", "text|писати повідомлення", "online|онлайн; в мережі",
+        "internet|інтернет", "camera|камера; фотоапарат", "printer|принтер", "file|файл",
+        "save|зберігати", "delete|видаляти", "click|клацати; натиснути"
+      ]
+    },
+    "restaurant": {
+      "en": "At a restaurant",
+      "uk": "У ресторані",
+      "about": { "en": "Ordering a meal and paying.", "uk": "Замовити страву й розрахуватися." },
+      "words": [
+        "waitress|офіціантка", "order|замовляти; замовлення", "starter|закуска",
+        "main course|основна страва", "dessert|десерт", "dish|страва", "portion|порція",
+        "tip|чайові", "book a table|забронювати столик", "vegetarian|вегетаріанський; вегетаріанець",
+        "spicy|гострий", "sweet|солодкий", "sour|кислий", "bitter|гіркий", "fresh|свіжий",
+        "steak|стейк", "pasta|паста; макарони", "sauce|соус", "napkin|серветка", "glass|склянка; келих",
+        "bottle|пляшка", "takeaway|їжа на виніс"
+      ]
+    },
+    "appearance": {
+      "en": "Describing people",
+      "uk": "Зовнішність",
+      "about": { "en": "How someone looks.", "uk": "Як хтось виглядає." },
+      "words": [
+        "tall|високий", "short|низький; короткий", "slim|стрункий", "fat|товстий", "thin|худий",
+        "curly|кучерявий", "straight|прямий", "blond|білявий", "dark-haired|темноволосий",
+        "bald|лисий", "beard|борода", "moustache|вуса", "glasses|окуляри", "freckles|веснянки",
+        "handsome|вродливий (про чоловіка)", "good-looking|гарний; привабливий", "ugly|негарний",
+        "elderly|літній", "teenager|підліток", "middle-aged|середнього віку", "look like|бути схожим на",
+        "appearance|зовнішність"
+      ]
+    },
+    "colours": {
+      "en": "Colours and shapes",
+      "uk": "Кольори й форми",
+      "about": { "en": "Describing what things look like.", "uk": "Як описати, який вигляд мають речі." },
+      "words": [
+        "red|червоний", "blue|синій", "green|зелений", "yellow|жовтий", "black|чорний", "white|білий",
+        "grey|сірий", "brown|коричневий", "pink|рожевий", "purple|фіолетовий", "light|світлий",
+        "dark|темний", "circle|коло", "square|квадрат", "triangle|трикутник", "line|лінія",
+        "round|круглий", "flat|плаский", "colourful|барвистий", "shape|форма", "dot|крапка",
+        "striped|смугастий"
+      ]
+    },
+    "tableware": {
+      "en": "Kitchen things",
+      "uk": "Кухонні речі",
+      "about": { "en": "What you find in a kitchen.", "uk": "Що є на кухні." },
+      "words": [
+        "kettle|чайник", "toaster|тостер", "microwave|мікрохвильовка", "dishwasher|посудомийка",
+        "freezer|морозилка", "jar|банка", "tin|бляшанка; консерва", "lid|кришка", "mug|кухоль; горнятко",
+        "saucer|блюдце", "tray|таця", "tablecloth|скатертина", "chopping board|обробна дошка",
+        "rubbish|сміття", "bin|смітник", "tap|кран", "dish|тарілка; страва", "wash up|мити посуд",
+        "teaspoon|чайна ложка", "frying pan|сковорідка", "cooker|плита", "kitchen roll|паперовий рушник"
+      ]
+    },
+    "movement": {
+      "en": "Moving around",
+      "uk": "Рух",
+      "about": { "en": "Verbs for moving.", "uk": "Дієслова руху." },
+      "words": [
+        "climb|лізти; підніматися", "jump|стрибати", "fall|падати", "drive|кермувати; їхати (автом)",
+        "ride|їхати (на велосипеді, коні)", "fly|літати", "push|штовхати", "pull|тягнути",
+        "carry|нести", "lift|піднімати", "throw|кидати", "catch|ловити", "follow|іти слідом",
+        "cross|перетинати", "enter|входити", "return|повертатися", "move|рухатися; переїжджати",
+        "hurry up|поквапитися", "slow down|сповільнитися", "turn around|обернутися",
+        "lie down|лягти", "get up early|рано вставати"
+      ]
+    },
+    "adjectives": {
+      "en": "Useful adjectives",
+      "uk": "Корисні прикметники",
+      "about": { "en": "Words to describe things.", "uk": "Слова, щоб описувати речі." },
+      "words": [
+        "boring|нудний", "interesting|цікавий", "easy|легкий; простий", "simple|простий",
+        "dangerous|небезпечний", "safe|безпечний", "noisy|галасливий", "empty|порожній", "full|повний",
+        "heavy|важкий", "soft|м'який", "wet|мокрий", "dry|сухий", "fast|швидкий", "slow|повільний",
+        "lovely|чудовий; милий", "terrible|жахливий", "wonderful|дивовижний", "famous|відомий",
+        "popular|популярний", "important|важливий", "possible|можливий"
+      ]
+    },
+    "entertainment": {
+      "en": "Music and films",
+      "uk": "Музика й кіно",
+      "about": { "en": "Songs, films and shows.", "uk": "Пісні, фільми й шоу." },
+      "words": [
+        "song|пісня", "singer|співак; співачка", "band|гурт", "concert|концерт", "album|альбом",
+        "film|фільм", "movie|фільм", "actor|актор", "actress|акторка", "comedy|комедія",
+        "cartoon|мультфільм", "horror film|фільм жахів", "series|серіал", "episode|серія; епізод",
+        "programme|програма; передача", "audience|глядачі; публіка", "stage|сцена",
+        "ticket office|каса", "director|режисер", "popcorn|попкорн", "show|шоу; показувати",
+        "dance floor|танцмайданчик"
+      ]
+    },
+    "money": {
+      "en": "Money",
+      "uk": "Гроші",
+      "about": { "en": "Paying, saving and spending.", "uk": "Платити, заощаджувати й витрачати." },
+      "words": [
+        "coin|монета", "note|банкнота", "wallet|гаманець", "purse|гаманець (жіночий)",
+        "credit card|кредитна картка", "cash machine|банкомат", "save|заощаджувати",
+        "borrow|позичати (в когось)", "lend|позичати (комусь)", "owe|бути винним (гроші)",
+        "cost|коштувати; вартість", "pocket money|кишенькові гроші", "earn|заробляти",
+        "rich|багатий", "poor|бідний", "account|рахунок (у банку)", "pound|фунт",
+        "dollar|долар", "euro|євро", "pay back|повертати (борг)", "free of charge|безкоштовно",
+        "price tag|цінник"
+      ]
+    },
+    "housework": {
+      "en": "Housework",
+      "uk": "Хатня робота",
+      "about": { "en": "Keeping a home clean and tidy.", "uk": "Як тримати дім у чистоті." },
+      "words": [
+        "tidy|прибирати; охайний", "sweep|підмітати", "mop|мити підлогу; швабра", "dust|витирати пил; пил",
+        "vacuum|пилососити", "vacuum cleaner|пилосос", "iron|прасувати; праска", "laundry|прання; білизна",
+        "washing machine|пральна машина", "hang out|розвішувати (білизну)", "make the bed|застеляти ліжко",
+        "do the dishes|мити посуд", "take out the rubbish|винести сміття", "water the plants|поливати рослини",
+        "broom|мітла", "bucket|відро", "sponge|губка", "mess|безлад", "messy|неохайний",
+        "fold|складати", "polish|натирати; полірувати", "repair|ремонтувати; лагодити"
+      ]
+    },
+    "problems": {
+      "en": "Problems and emergencies",
+      "uk": "Проблеми й надзвичайні ситуації",
+      "about": { "en": "When something goes wrong.", "uk": "Коли щось пішло не так." },
+      "words": [
+        "accident|аварія; нещасний випадок", "emergency|надзвичайна ситуація", "thief|злодій",
+        "steal|красти", "broken|зламаний", "break down|зламатися (про машину)", "danger|небезпека",
+        "careful|обережний", "warning|попередження", "rescue|рятувати; порятунок", "escape|втекти",
+        "lose your way|заблукати", "flat tyre|спущене колесо", "power cut|відключення світла",
+        "flood|повінь", "smoke|дим", "burn|горіти; опік", "shout|кричати", "fault|провина",
+        "report|повідомляти; заява", "insurance|страховка", "police station|відділок поліції"
+      ]
+    },
+    "materials": {
+      "en": "Materials",
+      "uk": "Матеріали",
+      "about": { "en": "What things are made of.", "uk": "З чого зроблені речі." },
+      "words": [
+        "wooden|дерев'яний", "metal|метал", "plastic|пластик; пластиковий", "glass|скло",
+        "cotton|бавовна", "wool|вовна", "leather|шкіра (матеріал)", "silk|шовк", "gold|золото",
+        "silver|срібло", "iron|залізо", "steel|сталь", "rubber|гума", "brick|цегла",
+        "concrete|бетон", "cardboard|картон", "plastic bag|пакет", "made of|зроблений з",
+        "material|матеріал", "fabric|тканина", "sand|пісок", "rock|скеля; камінь"
+      ]
+    },
+    "directions": {
+      "en": "Directions and position",
+      "uk": "Напрямки й розташування",
+      "about": { "en": "Where things are and how to get there.", "uk": "Де що розташоване і як туди дійти." },
+      "words": [
+        "straight on|прямо", "turn left|повернути ліворуч", "turn right|повернути праворуч",
+        "opposite|навпроти", "next to|поруч з", "behind|позаду", "in front of|перед",
+        "between|між", "above|над", "below|під; нижче", "under|під", "inside|всередині",
+        "outside|надворі; ззовні", "around|навколо", "along|вздовж", "across|через; навпроти",
+        "towards|у напрямку", "north|північ", "south|південь", "east|схід", "west|захід",
+        "distance|відстань"
+      ]
+    },
+    "opposites": {
+      "en": "Opposites",
+      "uk": "Протилежності",
+      "about": { "en": "Pairs of words with opposite meanings.", "uk": "Пари слів із протилежним значенням." },
+      "words": [
+        "loud|гучний", "quiet down|затихнути", "wide|широкий", "narrow|вузький", "deep|глибокий",
+        "shallow|мілкий", "high|високий (про предмет)", "low|низький", "thick|товстий (про предмет)",
+        "hard-working|працьовитий", "tight|тісний", "loose|вільний; широкий (про одяг)",
+        "smooth|гладкий", "rough|шорсткий", "sharp|гострий", "blunt|тупий (про ніж)",
+        "public|громадський; публічний", "private|приватний", "modern|сучасний",
+        "ancient|стародавній", "awake|бадьорий; не спить", "asleep|сплячий"
+      ]
+    }
+  }
+}

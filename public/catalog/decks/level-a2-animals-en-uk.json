@@ -1,0 +1,337 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-animals-en-uk",
+  "name": "A2 · Animals",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Pets, farm and wild animals.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-animals-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-animals-en-uk-1",
+   "term": "pet",
+   "translations": [
+    "домашній улюбленець"
+   ],
+   "examples": [
+    {
+     "text": "Do you have a pet?",
+     "translation": "У тебе є домашня тварина?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-2",
+   "term": "puppy",
+   "translations": [
+    "цуценя"
+   ],
+   "examples": [
+    {
+     "text": "I'm buying a puppy.",
+     "translation": "Я купую цуценя."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-3",
+   "term": "kitten",
+   "translations": [
+    "кошеня"
+   ],
+   "examples": [
+    {
+     "text": "That kitten is so cute.",
+     "translation": "Те кошеня дуже миле."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-4",
+   "term": "rabbit",
+   "translations": [
+    "кролик"
+   ],
+   "examples": [
+    {
+     "text": "It's just a rabbit.",
+     "translation": "Це лише кріль."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-5",
+   "term": "mouse",
+   "translations": [
+    "миша"
+   ],
+   "examples": [
+    {
+     "text": "I need a mouse pad.",
+     "translation": "Мені потрібний килимок для мишки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-6",
+   "term": "sheep",
+   "translations": [
+    "вівця"
+   ],
+   "examples": [
+    {
+     "text": "I am a naive sheep.",
+     "translation": "Я наївна вівця."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-7",
+   "term": "pig",
+   "translations": [
+    "свиня"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-8",
+   "term": "goat",
+   "translations": [
+    "коза"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-9",
+   "term": "duck",
+   "translations": [
+    "качка"
+   ],
+   "examples": [
+    {
+     "text": "I suggest you duck.",
+     "translation": "Пропоную тобі пригнутися."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-10",
+   "term": "hen",
+   "translations": [
+    "курка"
+   ],
+   "examples": [
+    {
+     "text": "The hen has laid an egg.",
+     "translation": "Курка відклала яйце."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-11",
+   "term": "lion",
+   "translations": [
+    "лев"
+   ],
+   "examples": [
+    {
+     "text": "I speak of a lion.",
+     "translation": "Я говорю про лева."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-12",
+   "term": "tiger",
+   "translations": [
+    "тигр"
+   ],
+   "examples": [
+    {
+     "text": "The tiger must be shot.",
+     "translation": "Тигра потрібно застрелити."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-13",
+   "term": "elephant",
+   "translations": [
+    "слон"
+   ],
+   "examples": [
+    {
+     "text": "I have an elephant.",
+     "translation": "В мене є слон."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-14",
+   "term": "monkey",
+   "translations": [
+    "мавпа"
+   ],
+   "examples": [
+    {
+     "text": "My monkey ran away!",
+     "translation": "Моя мавпа втекла!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-15",
+   "term": "bear",
+   "translations": [
+    "ведмідь"
+   ],
+   "examples": [
+    {
+     "text": "Will the ice bear?",
+     "translation": "Чи витримає крига?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-16",
+   "term": "wolf",
+   "translations": [
+    "вовк"
+   ],
+   "examples": [
+    {
+     "text": "Man is a wolf to man.",
+     "translation": "Людина людині вовк."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-17",
+   "term": "fox",
+   "translations": [
+    "лисиця"
+   ],
+   "examples": [
+    {
+     "text": "It looks like a fox.",
+     "translation": "Схоже на лисицю."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-18",
+   "term": "snake",
+   "translations": [
+    "змія"
+   ],
+   "examples": [
+    {
+     "text": "Is the snake alive?",
+     "translation": "Ця змія жива?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-19",
+   "term": "frog",
+   "translations": [
+    "жаба"
+   ],
+   "examples": [
+    {
+     "text": "The snake swallowed a frog.",
+     "translation": "Змія проковтнула жабу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-20",
+   "term": "bee",
+   "translations": [
+    "бджола"
+   ],
+   "examples": [
+    {
+     "text": "I got a bee sting.",
+     "translation": "Мене вжалила оса."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-21",
+   "term": "butterfly",
+   "translations": [
+    "метелик"
+   ],
+   "examples": [
+    {
+     "text": "Oh, there's a butterfly!",
+     "translation": "Дивись, метелик!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-animals-en-uk-22",
+   "term": "feed",
+   "translations": [
+    "годувати"
+   ],
+   "examples": [
+    {
+     "text": "I'll feed the dog.",
+     "translation": "Я погодую собаку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

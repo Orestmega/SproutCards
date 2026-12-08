@@ -1,0 +1,326 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-technology-en-uk",
+  "name": "A2 · Phones and computers",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Everyday technology.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-technology-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-technology-en-uk-1",
+   "term": "laptop",
+   "translations": [
+    "ноутбук"
+   ],
+   "examples": [
+    {
+     "text": "Give me that laptop.",
+     "translation": "Дай мені он той ноутбук."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-2",
+   "term": "tablet",
+   "translations": [
+    "планшет"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-3",
+   "term": "screen",
+   "translations": [
+    "екран"
+   ],
+   "examples": [
+    {
+     "text": "What's the screen resolution?",
+     "translation": "Що таке роздільна здатність екрану?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-4",
+   "term": "keyboard",
+   "translations": [
+    "клавіатура"
+   ],
+   "examples": [
+    {
+     "text": "I need a keyboard.",
+     "translation": "Мені потрібна клавіатура."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-5",
+   "term": "charger",
+   "translations": [
+    "зарядний пристрій"
+   ],
+   "examples": [
+    {
+     "text": "I forgot to put my phone on the charger last night.",
+     "translation": "Я вчора ввечері забув поставити телефон на зарядку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-6",
+   "term": "battery",
+   "translations": [
+    "батарея",
+    "акумулятор"
+   ],
+   "examples": [
+    {
+     "text": "The battery is low.",
+     "translation": "Батарея розряджена!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-7",
+   "term": "password",
+   "translations": [
+    "пароль"
+   ],
+   "examples": [
+    {
+     "text": "What's the password?",
+     "translation": "Який пароль?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-8",
+   "term": "website",
+   "translations": [
+    "вебсайт"
+   ],
+   "examples": [
+    {
+     "text": "The website is down.",
+     "translation": "Сайт недоступний."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-9",
+   "term": "app",
+   "translations": [
+    "застосунок"
+   ],
+   "examples": [
+    {
+     "text": "Is there an app for that?",
+     "translation": "Для цього є якась програма?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-10",
+   "term": "download",
+   "translations": [
+    "завантажувати"
+   ],
+   "examples": [
+    {
+     "text": "File download completed.",
+     "translation": "Завантаження файлу закінчено."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-11",
+   "term": "upload",
+   "translations": [
+    "вивантажувати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-12",
+   "term": "message",
+   "translations": [
+    "повідомлення"
+   ],
+   "examples": [
+    {
+     "text": "I saw the message.",
+     "translation": "Я бачив повідомлення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-13",
+   "term": "text",
+   "translations": [
+    "писати повідомлення"
+   ],
+   "examples": [
+    {
+     "text": "Translate this text.",
+     "translation": "Переклади цей текст."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-14",
+   "term": "online",
+   "translations": [
+    "онлайн",
+    "в мережі"
+   ],
+   "examples": [
+    {
+     "text": "I'm always online.",
+     "translation": "Я завжди онлайн."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-15",
+   "term": "internet",
+   "translations": [
+    "інтернет"
+   ],
+   "examples": [
+    {
+     "text": "I love the internet.",
+     "translation": "Я люблю інтернет."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-16",
+   "term": "camera",
+   "translations": [
+    "камера",
+    "фотоапарат"
+   ],
+   "examples": [
+    {
+     "text": "I got a new camera.",
+     "translation": "У мене новий фотоапарат."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-17",
+   "term": "printer",
+   "translations": [
+    "принтер"
+   ],
+   "examples": [
+    {
+     "text": "I need printer paper.",
+     "translation": "Мені потрібний папір для принтера."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-18",
+   "term": "file",
+   "translations": [
+    "файл"
+   ],
+   "examples": [
+    {
+     "text": "What's in the file?",
+     "translation": "Що містить файл?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-19",
+   "term": "save",
+   "translations": [
+    "зберігати"
+   ],
+   "examples": [
+    {
+     "text": "Can you save them?",
+     "translation": "Можеш їх врятувати?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-20",
+   "term": "delete",
+   "translations": [
+    "видаляти"
+   ],
+   "examples": [
+    {
+     "text": "Delete this comment.",
+     "translation": "Видали цей коментар."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-technology-en-uk-21",
+   "term": "click",
+   "translations": [
+    "клацати",
+    "натиснути"
+   ],
+   "examples": [
+    {
+     "text": "It didn't click with him.",
+     "translation": "До нього не дійшло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

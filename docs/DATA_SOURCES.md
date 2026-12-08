@@ -31,6 +31,14 @@ The raw files are kept in `data-cache/` (git-ignored, not published). Only the d
   `scripts/data/translations.en-uk.json`), unchecked, `reviewed: false`. Their example sentences come from the
   same Tatoeba export as the other decks (CC BY 2.0 FR, authors listed in `public/catalog/attribution/`).
 
+- **Level decks A2–C1** (from 2026-12-08): for each level, 30 topic decks of about 20 words
+  (`scripts/data/levels/<level>.json`), with the words **chosen for the level and translated by the same AI
+  assistant**. The level is the assistant's **estimate**; no official CEFR word list is used (the Oxford
+  3000/5000, the English Vocabulary Profile and similar lists are copyrighted, so they were not consulted or
+  copied). The app says so next to the level filter. Unchecked, `reviewed: false`. A word that is already in an
+  earlier deck is left out by `scripts/build-catalog.ts`. Example sentences come from the same Tatoeba export
+  (CC BY 2.0 FR, authors in `public/catalog/attribution/`).
+
 ## The mascot picture (AI-generated)
 
 - What: the Sprout character in `src/assets/mascot/*.webp` (three pictures: as it is, without eyes, without

@@ -1,16 +1,20 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Link } from 'react-router-dom';
-import { localize, prepareCatalogBundle } from '../../core/catalog';
-import type { CatalogEntry, CatalogIndex } from '../../core/catalog';
+import { CATALOG_LEVELS, filterCatalog, localize, prepareCatalogBundle } from '../../core/catalog';
+import type { CatalogEntry, CatalogFilter, CatalogIndex } from '../../core/catalog';
 import { useI18n } from '../../i18n';
 import { useApp, useRepo } from '../AppProviders';
 import { catalogUrl, fetchCatalogDeck, fetchCatalogIndex } from '../catalog';
 import type { CatalogFailure } from '../catalog';
 import { Button } from '../components/Button';
 import { DeckAvatar } from '../components/DeckCard';
+import { SearchField } from '../components/Fields';
 import { PageHeader } from '../components/Layout';
 import { Notice } from '../components/Notice';
+
+/** Decks shown at first and added by "Show more": a long catalog would be a heavy, endless page. */
+const PAGE = 24;
 
 type Loaded =
   | { status: 'loading' }
@@ -78,6 +82,12 @@ function CatalogList({ index }: { index: CatalogIndex }) {
   const { settings } = useApp();
   const [busyId, setBusyId] = useState<string | null>(null);
   const [message, setMessage] = useState<Message | null>(null);
+  const [level, setLevel] = useState<CatalogFilter['level']>('all');
+  const [query, setQuery] = useState('');
+  const [limit, setLimit] = useState(PAGE);
+  const shown = filterCatalog(index.decks, { level, query });
+  // the level chips only when the catalog has level decks
+  const hasLevels = index.decks.some((d) => d.level !== undefined);
   // catalog id -> id of the deck the user already has
   const added = useLiveQuery(
     async () =>
@@ -134,8 +144,41 @@ function CatalogList({ index }: { index: CatalogIndex }) {
         </Notice>
       )}
 
+      <SearchField
+        label={t('catalog.search')}
+        value={query}
+        onChange={(value) => {
+          setQuery(value);
+          setLimit(PAGE);
+        }}
+      />
+      {hasLevels && (
+        <>
+          <div className="chips" role="group" aria-label={t('catalog.levels')}>
+            {(['all', 'basics', ...CATALOG_LEVELS] as const).map((choice) => (
+              <button
+                key={choice}
+                type="button"
+                className="chip"
+                aria-pressed={level === choice}
+                onClick={() => {
+                  setLevel(choice);
+                  setLimit(PAGE);
+                }}
+              >
+                {choice === 'all' || choice === 'basics' ? t(`catalog.level.${choice}`) : choice}
+              </button>
+            ))}
+          </div>
+          <p className="muted">{t('catalog.levelNote')}</p>
+        </>
+      )}
+      <p className="muted" aria-live="polite">
+        {shown.length === 0 ? t('common.nothingFound') : tp('catalog.count', shown.length)}
+      </p>
+
       <ul className="deck-grid">
-        {index.decks.map((entry) => {
+        {shown.slice(0, limit).map((entry) => {
           const existing = added?.get(entry.id);
           return (
             <li key={entry.id}>
@@ -144,9 +187,12 @@ function CatalogList({ index }: { index: CatalogIndex }) {
                   <DeckAvatar id={entry.id} name={localize(entry.title, language)} />
                   <span className="list-row__main">
                     <span className="deck-card__name">{localize(entry.title, language)}</span>
-                    {!entry.reviewed && (
-                      <span>
-                        <span className="badge badge--warn">{t('catalog.unchecked')}</span>
+                    {(entry.level || !entry.reviewed) && (
+                      <span className="catalog-card__badges">
+                        {entry.level && <span className="badge">{entry.level}</span>}
+                        {!entry.reviewed && (
+                          <span className="badge badge--warn">{t('catalog.unchecked')}</span>
+                        )}
                       </span>
                     )}
                   </span>
@@ -181,6 +227,11 @@ function CatalogList({ index }: { index: CatalogIndex }) {
           );
         })}
       </ul>
+      {shown.length > limit && (
+        <Button variant="secondary" onClick={() => setLimit((n) => n + PAGE)}>
+          {t('catalog.more')}
+        </Button>
+      )}
     </>
   );
 }

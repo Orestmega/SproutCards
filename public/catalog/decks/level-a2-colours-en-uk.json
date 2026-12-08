@@ -1,0 +1,317 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-colours-en-uk",
+  "name": "A2 · Colours and shapes",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Describing what things look like.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-colours-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-colours-en-uk-1",
+   "term": "red",
+   "translations": [
+    "червоний"
+   ],
+   "examples": [
+    {
+     "text": "He wore red pants.",
+     "translation": "Він носив червоні штани."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-2",
+   "term": "blue",
+   "translations": [
+    "синій"
+   ],
+   "examples": [
+    {
+     "text": "His eyes are blue.",
+     "translation": "У нього блакитні очі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-3",
+   "term": "green",
+   "translations": [
+    "зелений"
+   ],
+   "examples": [
+    {
+     "text": "He has green eyes.",
+     "translation": "В нього зелені очі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-4",
+   "term": "yellow",
+   "translations": [
+    "жовтий"
+   ],
+   "examples": [
+    {
+     "text": "The car is yellow.",
+     "translation": "Машина жовта."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-5",
+   "term": "black",
+   "translations": [
+    "чорний"
+   ],
+   "examples": [
+    {
+     "text": "Black becomes you.",
+     "translation": "Чорний тобі личить."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-6",
+   "term": "white",
+   "translations": [
+    "білий"
+   ],
+   "examples": [
+    {
+     "text": "My dogs are white.",
+     "translation": "Мої собаки білі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-7",
+   "term": "grey",
+   "translations": [
+    "сірий"
+   ],
+   "examples": [
+    {
+     "text": "The cloud is grey.",
+     "translation": "Хмара сіра."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-8",
+   "term": "brown",
+   "translations": [
+    "коричневий"
+   ],
+   "examples": [
+    {
+     "text": "He has brown eyes.",
+     "translation": "У нього карі очі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-9",
+   "term": "pink",
+   "translations": [
+    "рожевий"
+   ],
+   "examples": [
+    {
+     "text": "I have a pink car.",
+     "translation": "У мене рожевий автомобіль."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-10",
+   "term": "purple",
+   "translations": [
+    "фіолетовий"
+   ],
+   "examples": [
+    {
+     "text": "His socks are purple.",
+     "translation": "Його шкарпетки фіолетові."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-11",
+   "term": "light",
+   "translations": [
+    "світлий"
+   ],
+   "examples": [
+    {
+     "text": "The light went on.",
+     "translation": "Увімкнули світло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-12",
+   "term": "dark",
+   "translations": [
+    "темний"
+   ],
+   "examples": [
+    {
+     "text": "It's dark outside.",
+     "translation": "Надворі темно."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-13",
+   "term": "circle",
+   "translations": [
+    "коло"
+   ],
+   "examples": [
+    {
+     "text": "Draw a small circle.",
+     "translation": "Намалюй маленьке коло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-14",
+   "term": "triangle",
+   "translations": [
+    "трикутник"
+   ],
+   "examples": [
+    {
+     "text": "This is a triangle.",
+     "translation": "Це трикутник."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-15",
+   "term": "line",
+   "translations": [
+    "лінія"
+   ],
+   "examples": [
+    {
+     "text": "I'm first in line.",
+     "translation": "Я перший у черзі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-16",
+   "term": "round",
+   "translations": [
+    "круглий"
+   ],
+   "examples": [
+    {
+     "text": "The ball is round.",
+     "translation": "М'яч круглий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-17",
+   "term": "colourful",
+   "translations": [
+    "барвистий"
+   ],
+   "examples": [
+    {
+     "text": "Women like colourful umbrellas.",
+     "translation": "Жінкам подобаються барвисті парасольки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-18",
+   "term": "shape",
+   "translations": [
+    "форма"
+   ],
+   "examples": [
+    {
+     "text": "I'm in good shape.",
+     "translation": "Я в гарній формі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-19",
+   "term": "dot",
+   "translations": [
+    "крапка"
+   ],
+   "examples": [
+    {
+     "text": "Be here at six o'clock on the dot.",
+     "translation": "Буть тут рівно о шостій."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-colours-en-uk-20",
+   "term": "striped",
+   "translations": [
+    "смугастий"
+   ],
+   "examples": [
+    {
+     "text": "I like this striped shirt.",
+     "translation": "Мені подобається ця смугаста сорочка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

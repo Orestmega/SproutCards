@@ -1,0 +1,331 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-restaurant-en-uk",
+  "name": "A2 · At a restaurant",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Ordering a meal and paying.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-restaurant-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-restaurant-en-uk-1",
+   "term": "waitress",
+   "translations": [
+    "офіціантка"
+   ],
+   "examples": [
+    {
+     "text": "I'm not a waitress.",
+     "translation": "Я не офіціантка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-2",
+   "term": "order",
+   "translations": [
+    "замовляти",
+    "замовлення"
+   ],
+   "examples": [
+    {
+     "text": "Here's your order.",
+     "translation": "Ось ваше замовлення."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-3",
+   "term": "starter",
+   "translations": [
+    "закуска"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-4",
+   "term": "main course",
+   "translations": [
+    "основна страва"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-5",
+   "term": "dessert",
+   "translations": [
+    "десерт"
+   ],
+   "examples": [
+    {
+     "text": "What's for dessert?",
+     "translation": "Що на десерт?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-6",
+   "term": "dish",
+   "translations": [
+    "страва"
+   ],
+   "examples": [
+    {
+     "text": "This dish is tasty.",
+     "translation": "Ця страва смачна."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-7",
+   "term": "portion",
+   "translations": [
+    "порція"
+   ],
+   "examples": [
+    {
+     "text": "Land occupies the minor portion of the earth's surface.",
+     "translation": "Суходіл займає меншу частину земної поверхні."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-8",
+   "term": "tip",
+   "translations": [
+    "чайові"
+   ],
+   "examples": [
+    {
+     "text": "Don't tip it over.",
+     "translation": "Не переверни."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-9",
+   "term": "book a table",
+   "translations": [
+    "забронювати столик"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-10",
+   "term": "vegetarian",
+   "translations": [
+    "вегетаріанський",
+    "вегетаріанець"
+   ],
+   "examples": [
+    {
+     "text": "I am a vegetarian.",
+     "translation": "Я вегетаріанець."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-11",
+   "term": "spicy",
+   "translations": [
+    "гострий"
+   ],
+   "examples": [
+    {
+     "text": "The food is spicy.",
+     "translation": "Їжа гостра."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-12",
+   "term": "sweet",
+   "translations": [
+    "солодкий"
+   ],
+   "examples": [
+    {
+     "text": "You're very sweet.",
+     "translation": "Ти дуже милий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-13",
+   "term": "sour",
+   "translations": [
+    "кислий"
+   ],
+   "examples": [
+    {
+     "text": "The milk went sour.",
+     "translation": "Молоко скисло."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-14",
+   "term": "bitter",
+   "translations": [
+    "гіркий"
+   ],
+   "examples": [
+    {
+     "text": "Victory is bitter.",
+     "translation": "Перемога гірка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-15",
+   "term": "fresh",
+   "translations": [
+    "свіжий"
+   ],
+   "examples": [
+    {
+     "text": "The milk is fresh.",
+     "translation": "Молоко свіже."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-16",
+   "term": "steak",
+   "translations": [
+    "стейк"
+   ],
+   "examples": [
+    {
+     "text": "I want to eat steak.",
+     "translation": "Я хочу з'їсти стейк."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-17",
+   "term": "pasta",
+   "translations": [
+    "паста",
+    "макарони"
+   ],
+   "examples": [
+    {
+     "text": "Do you like pasta?",
+     "translation": "Ти любиш макарони?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-18",
+   "term": "sauce",
+   "translations": [
+    "соус"
+   ],
+   "examples": [
+    {
+     "text": "Try it without sauce.",
+     "translation": "Покуштуй це без соусу."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-19",
+   "term": "napkin",
+   "translations": [
+    "серветка"
+   ],
+   "examples": [
+    {
+     "text": "Waiter, I need a napkin.",
+     "translation": "Офіціанте, мені потрібна серветка."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-20",
+   "term": "glass",
+   "translations": [
+    "склянка",
+    "келих"
+   ],
+   "examples": [
+    {
+     "text": "My glass is empty.",
+     "translation": "Моя склянка пуста."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-21",
+   "term": "bottle",
+   "translations": [
+    "пляшка"
+   ],
+   "examples": [
+    {
+     "text": "Where's my bottle?",
+     "translation": "Де моя пляшка?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-restaurant-en-uk-22",
+   "term": "takeaway",
+   "translations": [
+    "їжа на виніс"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

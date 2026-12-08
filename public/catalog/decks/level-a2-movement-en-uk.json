@@ -1,0 +1,325 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-movement-en-uk",
+  "name": "A2 · Moving around",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "Verbs for moving.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-movement-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-movement-en-uk-1",
+   "term": "climb",
+   "translations": [
+    "лізти",
+    "підніматися"
+   ],
+   "examples": [
+    {
+     "text": "Monkeys climb trees.",
+     "translation": "Мавпи лазять по деревах."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-2",
+   "term": "jump",
+   "translations": [
+    "стрибати"
+   ],
+   "examples": [
+    {
+     "text": "She can jump high.",
+     "translation": "Вона вміє високо стрибати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-3",
+   "term": "fall",
+   "translations": [
+    "падати"
+   ],
+   "examples": [
+    {
+     "text": "Don't fall asleep.",
+     "translation": "Не засинай."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-4",
+   "term": "drive",
+   "translations": [
+    "кермувати",
+    "їхати (автом)"
+   ],
+   "examples": [
+    {
+     "text": "I can drive a car.",
+     "translation": "Я вмію водити машину."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-5",
+   "term": "ride",
+   "translations": [
+    "їхати (на велосипеді, коні)"
+   ],
+   "examples": [
+    {
+     "text": "I gave her a ride.",
+     "translation": "Я її підвіз."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-6",
+   "term": "fly",
+   "translations": [
+    "літати"
+   ],
+   "examples": [
+    {
+     "text": "Can all birds fly?",
+     "translation": "Всі птахи вміють літати?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-7",
+   "term": "push",
+   "translations": [
+    "штовхати"
+   ],
+   "examples": [
+    {
+     "text": "Push the door open.",
+     "translation": "Штовхни й відчини двері."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-8",
+   "term": "pull",
+   "translations": [
+    "тягнути"
+   ],
+   "examples": [
+    {
+     "text": "Don't pull my leg!",
+     "translation": "Не вішай мені лапшу на вуха!"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-9",
+   "term": "carry",
+   "translations": [
+    "нести"
+   ],
+   "examples": [
+    {
+     "text": "Rats carry diseases.",
+     "translation": "Щури переносять захворювання."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-10",
+   "term": "lift",
+   "translations": [
+    "піднімати"
+   ],
+   "examples": [
+    {
+     "text": "Can't you lift me?",
+     "translation": "Хіба ти не можеш мене підняти?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-11",
+   "term": "throw",
+   "translations": [
+    "кидати"
+   ],
+   "examples": [
+    {
+     "text": "Throw me the ball.",
+     "translation": "Кинь мені м'яч."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-12",
+   "term": "catch",
+   "translations": [
+    "ловити"
+   ],
+   "examples": [
+    {
+     "text": "Let's catch a bite.",
+     "translation": "Ходімо щось перекусимо."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-13",
+   "term": "follow",
+   "translations": [
+    "іти слідом"
+   ],
+   "examples": [
+    {
+     "text": "I can't follow you.",
+     "translation": "Я не розумію тебе."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-14",
+   "term": "cross",
+   "translations": [
+    "перетинати"
+   ],
+   "examples": [
+    {
+     "text": "Cross your fingers.",
+     "translation": "Схрести пальці."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-15",
+   "term": "enter",
+   "translations": [
+    "входити"
+   ],
+   "examples": [
+    {
+     "text": "You may enter now.",
+     "translation": "Тепер можете увійти."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-16",
+   "term": "return",
+   "translations": [
+    "повертатися"
+   ],
+   "examples": [
+    {
+     "text": "Return to the ship.",
+     "translation": "Повертайся на корабель."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-17",
+   "term": "move",
+   "translations": [
+    "рухатися",
+    "переїжджати"
+   ],
+   "examples": [
+    {
+     "text": "He helped me move.",
+     "translation": "Він допоміг мені переїхати."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-18",
+   "term": "hurry up",
+   "translations": [
+    "поквапитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-19",
+   "term": "slow down",
+   "translations": [
+    "сповільнитися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-20",
+   "term": "turn around",
+   "translations": [
+    "обернутися"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-21",
+   "term": "lie down",
+   "translations": [
+    "лягти"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-movement-en-uk-22",
+   "term": "get up early",
+   "translations": [
+    "рано вставати"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

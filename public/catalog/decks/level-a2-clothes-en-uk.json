@@ -1,0 +1,346 @@
+{
+ "format": "sproutcards-deck",
+ "version": 1,
+ "deck": {
+  "id": "level-a2-clothes-en-uk",
+  "name": "A2 · Clothes",
+  "learningLang": "en",
+  "translationLang": "uk",
+  "description": "What we wear every day.",
+  "source": "SproutCards catalog",
+  "catalogId": "level-a2-clothes-en-uk",
+  "createdAt": 0
+ },
+ "cards": [
+  {
+   "id": "level-a2-clothes-en-uk-1",
+   "term": "jacket",
+   "translations": [
+    "куртка",
+    "піджак"
+   ],
+   "examples": [
+    {
+     "text": "Where's my jacket?",
+     "translation": "Де моя куртка?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-2",
+   "term": "coat",
+   "translations": [
+    "пальто"
+   ],
+   "examples": [
+    {
+     "text": "He had no coat on.",
+     "translation": "На ньому не було ніякого пальта."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-3",
+   "term": "sweater",
+   "translations": [
+    "светр"
+   ],
+   "examples": [
+    {
+     "text": "Put on this sweater.",
+     "translation": "Одягни цей светр."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-4",
+   "term": "jeans",
+   "translations": [
+    "джинси"
+   ],
+   "examples": [
+    {
+     "text": "I have blue jeans on.",
+     "translation": "Я у синіх джинсах."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-5",
+   "term": "trousers",
+   "translations": [
+    "штани"
+   ],
+   "examples": [
+    {
+     "text": "I need new trousers.",
+     "translation": "Мені потрібні нові брюки."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-6",
+   "term": "skirt",
+   "translations": [
+    "спідниця"
+   ],
+   "examples": [
+    {
+     "text": "I like that skirt.",
+     "translation": "Мені подобається ця спідниця."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-7",
+   "term": "T-shirt",
+   "translations": [
+    "футболка"
+   ],
+   "examples": [],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-8",
+   "term": "socks",
+   "translations": [
+    "шкарпетки"
+   ],
+   "examples": [
+    {
+     "text": "Where are my socks?",
+     "translation": "Де мої шкарпетки?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-9",
+   "term": "boots",
+   "translations": [
+    "чоботи"
+   ],
+   "examples": [
+    {
+     "text": "I often wear boots.",
+     "translation": "Я часто ношу черевики."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-10",
+   "term": "trainers",
+   "translations": [
+    "кросівки"
+   ],
+   "examples": [
+    {
+     "text": "My trainers are wet.",
+     "translation": "Мої кросівкі мокрі."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-11",
+   "term": "hat",
+   "translations": [
+    "капелюх",
+    "шапка"
+   ],
+   "examples": [
+    {
+     "text": "Is this hat yours?",
+     "translation": "Це твій капелюх?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-12",
+   "term": "scarf",
+   "translations": [
+    "шарф"
+   ],
+   "examples": [
+    {
+     "text": "I forgot my scarf.",
+     "translation": "Я забув шарф."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-13",
+   "term": "gloves",
+   "translations": [
+    "рукавички"
+   ],
+   "examples": [
+    {
+     "text": "I need new gloves.",
+     "translation": "Мені потрібні нові рукавички."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-14",
+   "term": "belt",
+   "translations": [
+    "ремінь",
+    "пасок"
+   ],
+   "examples": [
+    {
+     "text": "The belt is brown.",
+     "translation": "Ремінь коричневий."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-15",
+   "term": "pocket",
+   "translations": [
+    "кишеня"
+   ],
+   "examples": [
+    {
+     "text": "It's in my pocket.",
+     "translation": "Він у мене в кишені."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-16",
+   "term": "button",
+   "translations": [
+    "ґудзик"
+   ],
+   "examples": [
+    {
+     "text": "Press this button.",
+     "translation": "Натисни цю кнопку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-17",
+   "term": "zip",
+   "translations": [
+    "блискавка (застібка)"
+   ],
+   "examples": [
+    {
+     "text": "What's your zip code?",
+     "translation": "Який твій поштовий індекс?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-18",
+   "term": "tie",
+   "translations": [
+    "краватка"
+   ],
+   "examples": [
+    {
+     "text": "Take off your tie.",
+     "translation": "Зніми краватку."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-19",
+   "term": "suit",
+   "translations": [
+    "костюм"
+   ],
+   "examples": [
+    {
+     "text": "Change into your suit.",
+     "translation": "Переодягнись у свій костюм."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-20",
+   "term": "pyjamas",
+   "translations": [
+    "піжама"
+   ],
+   "examples": [
+    {
+     "text": "Your pyjamas are naff.",
+     "translation": "У тебе негарна піжама."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-21",
+   "term": "uniform",
+   "translations": [
+    "форма",
+    "уніформа"
+   ],
+   "examples": [
+    {
+     "text": "Where's your uniform?",
+     "translation": "Де твоя форма?"
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  },
+  {
+   "id": "level-a2-clothes-en-uk-22",
+   "term": "wear",
+   "translations": [
+    "носити (одяг)"
+   ],
+   "examples": [
+    {
+     "text": "I never wear pink.",
+     "translation": "Я ніколи не ходжу в рожевому."
+    }
+   ],
+   "reviewed": false,
+   "createdAt": 0
+  }
+ ],
+ "progress": []
+}

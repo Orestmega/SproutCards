@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
+  filterCatalog,
   isSafeCatalogPath,
   localize,
   parseCatalogIndex,
@@ -47,6 +48,12 @@ describe('parseCatalogIndex', () => {
     expect(parseCatalogIndex(index([entry({ kind: 'other' })]))).toBeNull();
   });
 
+  it('keeps a known level and rejects an unknown one', () => {
+    expect(parseCatalogIndex(index([entry({ level: 'B1' })]))?.decks[0]?.level).toBe('B1');
+    expect(parseCatalogIndex(index())?.decks[0]).not.toHaveProperty('level');
+    expect(parseCatalogIndex(index([entry({ level: 'Z9' })]))).toBeNull();
+  });
+
   it('rejects duplicate ids', () => {
     expect(parseCatalogIndex(index([entry(), entry()]))).toBeNull();
   });
@@ -63,6 +70,41 @@ describe('parseCatalogIndex', () => {
     }
     expect(isSafeCatalogPath('decks/ok-1.json')).toBe(true);
     expect(isSafeCatalogPath('decks\\bad.json')).toBe(false);
+  });
+});
+
+describe('filterCatalog', () => {
+  const decks = parseCatalogIndex(
+    index([
+      entry({ id: 'starter' }),
+      entry({
+        id: 'a2-food',
+        level: 'A2',
+        title: { en: 'A2 · Food', uk: 'A2 · Їжа' },
+        description: { en: 'Meals', uk: 'Страви' },
+      }),
+      entry({
+        id: 'b1-work',
+        level: 'B1',
+        title: { en: 'B1 · Work', uk: 'B1 · Робота' },
+        description: { en: 'The office', uk: 'Офіс' },
+      }),
+    ]),
+  )?.decks as CatalogEntry[];
+  const ids = (level: Parameters<typeof filterCatalog>[1]['level'], query = '') =>
+    filterCatalog(decks, { level, query }).map((d) => d.id);
+
+  it('shows everything, the starter decks only, or one level', () => {
+    expect(ids('all')).toEqual(['starter', 'a2-food', 'b1-work']);
+    expect(ids('basics')).toEqual(['starter']);
+    expect(ids('B1')).toEqual(['b1-work']);
+    expect(ids('C1')).toEqual([]);
+  });
+
+  it('searches titles and descriptions in both languages, ignoring case and spaces', () => {
+    expect(ids('all', '  FOOD ')).toEqual(['a2-food']);
+    expect(ids('all', 'офіс')).toEqual(['b1-work']);
+    expect(ids('A2', 'робота')).toEqual([]);
   });
 });
 
@@ -99,9 +141,18 @@ describe('the generated catalog in public/catalog', () => {
   const raw = JSON.parse(readFileSync(join(root, 'index.json'), 'utf8'));
   const catalog = parseCatalogIndex(raw);
 
-  it('has a valid index with the starter decks', () => {
+  it('has a valid index with the starter decks first, then the level decks', () => {
     expect(catalog).not.toBeNull();
-    const ids = catalog?.decks.map((d) => d.id);
+    const starter = catalog?.decks.filter((d) => d.level === undefined) ?? [];
+    const levels = catalog?.decks.filter((d) => d.level !== undefined) ?? [];
+    expect(catalog?.decks.slice(0, starter.length)).toEqual(starter);
+    for (const deck of levels) {
+      const level = (deck.level ?? '').toLowerCase();
+      expect(deck.id.startsWith('level-' + level + '-')).toBe(true);
+      expect(deck.id.endsWith('-en-uk')).toBe(true);
+      expect(deck.title.en.startsWith(deck.level + ' · ')).toBe(true);
+    }
+    const ids = starter.map((d) => d.id);
     expect(ids).toEqual([
       'freq-en-uk-1',
       'freq-en-uk-2',
@@ -174,6 +225,20 @@ describe('the generated catalog in public/catalog', () => {
       });
     });
   }
+
+  it('a level deck never repeats a word of another deck', () => {
+    const seen = new Set<string>();
+    for (const deck of catalog?.decks ?? []) {
+      const parsed = parseExchange(readFileSync(join(root, deck.file), 'utf8'));
+      const terms = parsed.ok
+        ? (parsed.value[0]?.cards ?? []).map((c) => c.term.toLowerCase())
+        : [];
+      for (const term of terms) {
+        if (deck.level !== undefined) expect(seen.has(term), deck.id + ': ' + term).toBe(false);
+        seen.add(term);
+      }
+    }
+  });
 
   it('never gives the same example sentence to two cards', () => {
     const seen = new Set<string>();
