@@ -292,8 +292,8 @@ challenge is a "challenges" reward. `wholeDeck.ts`: the "learn the whole deck" m
 `getSettings` drops an old saved `cheats` value. Learned
 words for rewards, achievements and the rank are `learnedCount` (best reps ≥ 1), not blooms.
 
-`gardenBeds.ts` (`gardenFields`): one field per learning language, one bed per deck; a bed lists only growing
-words and counts the rest as seeds, so the garden scales to many languages and big decks.
+The garden screen no longer shows every word as a plant (the beds, the seed bag and `gardenBeds.ts` were removed on
+2026-12-08 at the owner's request); how far a word has grown stays on the deck and progress screens.
 
 `profile.ts`: `gardenRank` (rank by learned words), `activeDays`, `memberSince`, `learnedLanguages`, `cleanName`.
 The profile itself is two settings (`profileName`, `avatar`): no account and no migration.

@@ -2719,51 +2719,6 @@ textarea.input {
   margin-top: var(--space-1);
 }
 
-/* beds: one per deck, every word a plant you can tap */
-.bed {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-}
-
-.bed__name {
-  font-size: 1.0625rem;
-  font-weight: 900;
-}
-
-.bed__plants {
-  list-style: none;
-  margin: 0;
-  padding: var(--space-2);
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
-  gap: var(--space-1);
-  border-radius: var(--radius-md);
-  background: linear-gradient(180deg, transparent 55%, rgb(138 96 65 / 16%));
-}
-
-.bed__plant {
-  width: 100%;
-  aspect-ratio: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 0;
-  border-radius: var(--radius-sm);
-  background: transparent;
-  cursor: pointer;
-  transition: transform var(--motion-medium) var(--ease-spring);
-}
-
-.bed__plant:hover {
-  transform: translateY(-3px) scale(1.12);
-  background: var(--color-surface-sunken);
-}
-
-.bed__plant:active {
-  transform: scale(0.92);
-}
-
 /* the flower collection and decorations: what is not found yet is a silhouette */
 .flower--locked .plant,
 .decor-card--locked .decor {
@@ -2794,20 +2749,6 @@ textarea.input {
 .flower.ach--done .plant {
   animation: plant-sway 3s ease-in-out infinite alternate;
   transform-origin: 50% 100%;
-}
-
-.plant-dialog__top {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-}
-
-.plant-dialog__facts {
-  margin: var(--space-3) 0 0;
-  padding-left: var(--space-5);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
 }
 
 .garden-rules {
@@ -2842,32 +2783,41 @@ textarea.input {
   }
 }
 
-/* the garden in fields (one per language) and beds (one per deck) */
-.field-group {
+/* which deck to study before watering: big rounded choices, one per deck */
+.deck-choice {
+  width: min(92vw, 420px);
+}
+
+.deck-choice__list {
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--space-2);
+  max-height: 55vh;
+  overflow-y: auto;
 }
 
-.field-group__name {
-  font-size: 1.0625rem;
-  font-weight: 900;
-}
-
-.seed-bag {
+.deck-choice__item {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
-  flex-wrap: wrap;
-  padding: var(--space-2) var(--space-3);
+  min-height: 52px;
+  padding: var(--space-2) var(--space-4);
+  border: 2px solid var(--color-border);
   border-radius: var(--radius-md);
-  background: var(--color-surface-sunken);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    border-color var(--motion-fast),
+    background var(--motion-fast);
 }
 
-.seed-bag__text {
-  flex: 1;
-  min-width: 8rem;
-  font-weight: 800;
+.deck-choice__item:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
 }
 
 /* ---------- Profile ---------- */
@@ -3116,10 +3066,6 @@ textarea.input {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-1);
-}
-
-.plant-dialog__plot {
-  margin-top: var(--space-3);
 }
 
 .plant-picker {

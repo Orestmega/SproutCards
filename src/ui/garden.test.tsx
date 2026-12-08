@@ -77,30 +77,39 @@ describe('garden screen', () => {
     ).toBeInTheDocument();
   });
 
-  it('shows every word as a plant (no flowers: they are rewards); tapping one tells its word, stage, next review', async () => {
+  it('"Study now" before watering: one deck opens it, several decks ask which one', async () => {
     const user = userEvent.setup();
-    await seed();
-    open('/garden');
-    const beds = await screen.findByRole('heading', { name: 'Beds' });
-    const section = beds.closest('section') as HTMLElement;
-    // what grows is a plant to tap; the word not studied yet waits in the bag of seeds
-    expect(within(section).getAllByRole('button')).toHaveLength(2);
-    expect(within(section).getByText('1 seed in the bag')).toBeInTheDocument();
-    expect(
-      within(section).getByRole('link', { name: 'Plant: learn new words' }),
-    ).toBeInTheDocument();
-    expect(
-      within(section).getByRole('button', { name: 'pear: Leaf: learned' }),
-    ).toBeInTheDocument();
-
-    await user.click(
-      within(section).getByRole('button', { name: 'apple: Bush: you know it well' }),
+    const { repo, deck } = await seed();
+    const first = open('/garden');
+    // one deck with words: the button goes straight to it (and words are not shown as plants)
+    expect(await screen.findByRole('link', { name: 'Study now' })).toHaveAttribute(
+      'href',
+      `#/decks/${deck.id}/learn`,
     );
-    const dialog = await screen.findByRole('dialog', { name: /apple/ });
-    expect(within(dialog).getByText('яблуко')).toBeInTheDocument();
-    expect(within(dialog).getByText(/^Next review:/)).toBeInTheDocument();
-    expect(within(dialog).queryByText(/^(Common|Rare|Golden)$/)).toBeNull();
-    await user.click(within(dialog).getByRole('button', { name: 'Close' }));
+    expect(screen.queryByRole('heading', { name: 'Beds' })).toBeNull();
+    first.unmount();
+
+    // a second deck with words, and an empty one (nothing to learn there)
+    const second = await repo.createDeck({
+      name: 'Animals',
+      learningLang: 'en',
+      translationLang: 'uk',
+    });
+    await repo.addCard(second.id, { term: 'cat', translations: ['кіт'] });
+    await repo.createDeck({ name: 'Empty', learningLang: 'en', translationLang: 'uk' });
+    open('/garden');
+    await user.click(await screen.findByRole('button', { name: 'Study now' }));
+    const dialog = await screen.findByRole('dialog', { name: 'Which deck to study?' });
+    expect(within(dialog).getByRole('link', { name: 'Fruit' })).toHaveAttribute(
+      'href',
+      `#/decks/${deck.id}/learn`,
+    );
+    expect(within(dialog).getByRole('link', { name: 'Animals' })).toHaveAttribute(
+      'href',
+      `#/decks/${second.id}/learn`,
+    );
+    expect(within(dialog).queryByRole('link', { name: 'Empty' })).toBeNull();
+    await user.click(within(dialog).getByRole('button', { name: 'Cancel' }));
     await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
   });
 
@@ -133,25 +142,6 @@ describe('garden screen', () => {
     ).toBeInTheDocument();
     expect(document.querySelector('.garden')).toHaveAttribute('data-health', 'wilted');
     expect((await repo.listProgress(deck.id)).map((p) => p.reps).sort()).toEqual([1, 3]);
-  });
-
-  it('has a field for each language being learned, and can show just one', async () => {
-    const user = userEvent.setup();
-    const { repo } = await seed();
-    const german = await repo.createDeck({
-      name: 'Deutsch',
-      learningLang: 'de',
-      translationLang: 'uk',
-    });
-    await repo.addCard(german.id, { term: 'Apfel', translations: ['яблуко'] });
-    open('/garden');
-    expect(await screen.findByRole('heading', { name: /English field/ })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /German field/ })).toBeInTheDocument();
-    await user.click(screen.getByRole('button', { name: 'German' }));
-    expect(screen.queryByRole('heading', { name: /English field/ })).not.toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Deutsch' })).toBeInTheDocument();
-    await user.click(screen.getByRole('button', { name: 'All languages' }));
-    expect(screen.getByRole('heading', { name: /English field/ })).toBeInTheDocument();
   });
 
   it('a flower grows only where one was earned: one learned word, one flower', async () => {
