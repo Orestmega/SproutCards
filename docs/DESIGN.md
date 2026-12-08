@@ -138,8 +138,9 @@ so the brand green is never used behind text.
 
 ## Icons
 
-The app icon is the same idea as the mascot: a page with a sprout on top, white and dark green on the brand green.
-`scripts/make-icons.ts` draws it (no image libraries) into `icon-192.png`, `icon-512.png` (rounded, transparent corners),
-`icon-maskable-512.png` (full bleed; everything important is inside the central 80 % "safe zone") and
-`apple-touch-icon.png`. `public/favicon.svg` is the same picture as SVG. Interface icons are line icons in
+The app icon is Sprout itself, with open eyes as on the home screen, standing on a soft shadow on a pale-to-fresh
+green background (since 2026-12-08). `scripts/make-icons.mjs` draws it from the mascot picture in headless Chrome into
+`icon-192.png`, `icon-512.png` (rounded, transparent corners), `icon-maskable-512.png` (full bleed; Sprout is smaller, so
+it stays inside the central 80 % "safe zone"), `apple-touch-icon.png` and `favicon.png`, plus the Android and iOS icons
+and launch screens. Interface icons are line icons in
 `src/ui/components/Icons.tsx` (24 × 24, `currentColor`).

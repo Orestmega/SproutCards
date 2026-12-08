@@ -71,7 +71,7 @@ Windows неможливо.** Apple вимагає:
 | `npm run cap:sync` | збирає сайт і копіює його в `android/` та `ios/` (разом із плагінами) |
 | `npx cap open android` | відкриває проєкт в Android Studio (потрібна Android Studio) |
 | `npx cap open ios` | відкриває проєкт у Xcode (лише Mac) |
-| `node scripts/make-icons.ts` | заново малює значки й заставки для сайту, Android та iOS |
+| `node scripts/make-icons.mjs` | заново малює значки (Sprout) і заставки для сайту, Android та iOS (потрібен Chrome) |
 
 Код, що відрізняється в додатку, спрямований через `src/ui/native.ts` (`isNativeApp()`): збереження файлів
 (`ui/files.ts`), озвучка (`ui/speech.ts`), вимкнення service worker (`ui/pwa.tsx`). Плагіни: Filesystem і Share
