@@ -19,6 +19,7 @@ import { Button, ButtonLink } from '../components/Button';
 import { DecorationIcon } from '../components/Decoration';
 import { CheckField } from '../components/Fields';
 import { GardenScene } from '../components/GardenScene';
+import { WateringCanArt } from '../components/gardenBits';
 import { MysteryFlower } from '../components/MysteryFlower';
 import { PageHeader } from '../components/Layout';
 import { EmptyState, Notice } from '../components/Notice';
@@ -131,7 +132,9 @@ export function GardenScreen() {
       ) : (
         <section className="card water" aria-labelledby="water-title">
           <span className="water__can" aria-hidden="true">
-            <WateringCan />
+            <svg width="56" height="56" viewBox="0 0 48 48" focusable="false">
+              <WateringCanArt />
+            </svg>
           </span>
           <div className="water__main">
             <h2 className="today__title" id="water-title">
@@ -183,7 +186,7 @@ export function GardenScreen() {
             return (
               <li key={v.id}>
                 <div className={has ? 'ach ach--done flower' : 'ach flower flower--locked'}>
-                  <Plant stage="bloom" variety={v.id} size={56} />
+                  <Plant stage="bloom" variety={v.id} size={68} />
                   <span className="ach__name">{t(`flower.${v.id}`)}</span>
                   <span className={`badge rarity rarity--${v.rarity}`}>
                     {t(`rarity.${v.rarity}`)}
@@ -402,28 +405,5 @@ function PlotDialog({
         )}
       </div>
     </dialog>
-  );
-}
-
-function WateringCan() {
-  return (
-    <svg width="56" height="56" viewBox="0 0 48 48" focusable="false">
-      <path
-        d="M8 18 h22 l-2 22 h-18 z"
-        fill="#4fa6ff"
-        stroke="#2d6fb8"
-        strokeWidth="1.5"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M30 22 l12 -8 l2 3 l-12 10"
-        fill="#4fa6ff"
-        stroke="#2d6fb8"
-        strokeWidth="1.5"
-        strokeLinejoin="round"
-      />
-      <path d="M12 18 q7 -10 14 0" fill="none" stroke="#2d6fb8" strokeWidth="2.5" />
-      <ellipse cx="44" cy="14" rx="2.5" ry="1.4" fill="#2d6fb8" />
-    </svg>
   );
 }

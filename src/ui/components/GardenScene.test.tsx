@@ -1,6 +1,6 @@
 import { render } from '@testing-library/react';
 import { GardenScene } from './GardenScene';
-import { makeGardenArt } from './gardenArt';
+import { hillLight, makeGardenArt } from './gardenArt';
 
 describe('makeGardenArt', () => {
   it('makes the same picture every time', () => {
@@ -11,9 +11,14 @@ describe('makeGardenArt', () => {
     const art = makeGardenArt();
     expect(art.bushes).toHaveLength(7);
     expect(art.clumps).toHaveLength(44);
-    expect(art.wildflowers).toHaveLength(22);
-    for (const item of [...art.bushes, ...art.clumps, ...art.wildflowers]) {
-      expect(item.x).toBeGreaterThanOrEqual(0);
+    // 22 places, and two more flowers next to every second one; the points of the path are `M<x> <y>h.01`
+    const wildflowers = [...art.wild.middles.matchAll(/M(-?[\d.]+) (-?[\d.]+)h/g)].map(
+      ([, x, y]) => ({ x: Number(x), y: Number(y) }),
+    );
+    expect(wildflowers).toHaveLength(44);
+    for (const item of [...art.bushes, ...art.clumps, ...wildflowers]) {
+      // a neighbour of the first wildflower may stand just past the left edge
+      expect(item.x).toBeGreaterThanOrEqual(-5);
       // the front hill's curve bulges a little past the right edge (as in the design)
       expect(item.x).toBeLessThanOrEqual(410);
       // below the highest hill top, above the bottom edge
@@ -21,6 +26,14 @@ describe('makeGardenArt', () => {
       expect(item.y).toBeLessThanOrEqual(240);
     }
     expect(art.fringe.every((d) => d.startsWith('M') && d.length > 1000)).toBe(true);
+  });
+
+  it('draws the small details with sound numbers', () => {
+    const art = makeGardenArt();
+    expect(JSON.stringify(art)).not.toMatch(/NaN|undefined|null|Infinity/);
+    for (const hill of [0, 1, 2]) expect(hillLight(hill, 6)).toMatch(/^M[-\d. QTVZ]+$/);
+    // each colour of the wildflowers is one path
+    expect(art.wild.petals).toHaveLength(4);
   });
 });
 

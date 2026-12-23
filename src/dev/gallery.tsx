@@ -2,13 +2,19 @@
 // (see main.tsx). For checking the drawings by eye; never part of a production build.
 //   ?gallery            the flowers, big and small, fresh and wilted, and the closed buds
 //   ?gallery=garden     the garden picture at every time of day (`&health=wilted` for its state)
+//   ?gallery=rewards    new flowers at the end of a session, the chest, the stages of a word, avatars
 import { createRoot } from 'react-dom/client';
+import { MemoryRouter } from 'react-router-dom';
 import type { DayPart } from '../core/cheer';
 import { DECORATIONS, VARIETIES } from '../core/gardenLife';
-import type { GardenHealth } from '../core/gardenLife';
+import type { GardenHealth, Reward } from '../core/gardenLife';
+import { I18nProvider } from '../i18n';
+import { Avatar } from '../ui/components/Avatar';
 import { GardenScene } from '../ui/components/GardenScene';
 import { MysteryFlower } from '../ui/components/MysteryFlower';
+import { NewFlowers } from '../ui/components/NewFlowers';
 import { Plant } from '../ui/components/Plant';
+import { ChestIcon } from '../ui/components/WeekCard';
 
 const PARTS: DayPart[] = ['morning', 'afternoon', 'evening', 'night'];
 
@@ -74,10 +80,44 @@ function Gardens({ params }: { params: URLSearchParams }) {
   );
 }
 
+const REWARDS: Reward[] = (['rose', 'daisy', 'golden'] as const).map((variety, i) => ({
+  id: `gallery:${i}`,
+  goal: { kind: 'blooms', at: 10 },
+  variety,
+}));
+
+function Rewards() {
+  return (
+    <I18nProvider language="en">
+      <MemoryRouter>
+        <div style={{ display: 'grid', gap: 16, padding: 16, maxWidth: 560 }}>
+          <NewFlowers flowers={REWARDS} />
+          <div style={{ display: 'flex', gap: 24 }}>
+            <ChestIcon open={false} opening={false} flower={null} />
+            <ChestIcon open opening={false} flower="magnolia" />
+          </div>
+          <div style={{ display: 'flex', gap: 12 }}>
+            {(['seed', 'sprout', 'leaf', 'bloom'] as const).map((stage) => (
+              <Plant key={stage} stage={stage} size={96} />
+            ))}
+          </div>
+          <div style={{ display: 'flex', gap: 12 }}>
+            {(['sprout', 'sunflower', 'iris', 'snowdrop'] as const).map((avatar) => (
+              <Avatar key={avatar} avatar={avatar} />
+            ))}
+          </div>
+        </div>
+      </MemoryRouter>
+    </I18nProvider>
+  );
+}
+
 export function showGallery(root: HTMLElement, params: URLSearchParams) {
   createRoot(root).render(
     params.get('gallery') === 'garden' ? (
       <Gardens params={params} />
+    ) : params.get('gallery') === 'rewards' ? (
+      <Rewards />
     ) : (
       <Flowers only={params.get('only')} />
     ),

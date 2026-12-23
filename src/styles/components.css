@@ -1176,6 +1176,8 @@ textarea.input {
   --g-path: #e3c993;
   --g-blade1: #5fa543;
   --g-blade2: #86c25f;
+  /* how much of the sky the pond mirrors: the orange of the morning would turn blue water grey */
+  --g-mirror: 0.3;
 }
 
 .garden--evening {
@@ -1241,7 +1243,8 @@ textarea.input {
 .garden__sky {
   position: absolute;
   top: 0;
-  right: 0;
+  /* on a wide screen the sun stands beside the apple tree, not behind it (on a phone: 0) */
+  right: max(0px, (100cqw - 400px) * 0.25);
   width: min(100%, 400px);
   height: auto;
   overflow: visible;
@@ -1458,19 +1461,6 @@ textarea.input {
     opacity: 0;
     transform: rotate(-18deg) translateX(-160px);
   }
-}
-
-.garden__plant {
-  transform-box: fill-box;
-  transform-origin: 50% 100%;
-  animation: plant-sway 3.4s ease-in-out infinite alternate;
-}
-
-.garden__plant:nth-child(2n) {
-  animation-delay: -1.4s;
-}
-.garden__plant:nth-child(3n) {
-  animation-delay: -2.3s;
 }
 
 @keyframes plant-sway {
@@ -2466,7 +2456,8 @@ textarea.input {
 
 .garden .plant__sway {
   transform-origin: 16px 28px;
-  --amp: 1.4deg;
+  /* only the plant sways in the wind, the earth under it stands still */
+  --amp: 2.8deg;
   animation: plant-sway-soft 3.6s ease-in-out infinite alternate;
   animation-delay: var(--sd);
 }
@@ -2496,19 +2487,19 @@ textarea.input {
 }
 
 .plant__head {
-  /* where the head is joined to its stem (per kind, set in Plant.tsx) */
-  transform-origin: var(--px, 16px) var(--py, 12.5px);
-  transform: rotate(calc(var(--wh, 0) * var(--bow, 58deg) * var(--dir, 1) * var(--k, 1)))
+  /* where the head is joined to its stem */
+  transform-origin: 16px 12.5px;
+  transform: rotate(calc(var(--wh, 0) * 58deg * var(--dir, 1) * var(--k, 1)))
     scale(calc(1 - var(--wh, 0) * 0.1));
 }
 
 .plant__leaf-r {
-  transform-origin: var(--lx, 16px) var(--ly, 24px);
+  transform-origin: 16px 24px;
   transform: rotate(calc(var(--wl, 0) * 30deg)) scale(calc(1 - var(--wl, 0) * 0.1));
 }
 
 .plant__leaf-l {
-  transform-origin: var(--lx, 16px) var(--ly, 25px);
+  transform-origin: 16px 25px;
   transform: rotate(calc(var(--wl, 0) * -30deg)) scale(calc(1 - var(--wl, 0) * 0.1));
 }
 
@@ -2592,7 +2583,7 @@ textarea.input {
 
 .decor__reed {
   transform-box: view-box;
-  transform-origin: 89px 20px;
+  transform-origin: 10px 22px;
   animation: decor-sway 4s ease-in-out infinite alternate;
 }
 
@@ -2740,16 +2731,17 @@ textarea.input {
   margin-top: var(--space-1);
 }
 
-/* the flower collection and decorations: what is not found yet is a silhouette */
-.flower--locked .plant,
+/* the flower collection and decorations: what is not found yet is a silhouette
+   (">": a plant has a part with the same class inside, and it would be faded twice) */
+.flower--locked > .plant,
 .decor-card--locked .decor {
   filter: grayscale(1) brightness(1.6) contrast(0.35);
   opacity: 0.55;
 }
 
-:root[data-theme='dark'] .flower--locked .plant,
+:root[data-theme='dark'] .flower--locked > .plant,
 :root[data-theme='dark'] .decor-card--locked .decor {
-  filter: grayscale(1) brightness(0.55);
+  filter: grayscale(1) brightness(0.8);
 }
 
 .rarity--rare {
@@ -2767,7 +2759,8 @@ textarea.input {
   color: var(--chip-blue-ink);
 }
 
-.flower.ach--done .plant {
+/* only the icon itself (">"): a plant has a part with the same class inside, and both would move */
+.flower.ach--done > .plant {
   animation: plant-sway 3s ease-in-out infinite alternate;
   transform-origin: 50% 100%;
 }

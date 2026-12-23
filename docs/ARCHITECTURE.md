@@ -5,12 +5,15 @@
 - `src/core/` — pure logic. No React, no browser APIs, no hidden clock or randomness (time and the
   random generator are passed in). Fully unit-tested.
 - `src/db/` — Dexie (IndexedDB) schema and the repository. The only place that talks to storage.
+- `src/sync/` — the account service (Supabase behind an interface) and the sync loop.
 - `src/i18n/` — translation files (`en.ts` defines the keys, `uk.ts` must have all of them) and the `useI18n()` hook.
 - `src/ui/` — React components (`components/`), screens (`screens/`), providers and routes.
-- `src/dev/` — demo data for development only (`/?seed`), not part of the production bundle.
+- `src/dev/` — helpers for development only, not part of the production bundle: demo data (`/?seed`, `/?demo`) and a
+  page with every drawing (`gallery.tsx`: `/?gallery` for the flowers and buds, `/?gallery=garden` for the garden at
+  every time of day, `&health=wilted` for its other states, `/?gallery=rewards` for the new-flower screens).
 - `scripts/` — reproducible data preparation scripts, run with `node scripts/<name>.ts`.
 
-Dependencies point one way: `ui` → `db` → `core`. `core` imports nothing from the other layers.
+Dependencies point one way: `ui` → `sync` → `db` → `core`. `core` imports nothing from the other layers.
 
 ## Data model (`src/core/types.ts`)
 
@@ -60,9 +63,9 @@ A pure state machine: `startSession` → repeated `submitAnswer` → `summarize`
 - If a choice question cannot get distractors (one-card deck), it is asked as typing.
 - Cards sharing a prompt (duplicates such as two cards for "bank") accept each other's answers.
 - Choice options never contain another valid answer.
-- Scheduling happens once per card when it **passes**: a card with ≥1 mistake in the session is scheduled
-  as `wrong` (back to the first interval), otherwise as `correct`. Cards that did not pass (interrupted
-  session) are not scheduled.
+- Scheduling happens once per card when it **passes**, and a passed card is learned (`reps` ≥ 1). With a mistake in
+  the session it starts over (a lapse) and then gets that one success, so it comes back tomorrow; without one it
+  moves on to the next interval. Cards that did not pass (interrupted session) are not scheduled.
 - `selection.ts` picks due and new cards for a session.
 
 ## Other study modes (`flip.ts`, `quiz.ts`, `match.ts`, `voice.ts`)
@@ -70,9 +73,10 @@ A pure state machine: `startSession` → repeated `submitAnswer` → `summarize`
 - **Flashcards** (`flip.ts`): **rounds until everything is known.** Each card is shown once per round; at the end
   of a round the cards marked "don't know" become the next round (new order), and so on until none is left
   (state `phase`: `card` / `roundEnd` / `done`; `continueFlip` starts the next round). The progress bar is the share of
-  cards whose latest answer is "know". Scheduling is **once per card** at the end (or on leaving): a card that was
-  ever marked "don't know" counts as `wrong`, otherwise `correct` (same rule as Learn). Every answer of every
-  round goes to the review log. Round end screen: "You know 12 of 20. Still learning: 8".
+  cards whose latest answer is "know". A card is scheduled **once per session**, by the same rule as in Learn: known
+  at the end, it is learned (with a "don't know" on the way it comes back tomorrow); not known yet, it counts as
+  `wrong`. Every answer of every round goes to the review log. Round end screen: "You know 12 of 20. Still
+  learning: 8".
 - **Quiz / test** (`quiz.ts`, screens `QuizSetup`, `QuizScreen`, `quizParts.tsx`): a settings screen first (number of
   questions 5 / 10 / 20 / all; kinds of questions on or off, at least one; remembered in `localStorage`). Four
   kinds: **multiple choice** and **typing** (`buildExercise`, as in Learn), **true/false** ("is this a correct
@@ -92,9 +96,9 @@ A pure state machine: `startSession` → repeated `submitAnswer` → `summarize`
   flashcards. "Only starred cards" in the study panel adds `?starred=1`; `StudyGate` then filters the loaded
   cards, so Learn, flashcards, test and Match all work on the starred ones only. The field is optional (no
   migration) and part of the export/import format (`starred`, only when true).
-- **Session cards** (`selection.ts`): due cards (most overdue first) then new cards, at most
-  `SESSION_SIZE` = 20 per session. New cards are limited by the `newCardsPerDay` setting minus the number of
-  cards first studied today (`Progress.firstSeenAt`, counted across decks and directions).
+- **Session cards** (`selection.ts`): due cards (most overdue first), then new cards in deck order, up to the session
+  size chosen before Learn or Flashcards (`SESSION_SIZES`: 5, 10, 20, 30 or 50; 20 at first). There is no daily limit
+  of new cards.
 - **Practice** (`?all=1`): any card can be practised ahead of schedule; progress is not changed, only the
   review log is written.
 - **Speech** (`src/ui/speech.ts` + `core/voice.ts`): Web Speech API. `pickVoice` chooses an exact language
@@ -103,15 +107,21 @@ A pure state machine: `startSession` → repeated `submitAnswer` → `summarize`
 
 Study screens live in their own layout (`StudyLayout`: progress bar on top, close button, no bottom
 navigation). Each screen loads a **snapshot** of the deck once (`StudyGate`), so live updates cannot change
-a running session. Results are saved when the session ends, or when the user leaves (finished cards only).
+a running session. Learn and Flashcards **save as you go**: after every answer the new answers and the progress so far
+are stored (Flashcards hold back the latest answer, which can still be undone; practice is stored at the end or on
+leaving). The test and Match store their answers once, at the end; leaving earlier drops them (a test asks first).
 Keyboard: choice options 1–4, Enter submits/continues, Space/Enter turns a flashcard, ← / → answer it.
 
 ## Deck catalog (`core/catalog.ts`, `ui/catalog.ts`, `scripts/`, `public/catalog/`)
 
 - Ready-made decks are **static files**: `public/catalog/index.json` plus one deck file per deck in the normal
-  export format (`decks/<id>.json`) and an author list (`attribution/<id>.tsv`). Decks are split into parts
-  of 100 words and fetched one at a time, only when the user adds them; they are not part of the app
-  bundle or the precache (the service worker caches them on first use, stale-while-revalidate).
+  export format (`decks/<id>.json`) and an author list (`attribution/<id>.tsv`). There are 135: frequent words in
+  three parts of 100, eleven topics, and 121 decks of about 20 words by level (A2, B1, B2, C1). They are fetched one
+  at a time, only when the user adds them; they are not part of the app bundle or the precache (the service worker
+  caches them on first use, stale-while-revalidate).
+- `filterCatalog` searches titles and descriptions in both interface languages and filters by level
+  (`CatalogEntry.level`; the 14 starter decks have none). `CatalogScreen` shows 24 decks at a time. A level is only a
+  label and a filter: every deck is open to everyone.
 - `parseCatalogIndex` validates the index and refuses it as a whole if anything is wrong; file paths may
   only be plain relative paths inside the catalog folder (no `..`, scheme or leading slash).
 - Adding a deck downloads the file, validates it with the **same** `parseExchange` as a user import, then
@@ -122,16 +132,18 @@ Keyboard: choice options 1–4, Enter submits/continues, Space/Enter turns a fla
 - Content comes from `scripts/` (run by hand, deterministic): `fetch-tatoeba.ts` (official addresses only,
   records sizes and sha256), `candidates.ts` (word frequencies computed from the Tatoeba corpus, proper
   names removed), `build-catalog.ts` (cards + one example per card, never the same sentence twice, a light
-  content filter). Word translations are hand-written by an AI assistant in
-  `scripts/data/translations.en-uk.json`; every catalog card has `reviewed: false`. Sources, licences and
-  attribution rules: `docs/DATA_SOURCES.md`. A test validates every generated file.
+  content filter). Word translations were written by an AI assistant: `scripts/data/translations.en-uk.json`, and
+  `scripts/data/levels/<level>.json` for the level decks, whose words and levels are its estimate too. Every catalog
+  card has `reviewed: false`. Sources, licences and attribution rules: `docs/DATA_SOURCES.md`. A test validates every
+  generated file.
 
 ## PWA, offline and updates (`ui/pwa.tsx`, `vite.config.ts`)
 
 - **Build:** `vite-plugin-pwa` generates the manifest (standalone, icons "any" + "maskable") and a Workbox
   service worker (`generateSW`). `base: './'` makes every path relative, so the site works from any folder or
   sub-path of a static host.
-- **Cache strategy.** The app shell (HTML, JS, CSS, icons, ~500 KB) is **precached**: after the first visit
+- **Cache strategy.** The app shell (HTML, JS, CSS, font, icons; about 1.8 MiB before compression in the build of
+  2026-12-08) is **precached**: after the first visit
   the app opens with no network, and any navigation falls back to the cached `index.html`
   (`navigateFallback`). Old caches are removed on update (`cleanupOutdatedCaches`). Catalog files
   (`/catalog/`) are not precached; they use **stale-while-revalidate** at run time, so a catalog page that
@@ -148,12 +160,12 @@ Keyboard: choice options 1–4, Enter submits/continues, Space/Enter turns a fla
   state, and `virtual:pwa-register` is replaced by a stub in Vitest.
 - **Install:** Chromium offers the install event (shown as a button in Settings); iPhone/iPad Safari has none,
   so Settings shows the "Add to Home Screen" instructions there.
-- **Data protection:** the app asks the browser for persistent storage (`navigator.storage.persist()`) and
-  tells the user in Settings whether it was granted. Closing the tab in the middle of a Learn session or a
+- **Data protection:** the app quietly asks the browser for persistent storage (`navigator.storage.persist()`);
+  what was synced comes back after signing in anyway. Closing the tab in the middle of a Learn session or a
   quiz triggers the browser's confirmation (`beforeunload`); an unexpected rendering error shows a screen
   with a reload button instead of a blank page (`ErrorBoundary`).
 - **Reminders (limit of the platform):** a web app cannot show notifications while it is closed without a
-  push server, and accounts/servers are out of scope. Instead, where `navigator.setAppBadge` exists (installed
+  push server, and this project has none. Instead, where `navigator.setAppBadge` exists (installed
   app on some platforms), the icon shows the number of due reviews as of the last time the app ran. The
   number is not refreshed in the background.
 
@@ -171,18 +183,20 @@ git-ignored). App id `app.sproutcards.mobile`. Where a WebView differs from a br
 - **No service worker, install prompt or storage request** (`ui/pwa.tsx`): the files are inside the app. Settings
   shows a short description instead.
 - **Safe areas:** `viewport-fit=cover` + `env(safe-area-inset-top)` padding (CSS), status bar icons forced dark
-  (`SystemBars.style: 'LIGHT'`), because the app is always light.
+  (`SystemBars.style: 'LIGHT'`). That was set when the app had only a light theme; with the dark one it is not checked.
 - The database is the same Dexie/IndexedDB, but inside the app's own WebView: it is **separate** from the website's.
 - Android is built in the cloud (`.github/workflows/android-apk.yml`, Java 21, Gradle) as a debug apk. Debug keys
   change on every run, so a new apk cannot be installed over an old one (back up, uninstall, install, import).
 - iOS: project generated, never built (no Mac). Details: `docs/NATIVE_APPS.md`.
 
-## Statistics (`core/stats.ts`, `ui/screens/StatsScreen.tsx`)
+## Statistics (`core/stats.ts`, `core/habit.ts`, `ui/screens/StatsScreen.tsx`)
 
-Pure functions: `computeStreak`, `dailyCounts` (reviews per local day, zeros included), `accuracy` (share of
-fully correct answers), `stageCounts` (a card is *learned* after `LEARNED_REPS` = 3 correct reviews in a row
-in some direction, *learning* if studied, otherwise *new*). `repo.statsSnapshot()` reads the raw rows; the
-screen draws a CSS bar chart (no chart library) with a text list for screen readers.
+The Progress tab: days in a row and the longest run, all answers, the share of right answers in 7 days (`accuracy`),
+the week card, a heatmap of 18 weeks (`heatmapWeeks`), the reviews due in the next 7 days (`reviewForecast`), the
+achievements, and "learned X of Y" for every deck. A word is *learned* once it was passed in Learn or Flashcards in
+some direction (`bestRepsByCard` ≥ 1): the same rule as for the rank and the flowers. `repo.statsSnapshot()` reads the
+raw rows; the charts are plain CSS (no chart library) with a text list for screen readers. `stageCounts`,
+`LEARNED_REPS` (3 right in a row) and `dailyCounts` are left from the first version: only tests use them.
 
 ## Exchange formats (`exchange.ts`, `csv.ts`)
 
@@ -233,7 +247,7 @@ it through Supabase (Postgres). A record travels as a row `{ kind, id, data, upd
   delete account, a `SyncBackend` with `push` / `pull`); `supabaseAccount.ts` implements it with
   `@supabase/supabase-js` (PKCE flow, so email links come back as `?code=` and do not clash with the hash
   router; session in localStorage `sproutcards.auth`); it is a separate chunk, imported only when the
-  device has a saved session, was opened from an email link, or the account screen opens.
+  device has a saved session, was opened from an email link, or the sign-in page is shown.
   `engine.ts` `syncOnce`: push `syncChanges(pushedAt)`, then pull pages of 500 after the cursor; progress
   in the `meta` table (`sync.user`, `sync.pushedAt` = round start − 1 ms, `sync.cursor`, `sync.lastSync`).
   Another account on the device starts from zero and receives this device's records.
@@ -269,34 +283,78 @@ it through Supabase (Postgres). A record travels as a row `{ kind, id, data, upd
 ## Garden, habit and achievements (`garden.ts`, `habit.ts`, `achievements.ts`)
 
 Nothing here is stored: everything is computed from `Progress` and `ReviewLog`, so there was no schema change and
-old backups keep working. `growthStage(reps)` maps a card to seed / sprout / leaf / bloom; `gardenPlots` picks what
-stands on the plots of the picture. `habit.ts` gives today's count, the week, the longest streak, heatmap weeks
-and the review forecast. `evaluateAchievements` turns facts (reviews, streak, blooms, decks, modes used) into a list
-with progress. No XP or points on purpose: the measure of success is words learned, not time spent.
+old backups keep working. `growthStage(reps)` maps a card to seed / sprout / leaf / bloom (a word in bloom is drawn as
+a green bush); `gardenPlotsOf` says which earned flower stands on each plot of the picture. `habit.ts` gives today's
+count, the week, the longest streak, heatmap weeks and the review forecast. `evaluateAchievements` turns facts
+(reviews, streak, blooms, decks, modes used) into a list with progress. No XP or points on purpose: the measure of
+success is words learned, not time spent.
 
 `gardenLife.ts`: words have no kind of flower (flowers are only rewards; a well-known word is a green bush),
 `gardenHealth` (fresh / thirsty / wilted from the last review day; only a picture), `wateringState` (ready once
 the daily goal is reached; the watered day is kept in `localStorage` by `ui/garden.ts`), `decorations` (one per
 achievement). In `learn.ts` a card passed in a session is learned (`reps` 1; with mistakes it starts over
 first, so it comes back tomorrow), and `submitAnswer(..., countAsCorrect)` takes a typed answer as right.
-`ui/garden.ts` (`useGarden`) reads everything in one `repo.gardenSnapshot()` and builds the plant list.
+`ui/garden.ts` (`useGarden`) reads everything in one `repo.gardenSnapshot()` (and the account id from the `meta` table)
+and works out the earned flowers, the week and the decorations.
+
+### Which flower: a surprise (`gardenLife.ts`, `random.ts`, `luck.ts`)
+
+- Every step of a goal (`STEPS`) is one flower. The goal decides only how rare it is (`GOAL_RARITY`: learned words
+  common, days in a row and weekly items rare, words known for long golden, the weekly chest a flower of the week).
+  The kind is drawn by luck, and nobody is told it before the flower is earned.
+- `flowerRewards(luck)` draws the kinds. For each goal the kinds of its rarity are shuffled and given one by one, then
+  shuffled again: every kind comes once before any repeats, and never twice in a row. Days in a row and weekly items
+  share the rare kinds, so in the first round one of them takes the other's order from the end.
+- The shuffle is seeded with the account id (`sync.user` in `meta`, an empty text without an account), the goal and the
+  round. So nothing about the kinds is saved or synced, and every device works out the same flowers. The price:
+  `hashText`, `seededRng` and `shuffle` in `random.ts` must never change, or people's flowers would; a test keeps
+  their results. The review log is no seed, because deleting a deck deletes its answers.
+- Flowers reached before `RANDOM_SINCE` (2026-12-24, midnight UTC) keep the fixed kind they had: `settledFacts` in
+  `luck.ts` works out from the answers what had been reached by then.
+- The screens cannot leak a surprise, because they never get it: `earnedRewards` holds only earned flowers,
+  `nextGoals` gives a goal, its rarity and what is left, and `weekFlowers` gives `null` for an item not finished yet.
+- `useNewFlowers(saved)` compares the earned flowers before a session with those after its answers are stored. The
+  summary unveils the new ones (`NewFlowers.tsx`: a closed bud opens); the flower of the chest is only announced there,
+  the chest itself opens on Home.
+
+### The drawings (`ui/components`)
+
+- `Plant.tsx`: the stages of a word and how a flower is put together from parts that wilt one after another.
+  `FlowerHead.tsx`: the heads of the 27 kinds, their glow and the colour of a fallen petal. `plantParts.tsx`: soil, stem
+  and leaves, the same for all. `MysteryFlower.tsx`: the closed bud of a flower not earned yet. `svgPath.ts`: `dots()`
+  draws many dots as one path, so small details add few elements.
+- `GardenScene.tsx`: the layers of the picture. `gardenArt.ts`: its fixed geometry (bushes, grass, wildflowers, far trees),
+  made once from a seeded sequence. `gardenBits.tsx`: stones, mushrooms, the watering can and the dug bed of an empty
+  garden. `Decoration.tsx`: the earned decorations. The rules of the style are in `docs/DESIGN.md`.
+- The collection's icons sway through `.flower.ach--done > .plant`, and those not found yet are faded through
+  `.flower--locked > .plant`. The `>` matters: the group inside each icon has the class `plant` too, and without it the
+  rules matched twice (every flower moved two times at once, and in the dark theme the faded ones almost vanished).
+- In the garden picture only the plant sways (`.plant__sway`), not the soil under it, and only every second clump of
+  grass. The picture got more details but not heavier. Measured on 2026-12-23 in headless Chrome (390×844 at 3x, demo
+  data, milliseconds of browser work per second, two runs each): the garden page 537 and 488 before, 618 and 398 now;
+  Home 313 and 340 before, 229 and 294 now; 60 frames per second everywhere. The runs differ too much to say more.
+
+### Week, streak and other modules
 
 `weekly.ts`: the week (Monday to Monday, local time) with a weekly goal (daily goal × 5 answers) and two
 challenges picked from `CHALLENGE_POOL` by the week's number; `finishedChallenges` counts finished items over
 all weeks, which is the `challenges` fact of the rewards. `freeze.ts` (`streakState`): days in a row with streak freezes — each weekly goal reached (`weeklyGoalTimes`)
 earns one (at most 2); a missed day uses one instead of breaking the run. Home, Profile and Progress show this streak,
 and its best run is the streak fact of the rewards. `weekly.ts` `fullWeeks` counts weeks with all three finished:
-each one is a "weeks" reward, a flower of the week (rarity `weekly`, `weekFlower(n)`). Every finished goal or
-challenge is a "challenges" reward. `wholeDeck.ts`: the "learn the whole deck" mode
+each one is a "weeks" reward, a flower of the week (rarity `weekly`). Every finished goal or challenge is a
+"challenges" reward; `WeekItem.doneAt` says when it was finished, so each flower stays with its item.
+`wholeDeck.ts`: the "learn the whole deck" mode
 (`deckLearning`, `wholeDeckChunk`; `?whole=1` on the Learn route). The cheat panel was removed (2026-12-02);
 `getSettings` drops an old saved `cheats` value. Learned
 words for rewards, achievements and the rank are `learnedCount` (best reps ≥ 1), not blooms.
 
 The garden screen no longer shows every word as a plant (the beds, the seed bag and `gardenBeds.ts` were removed on
-2026-12-08 at the owner's request); how far a word has grown stays on the deck and progress screens.
+2026-12-08 at the owner's request); how far a word has grown stays on the deck screen and the deck cards, and the
+progress screen only says how many words of a deck are learned.
 
 `profile.ts`: `gardenRank` (rank by learned words), `activeDays`, `memberSince`, `learnedLanguages`, `cleanName`.
-The profile itself is two settings (`profileName`, `avatar`): no account and no migration.
+The name and the picture are two settings (`profileName`, `avatar`), so they sync with the account like the other
+settings and needed no migration.
 
 Other pure helpers: `bulk.ts` (paste a list of words; separators are tried in order, duplicates are reported),
 `hint.ts` (letters of a typed answer), `undoFlip` in `flip.ts` (takes back one answer of the current round).
@@ -310,8 +368,10 @@ New settings (`theme`, `dailyGoal`, `soundEnabled`, `hapticsEnabled`, `autoSpeak
   shows a clear screen if storage is blocked) + `HashRouter` + `AppRoutes`. A hash router is used so the
   static site works offline and on any static host without server rewrites.
 - Screens read data with `useLiveQuery` (dexie-react-hooks), so lists update by themselves after a write.
-- Routes: `/` home, `/stats`, `/catalog`, `/sources`, `/decks`, `/decks/new`, `/decks/:id`, `/decks/:id/edit`, `/decks/:id/cards/new`,
-  `/decks/:id/cards/:cardId`, `/backup`, `/settings`.
+- Routes (`routes.tsx`): `/` home, `/decks`, `/decks/new`, `/decks/:id`, `/decks/:id/edit`, `/decks/:id/cards/new`,
+  `/decks/:id/cards/bulk`, `/decks/:id/cards/:cardId`, `/catalog`, `/community`, `/community/:id`, `/garden`,
+  `/stats`, `/profile` (`/account` leads there), `/settings`, `/backup` (files), `/sources`, `/privacy`. The study
+  screens are `/decks/:id/` + `learn`, `flip`, `test` or `match`.
 - i18n: all text goes through `t(key)` / `tp(base, count)` (plural rules from `Intl.PluralRules`; Ukrainian
   needs one/few/many/other). Language names come from `Intl.DisplayNames`. Tests check that `uk` has every
   key, all plural forms and the same placeholders as `en`.
@@ -325,9 +385,10 @@ New settings (`theme`, `dailyGoal`, `soundEnabled`, `hapticsEnabled`, `autoSpeak
   swallowed, an extra must never break a session.
 - `SwipeCard` uses pointer events and leaves a mostly vertical move to the page (`touch-action: pan-y`). It is a
   shortcut only: the buttons and arrow keys remain.
-- `Mascot` is drawn with gradients and a clip path for volume; `watch` makes the pupils follow the pointer by
-  writing CSS variables in a `pointermove` handler (one `requestAnimationFrame` per move, no re-render). Hover and
-  idle animations are pure CSS in `mascot.css`.
+- `Mascot` shows the owner's picture (WebP) inside an SVG and moves it as one piece. There are three versions of the
+  picture: as it is (closed, smiling eyes: `happy`, `celebrate`), without eyes (open eyes are drawn on it: `normal`,
+  `encouraging`) and without a face (eyes and mouth are drawn: `thinking`, `oops`, `sleepy`). Hover and idle
+  animations are pure CSS in `mascot.css`.
 - The appearing animation of screen elements uses `animation-fill-mode: backwards`: with `both` a finished
   animation keeps holding `transform` and blocks the hover lift of buttons placed directly on the page.
 - `CountUp` keeps the real text in the page for screen readers and paints the moving digits from an attribute.
@@ -350,20 +411,24 @@ tested before UI. Checks: `npm run lint`, `npm run typecheck`, `npm run test`, `
 Unit and UI tests cannot see a service worker, so three scripts drive a headless Chrome (DevTools Protocol, no
 extra dependencies; they use a throw-away profile):
 
-- `npm run check:offline` (after `npm run build`): installs the service worker from `dist/`, stops the
-  server, reloads (the app and the visited catalog page still open), then fakes a new version, checks it
-  waits for the user, applies it and checks that a deck written to IndexedDB is still there.
-- `npm run check:a11y` (with `npm run dev` running): axe-core on 12 screens, with demo data (`/?seed`).
-- `npm run check:headers` (after `npm run build`): serves `dist/` with exactly the headers from `dist/_headers`
+- `npm run check:offline`: makes its own build with accounts switched off, installs its service worker, stops the
+  server, reloads (the app and the visited catalog page still open), then fakes a new version and checks that it is
+  applied by itself, without a button, and that a deck written to IndexedDB is still there.
+- `npm run check:a11y` (with `npm run dev` running, accounts switched off): axe-core on 13 screens, with demo data
+  (`/?seed`).
+- `npm run check:headers` (after `npm run build` with accounts switched off, or it meets only the sign-in page):
+  serves `dist/` with exactly the headers from `dist/_headers`
   (including the strict Content-Security-Policy), adds a catalog deck, visits the main screens and fails on any
   console error or CSP violation.
-- Lighthouse is run by hand against `npm run preview` (see README).
+- Lighthouse is run by hand against `npm run preview`.
 
-## Hosting (prepared, not deployed)
+## Hosting
 
-The build in `dist/` is plain static files with relative paths: any static host or sub-path works. Nothing needs a
-server, a database or an API key. `public/_headers` (Cloudflare Pages, Netlify) sets security headers
-(Content-Security-Policy locked to the app's own origin: no third-party requests exist), long caching for hashed
-files and `no-cache` for `index.html`, `sw.js` and the manifest (otherwise users could be stuck on an old version).
-GitHub Pages cannot set headers; the app works there without them. `.github/workflows/deploy-pages.yml` publishes
-to GitHub Pages after every push to `main` (and can be started by hand). Walkthrough and hosting comparison: `docs/IPHONE_TEST.md`.
+The site is on GitHub Pages: `.github/workflows/deploy-pages.yml` checks, builds and publishes it after every push to
+`main` (and can be started by hand). The build in `dist/` is plain static files with relative paths, so any static host
+or sub-path works. Accounts, sync and shared decks need the Supabase project from `.env`; with both variables empty
+the build has no accounts and needs no server. `public/_headers` (Cloudflare Pages, Netlify) sets security headers
+(Content-Security-Policy locked to the app's own origin and that project, the only other address the app talks to),
+long caching for hashed files and `no-cache` for `index.html`, `sw.js` and the manifest (otherwise users could be stuck
+on an old version). GitHub Pages cannot set headers; the app works there without them. What to
+check by hand on an iPhone: `docs/IPHONE_TEST.md`.

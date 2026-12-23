@@ -19,7 +19,7 @@ The raw files are kept in `data-cache/` (git-ignored, not published). Only the d
 
 - **Word and phrase translations** (`scripts/data/translations.en-uk.json`) were **written by an AI
   assistant**, not copied from any dictionary or other app. They have not been checked by a human, so every
-  card built from them has `reviewed: false` and the app labels them "Not checked".
+  card built from them has `reviewed: false` and the app labels them "Unchecked".
 - **Which words** are in the frequent-word decks: computed by `scripts/candidates.ts` from the Tatoeba
   sentences themselves (how often a word occurs in English sentences that have a Ukrainian translation).
   No third-party frequency list is used. Function words (the, a, of...), contractions and some auxiliary

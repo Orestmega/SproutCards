@@ -14,7 +14,7 @@ export interface Variety {
   rarity: Rarity;
 }
 
-/** Ids are translation keys (`flower.<id>`); the drawing is in `ui/components/Plant.tsx`. */
+/** Ids are translation keys (`flower.<id>`); the drawing is in `ui/components/FlowerHead.tsx`. */
 export const VARIETIES = [
   { id: 'daisy', rarity: 'common' },
   { id: 'tulip', rarity: 'common' },

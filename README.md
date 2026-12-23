@@ -24,7 +24,7 @@ language codes (`en`, `uk`, `de`, `pt-BR`…). The interface is available in Ukr
   <img src="docs/screenshots/profile.png" width="190" alt="Profile with the gardener rank and the account">
 </p>
 <p>
-  <img src="docs/screenshots/statistics.png" width="190" alt="Progress: the garden, streaks and numbers">
+  <img src="docs/screenshots/statistics.png" width="190" alt="Progress: the streak, the main numbers and this week's goals">
   <img src="docs/screenshots/dark.png" width="190" alt="The home screen in the dark theme">
 </p>
 <p>
@@ -44,7 +44,7 @@ language codes (`en`, `uk`, `de`, `pt-BR`…). The interface is available in Ukr
 - **Test** (number of questions and kinds: multiple choice, typing, true/false, matching; retake only the
   words you missed) and **Match**, a timed pairing game.
 - Choose how many words a session takes (5 to 50), study the whole deck, or only the starred words.
-  Progress is saved after every answer, and an unfinished Learn session can be continued.
+  Learn and Flashcards save your progress as you go, and an unfinished Learn session can be continued.
 - **Spaced repetition:** fixed intervals of 1, 3, 7, 14 and 30 days, behind a small interface so SM-2 or FSRS
   could replace it. Both directions (word → translation and back) have their own progress.
 - **Answer checking** ignores case, spaces and (optionally) accents; a small typo gives "Almost" with the
@@ -67,8 +67,9 @@ language codes (`en`, `uk`, `de`, `pt-BR`…). The interface is available in Ukr
 
 - Make your own, paste a whole list of words, import and export (JSON; CSV for cards), full backup file.
   Importing never overwrites anything.
-- **Catalog:** 14 ready-made decks (three parts of frequent English words and eleven topics), loaded on demand
-  and then kept on the device.
+- **Catalog:** 135 ready-made decks, loaded on demand and then kept on the device: three parts of frequent English
+  words, eleven topics and 121 small decks by level, A2 to C1, with search and a level filter. The level is an
+  estimate by an AI assistant, and the cards are marked as unchecked.
 - **Community:** share a deck (the words only, never your progress). Others search by name and words, sort by
   popular or new, filter by language, like decks and add their own copy.
 
@@ -95,7 +96,9 @@ The repository's `.env` points at the public Supabase project (URL and publishab
 To run without accounts, set both variables to empty (`VITE_SUPABASE_URL=` in a `.env.local`).
 
 Development-only helpers: `?seed` fills an empty database with a few decks; `?demo` opens a lived-in app with a
-pretend account (`?demo=out` shows the sign-in page). Neither is part of the production build.
+pretend account (`?demo=out` shows the sign-in page); `?gallery` shows every flower and closed bud on one page,
+`?gallery=garden` the garden at every time of day, `?gallery=rewards` the new-flower screens. None of them is
+part of the production build.
 
 | Command | What it does |
 |---|---|
@@ -142,17 +145,18 @@ Ukrainian.
 
 ## What was verified, and what was not
 
-Verified on 2026-12-05 (commands and results are in [JOURNAL.md](JOURNAL.md)):
+The latest result of each check that [JOURNAL.md](JOURNAL.md) records, with its date:
 
-- `npm run lint`, `npm run typecheck`, `npm run test` (596 tests: logic, storage, sync, screens, whole study
-  sessions) and `npm run build`, locally and in GitHub Actions.
-- In headless Chrome: the built app starts offline, applies a new version by itself and keeps the decks; the
-  hosting headers, including a strict Content-Security-Policy, do not break it.
-- axe-core: no violations on 13 screens at 390 and 820 px (with accounts off). On the newer screens it found two
-  minor label issues, not fixed yet: the like button in the community and the card on the sign-in page.
-- The database rules were checked with a rolled-back SQL script acting as two users.
-- `npm audit` reports 2 high-severity advisories in `react-router` (server rendering and a deserialiser the app
-  does not use); not upgraded yet.
+- 2026-12-23: `npm run lint`, `npm run typecheck`, `npm run test` (1123 tests: logic, storage, sync, screens, whole
+  study sessions, every catalog deck) and `npm run build`. GitHub Actions repeats them on every push to `main`.
+- 2026-12-23, headless Chrome: the built app starts offline, applies a new version by itself and keeps the decks;
+  axe-core found no violations on Home, in the garden and in the window of a plot, in both themes.
+- 2026-12-05, headless Chrome: the hosting headers, including a strict Content-Security-Policy, do not break the
+  app; axe-core found no violations on 13 screens at 390 and 820 px (with accounts off). On the newer screens it
+  found two minor label issues, not fixed yet: the like button in the community and the card on the sign-in page.
+- 2026-12-04: the database rules, with a rolled-back SQL script acting as two users.
+- 2026-12-03: `npm audit` reports 2 high-severity advisories in `react-router` (server rendering and a deserialiser
+  the app does not use); not upgraded yet.
 
 **Not verified** (be sceptical until it is): iPhone and Safari, real Android devices, Firefox, screen readers,
 speech with a real Ukrainian voice, Google and GitHub sign-in, publishing and liking decks with a real account
@@ -185,7 +189,8 @@ Details: [docs/NATIVE_APPS.md](docs/NATIVE_APPS.md) (Ukrainian). Not verified on
   non-commercial; terms for commercial use have not been confirmed
   ([docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)).
 - **Word translations in the catalog were written by an AI assistant and have not been checked by a human.**
-  Those cards are marked `reviewed: false` and shown as "Not checked" in the app.
+  Those cards are marked `reviewed: false` and shown as "Unchecked" in the app. The same assistant chose the words of
+  the level decks: A2 to C1 is its estimate, not an official CEFR list.
 - No third-party dictionaries, other apps' decks or scraped content are included.
 
 ## Hosting

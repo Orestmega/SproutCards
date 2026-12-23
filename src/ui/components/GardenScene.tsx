@@ -5,8 +5,11 @@ import type { GrowthStage } from '../../core/garden';
 import type { DecorationId, GardenHealth, VarietyId } from '../../core/gardenLife';
 import { ButterflyFlight, DECOR_BOX, DecorationArt, useReducedMotion } from './Decoration';
 import type { RouteStop } from './butterflyRoute';
-import { HILLS, makeGardenArt } from './gardenArt';
+import { FAR_HILLS, hillLight, HILLS, makeGardenArt } from './gardenArt';
+import type { Bush } from './gardenArt';
+import { Mushrooms, StartBed, Stones } from './gardenBits';
 import { PlantArt } from './Plant';
+import { dots } from './svgPath';
 
 type Plot = [x: number, y: number, size: number];
 
@@ -133,6 +136,7 @@ const BIRDS = [
 
 /** The colours of the picture are CSS variables that change with the time of day (components.css). */
 const fill = (name: string): CSSProperties => ({ fill: `var(--g-${name})` });
+const line = (name: string): CSSProperties => ({ stroke: `var(--g-${name})` });
 const stop = (name: string, opacity = 1): CSSProperties => ({
   stopColor: `var(--g-${name})`,
   stopOpacity: opacity,
@@ -144,9 +148,23 @@ function Cloud({ x, y, scale, second }: { x: number; y: number; scale: number; s
       <g transform={`translate(${x} ${y}) scale(${scale})`}>
         <path
           d="M12 26a10 10 0 0 1 2-20 14 14 0 0 1 26-2 11 11 0 0 1 16 10 8 8 0 0 1-2 12z"
-          style={fill('cloud')}
+          style={{ ...fill('cloud'), ...line('cloudB') }}
+          strokeWidth="1.2"
+          strokeLinejoin="round"
         />
-        <path d="M8 24 Q30 31 56 24 L54 26 Q30 33 10 26Z" style={fill('cloudB')} opacity="0.8" />
+        {/* the shade underneath and two round folds */}
+        <path
+          d="M3.5 18.8C14 23 46 23.4 57.8 19.8C57.4 23.4 56 25.4 54 26H12C7.6 26 4.4 23 3.5 18.8Z"
+          style={fill('cloudB')}
+          opacity="0.8"
+        />
+        <path
+          d="M18.6 15.6A9 9 0 0 1 28.6 8.8M39.6 14A7 7 0 0 1 48 11.4"
+          style={line('cloudB')}
+          strokeWidth="1.4"
+          strokeLinecap="round"
+          fill="none"
+        />
       </g>
     </g>
   );
@@ -182,8 +200,22 @@ function EmptyPlot() {
     <g>
       <ellipse cx="16" cy="28.6" rx="11" ry="3.6" fill="#6e4b30" opacity="0.85" />
       <ellipse cx="15" cy="27.6" rx="7" ry="1.6" fill="#9a7150" opacity="0.6" />
-      <circle cx="12" cy="28.6" r="0.7" fill="#4c321e" />
-      <circle cx="19" cy="29" r="0.6" fill="#4c321e" />
+      <g strokeLinecap="round">
+        <path
+          d="M9 29.4h.01M12.4 28.8h.01M19 29.2h.01M22.4 28.6h.01M15.6 30.8h.01"
+          stroke="#4c321e"
+          strokeWidth="1.2"
+        />
+        <path
+          d="M7.4 28.2h.01M20.8 27.2h.01M17.4 30h.01M11 30.6h.01"
+          stroke="#a57a55"
+          strokeWidth="0.9"
+        />
+      </g>
+      <path
+        d="M4.8 30.4L3.8 27.6L5.8 30.2L6.1 26.8L6.9 30.6L8.4 28.4L7.8 31.2Z M24 31.4L23.8 28.9L25.1 31L26.2 27.7L26.4 30.6L28.1 28.6L27.2 30.6Z"
+        style={fill('blade2')}
+      />
       <g opacity="0.8">
         <circle cx="16" cy="21" r="4.4" fill="#ffffff" opacity="0.7" />
         <path
@@ -197,90 +229,59 @@ function EmptyPlot() {
   );
 }
 
-/** A seedling with two leaves; `delay` (s) so the three of them do not sway in step. */
-function Seedling({ x, delay }: { x: number; delay: number }) {
+/** A bush on the back hill: one outline round all of it, lighter puffs, leaves, berries or flowers. */
+function BushArt({ bush }: { bush: Bush }) {
   return (
-    <g transform={`translate(${x} -6.5)`}>
-      <g className="garden__tuft" style={{ animationDelay: `${-delay}s` }}>
-        <path d="M0 0 V-6" stroke="#3f8a2a" strokeWidth="1.3" strokeLinecap="round" />
-        <path d="M0 -4.6 C1.6 -8 5 -8 6 -6.6 C4.6 -4.4 1.8 -4 0 -4.6Z" fill="#58a83c" />
-        <path d="M0 -3.8 C-1.6 -7 -4.8 -7 -5.8 -5.6 C-4.4 -3.6 -1.8 -3.2 0 -3.8Z" fill="#7bc15e" />
-      </g>
-    </g>
-  );
-}
-
-const MUSHROOM = (
-  <>
-    <path d="M0 0 V-4" stroke="#f3e6cf" strokeWidth="1.6" />
-    <path d="M-4 -4 a4 3.4 0 0 1 8 0z" fill="#e2564b" />
-  </>
-);
-
-/** Home before the first flower: a dug bed with seedlings and a watering can, a sign, stones, mushrooms. */
-function StartBed() {
-  return (
-    <g className="garden__bed">
+    <g
+      transform={`translate(${bush.x.toFixed(1)} ${bush.y.toFixed(1)}) scale(${bush.scale.toFixed(2)})`}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <ellipse cx="0.8" cy="0.6" rx="7.5" ry="1.4" fill="#1e3a12" opacity="0.2" />
+      <path d={bush.base} style={line('treeD')} strokeWidth="1" />
+      <path d={bush.base} style={fill('tree')} />
+      <path d={bush.light} style={fill('treeL')} opacity="0.85" />
+      <path d={bush.leavesDark} style={line('treeD')} strokeWidth="0.5" fill="none" opacity="0.8" />
+      <path d={bush.leavesLight} style={line('rim')} strokeWidth="0.5" fill="none" opacity="0.55" />
       <path
-        d="M120 240 Q140 222 178 214 Q214 207 226 196 L238 199 Q228 214 192 222 Q156 230 146 240Z"
-        style={fill('path')}
-        opacity="0.55"
+        d="M-5 -.4 Q0 1 5 -.4"
+        style={line('treeD')}
+        strokeWidth="1.2"
+        fill="none"
+        opacity="0.5"
       />
-      <g transform="translate(66 204) scale(0.92)">
-        <ellipse cx="0" cy="7" rx="38" ry="4" fill="#1e3a12" opacity="0.18" />
-        <path
-          d="M-34 -4 H34 L31 6 H-31Z"
-          fill="#b97a44"
-          stroke="#7a4f24"
-          strokeWidth="1.2"
-          strokeLinejoin="round"
-        />
-        <path d="M-32 1 H32" stroke="#8f5a2b" strokeWidth="0.7" opacity="0.7" />
-        <path d="M-34 -4 Q0 -10 34 -4Z" fill="#6e4b30" />
-        <path
-          d="M-26 -5.6 Q0 -9 22 -6"
-          stroke="#9a7150"
-          strokeWidth="1.2"
-          fill="none"
-          opacity="0.6"
-        />
-        <Seedling x={-18} delay={0} />
-        <Seedling x={0} delay={0.8} />
-        <Seedling x={18} delay={1.6} />
-        {/* the watering can */}
-        <g transform="translate(40 4)" fill="#4fa6ff" stroke="#2d6fb8" strokeWidth="1">
-          <path d="M-4 -9 h9 l1.6 9 h-12.2z" />
-          <path d="M5.5 -6 l6 -4 1 1.4 -6 5" />
-          <path d="M-2 -9 q3.5 -5 7 0" fill="none" strokeWidth="1.3" />
-        </g>
-      </g>
-      {/* a sign with a seedling */}
-      <g transform="translate(262 206)">
-        <path d="M0 0 V-22" stroke="#8a5a2f" strokeWidth="2.6" strokeLinecap="round" />
-        <rect
-          x="-12"
-          y="-34"
-          width="24"
-          height="15"
-          rx="3"
-          fill="#d9a066"
-          stroke="#8a5a2f"
-          strokeWidth="1.4"
-        />
-        <path d="M0 -21.5 V-29" stroke="#3f8a2a" strokeWidth="1.4" strokeLinecap="round" />
-        <path d="M0 -27 C2 -31 6 -31 7 -29 C5 -26 2 -26 0 -27Z" fill="#58a83c" />
-        <path d="M0 -26 C-2 -30 -6 -30 -7 -28 C-5 -25 -2 -25 0 -26Z" fill="#7bc15e" />
-      </g>
-      <g transform="translate(206 226)">
-        <ellipse rx="7" ry="4.2" fill="#9aa3a0" />
-        <ellipse cx="-2" cy="-1.4" rx="3.6" ry="1.4" fill="#c4cbc8" />
-      </g>
-      <ellipse cx="218" cy="230" rx="4" ry="2.6" fill="#8b9491" />
-      <g transform="translate(96 230)">
-        {MUSHROOM}
-        <circle cx="-1.4" cy="-5.6" r="0.7" fill="#fff" />
-        <g transform="translate(6 2) scale(0.7)">{MUSHROOM}</g>
-      </g>
+      {bush.kind === 'berries' && (
+        <>
+          <path d={dots(bush.spots)} stroke="#a8243a" strokeWidth="1.8" />
+          <path d={dots(bush.spots)} stroke="#e8475a" strokeWidth="1.3" />
+          <path
+            d={dots(bush.spots.map(([x, y]) => [x - 0.25, y - 0.25]))}
+            stroke="#ffc2ca"
+            strokeWidth="0.4"
+          />
+        </>
+      )}
+      {bush.kind === 'flowers' && (
+        <>
+          <path
+            d={dots(
+              bush.spots.flatMap(([x, y]) => [
+                [x, y - 0.7],
+                [x + 0.7, y],
+                [x, y + 0.7],
+                [x - 0.7, y],
+              ]),
+            )}
+            stroke="#fff4f6"
+            strokeWidth="1"
+          />
+          <path d={dots(bush.spots)} stroke="#f2b632" strokeWidth="0.7" />
+        </>
+      )}
+      <path
+        d="M-6.4 1L-7.2 -1.4L-5.6 .8L-5 -2.2L-4.4 1ZM4.4 1.2L4 -1.4L5.4 .9L6.6 -1.8L6.4 1.2Z"
+        style={fill('blade2')}
+      />
     </g>
   );
 }
@@ -291,10 +292,11 @@ function StartBed() {
  * achievements, and a garden left without water droops (`health`). `children` are drawn on top
  * (Sprout and its words). The picture itself is decoration, except for the plots on the garden screen.
  *
- * Layers, back to front: the sky (sun or moon, stars, clouds), far hills, the land (each hill with its
- * rim and fringe, then what stands on it: bushes, birdhouse; patches, wildflowers; almost nothing
- * in it moves, so the browser can keep it as a still picture), then the living layer (swaying grass,
- * then the tree, hive and pond in front of it, plants, butterflies, fireflies), birds, a shooting star.
+ * Layers, back to front: the sky (sun or moon, stars, clouds), far hills with tiny trees, the land (each
+ * hill with its rim and fringe, then what stands on it: bushes, birdhouse; patches, wildflowers, stones,
+ * mushrooms; almost nothing in it moves, so the browser can keep it as a still picture), then the living
+ * layer (swaying grass, then the tree, hive and pond in front of it, plants, butterflies, fireflies), birds,
+ * a shooting star.
  */
 export function GardenScene({
   part,
@@ -352,6 +354,18 @@ export function GardenScene({
         strokeLinecap="round"
       />
       <path d={ART.fringe[i]} style={fill(`h${i + 1}a`)} />
+      {/* the light on the upper side of the hill, and marks of grass all over it */}
+      <path d={hillLight(i, 6)} style={fill('rim')} opacity="0.1" />
+      <path d={hillLight(i, 12)} style={fill('rim')} opacity="0.09" />
+      <path
+        d={ART.marks[i]}
+        fill="none"
+        style={line('blade1')}
+        strokeWidth="0.55"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        opacity={0.3 + i * 0.08}
+      />
     </>
   );
   const classes = [
@@ -385,6 +399,13 @@ export function GardenScene({
         </defs>
         {night && (
           <g>
+            <path
+              d={ART.farStars}
+              stroke="#dfe7ff"
+              strokeWidth="1.1"
+              strokeLinecap="round"
+              opacity="0.45"
+            />
             {STARS.map(([x, y], i) => (
               <circle key={i} className="garden__star" cx={x} cy={y} r={i % 3 ? 1.1 : 1.7} />
             ))}
@@ -393,10 +414,17 @@ export function GardenScene({
         {night ? (
           <g className="garden__moon">
             <circle cx="330" cy="48" r="40" fill={`url(#${uid}-glow)`} opacity="0.5" />
-            <circle cx="330" cy="48" r="20" fill="#f4f1d0" />
+            <circle cx="330" cy="48" r="20" fill="#f4f1d0" stroke="#dcd5a6" strokeWidth="1" />
+            <path
+              d="M322 66.2A20 20 0 0 0 346.6 37.2A24 24 0 0 1 322 66.2Z"
+              fill="#e2dcb4"
+              opacity="0.8"
+            />
             <circle cx="323" cy="44" r="3.4" fill="#e2dcb4" />
             <circle cx="336" cy="55" r="2.4" fill="#e2dcb4" />
             <circle cx="337" cy="41" r="1.6" fill="#e2dcb4" />
+            <circle cx="326" cy="57" r="1.8" fill="#e2dcb4" />
+            <circle cx="331" cy="34" r="1.2" fill="#e2dcb4" />
           </g>
         ) : (
           <g className="garden__sun">
@@ -406,7 +434,15 @@ export function GardenScene({
                 <path key={d} d={d} />
               ))}
             </g>
-            <circle cx="330" cy="50" r="22" fill={`url(#${uid}-sun)`} />
+            <circle
+              cx="330"
+              cy="50"
+              r="22"
+              fill={`url(#${uid}-sun)`}
+              stroke="#e8960c"
+              strokeOpacity="0.45"
+              strokeWidth="1.2"
+            />
           </g>
         )}
         <Cloud x={40} y={30} scale={0.9} />
@@ -426,20 +462,17 @@ export function GardenScene({
             <stop offset="1" style={stop('haze', 0.55)} />
           </linearGradient>
         </defs>
-        <path
-          d="M0 70 Q60 30 120 58 Q190 10 260 52 Q330 26 390 50 Q470 6 540 48 Q610 24 680 46 Q740 20 800 40 V160 H0Z"
-          style={fill('far1')}
-          opacity="0.75"
-        />
-        <path
-          d="M0 100 Q90 60 190 92 Q290 56 380 88 Q480 62 580 90 Q690 58 800 84 V160 H0Z"
-          style={fill('far2')}
-          opacity="0.85"
-        />
+        <path d={`${FAR_HILLS[0]} V160 H0Z`} style={fill('far1')} opacity="0.75" />
+        <path d={FAR_HILLS[0]} fill="none" style={line('haze')} strokeWidth="2" opacity="0.25" />
+        {/* the trees are the hill's own green, only darker */}
+        <path d={ART.farTrees} style={fill('far2')} />
+        <path d={ART.farTrees} fill="#1e3a12" opacity="0.2" />
+        <path d={`${FAR_HILLS[1]} V160 H0Z`} style={fill('far2')} opacity="0.85" />
+        <path d={FAR_HILLS[1]} fill="none" style={line('haze')} strokeWidth="1.6" opacity="0.25" />
         <rect x="0" y="80" width="800" height="80" fill={`url(#${uid}-haze)`} />
       </svg>
 
-      {/* the land: nothing here moves */}
+      {/* the land: almost nothing here moves (only the bird on the birdhouse) */}
       <svg
         className="garden__land"
         viewBox="0 0 400 240"
@@ -464,36 +497,7 @@ export function GardenScene({
         <path d={`${HILLS[0]} V240 H0Z`} fill={`url(#${uid}-h0)`} />
         {rim(0)}
         {ART.bushes.map((bush, i) => (
-          <g
-            key={i}
-            transform={`translate(${bush.x.toFixed(1)} ${bush.y.toFixed(1)}) scale(${bush.scale.toFixed(2)})`}
-          >
-            <ellipse cx="0.8" cy="0.6" rx="7.5" ry="1.4" fill="#1e3a12" opacity="0.2" />
-            <g style={fill('tree')}>
-              {bush.base.map((c, j) => (
-                <circle key={j} cx={c.cx.toFixed(1)} cy={c.cy.toFixed(1)} r={c.r.toFixed(1)} />
-              ))}
-            </g>
-            <g style={fill('treeL')} opacity="0.85">
-              {bush.light.map((c, j) => (
-                <circle key={j} cx={c.cx.toFixed(1)} cy={c.cy.toFixed(1)} r={c.r.toFixed(1)} />
-              ))}
-            </g>
-            <path
-              d="M-5 -.4 Q0 1 5 -.4"
-              style={{ stroke: 'var(--g-treeD)' }}
-              strokeWidth="1.2"
-              fill="none"
-              opacity="0.5"
-            />
-            {bush.dotColor && (
-              <g fill={bush.dotColor}>
-                {bush.dots.map((c, j) => (
-                  <circle key={j} cx={c.cx.toFixed(1)} cy={c.cy.toFixed(1)} r={c.r} />
-                ))}
-              </g>
-            )}
-          </g>
+          <BushArt key={i} bush={bush} />
         ))}
         {has('birdhouse') && <Decor id="birdhouse" />}
         <path d={`${HILLS[1]} V240 H0Z`} fill={`url(#${uid}-h1)`} />
@@ -511,18 +515,19 @@ export function GardenScene({
             opacity="0.06"
           />
         ))}
-        <g className="garden__wild">
-          {ART.wildflowers.map((f, i) => (
-            <g key={i}>
-              <path
-                d={`M${f.x.toFixed(1)} ${(f.y + 2.4).toFixed(1)} v-2.2`}
-                style={{ stroke: 'var(--g-blade1)' }}
-                strokeWidth="0.5"
-              />
-              <circle cx={f.x.toFixed(1)} cy={f.y.toFixed(1)} r="1.05" fill={f.color} />
-              <circle cx={f.x.toFixed(1)} cy={f.y.toFixed(1)} r="0.4" fill="#f2b632" />
-            </g>
+        <g className="garden__wild" strokeLinecap="round" fill="none">
+          <path d={ART.wild.stems} style={line('blade1')} strokeWidth="0.55" />
+          {ART.wild.petals.map(({ color, d }) => (
+            <path key={color} d={d} stroke={color} strokeWidth="1.05" />
           ))}
+          <path d={ART.wild.middles} stroke="#f2b632" strokeWidth="0.9" />
+        </g>
+        {/* stones and mushrooms, where no plot and no pond is */}
+        <g className="garden__decor">
+          <Stones x={194} y={152} scale={0.5} />
+          <Stones x={62} y={232} scale={0.7} />
+          <Mushrooms x={385} y={208} scale={0.72} />
+          {!(startBed && empty) && <Mushrooms x={158} y={232} scale={0.85} />}
         </g>
       </svg>
 
@@ -541,7 +546,11 @@ export function GardenScene({
             key={i}
             transform={`translate(${clump.x.toFixed(1)} ${clump.y.toFixed(1)}) scale(${clump.scale.toFixed(2)})`}
           >
-            <g className="garden__tuft" style={{ animationDelay: `${clump.delay}s` }}>
+            {/* every second clump sways: the wind is still seen, with half the work for the browser */}
+            <g
+              className={i % 2 ? undefined : 'garden__tuft'}
+              style={i % 2 ? undefined : { animationDelay: `${clump.delay}s` }}
+            >
               <path d={clump.dark} style={fill('blade1')} />
               <path d={clump.light} style={fill('blade2')} />
             </g>
