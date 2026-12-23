@@ -150,7 +150,10 @@ describe('stage 19', () => {
     expect(within(card).getByText('+ a rare flower and a streak freeze')).toBeInTheDocument();
     expect(within(card).getAllByText('+ a rare flower')).toHaveLength(2);
     expect(within(card).getByText('Chest of the week')).toBeInTheDocument();
-    expect(within(card).getByText(/Finish all three and the chest gives/)).toBeInTheDocument();
+    // the flower in the chest is a surprise: neither its name nor its picture is shown
+    expect(within(card).getByText(/Which flower is inside is a surprise/)).toBeInTheDocument();
+    expect(card.querySelector('[data-variety]')).toBeNull();
+    expect(card.querySelector('.chest .mystery')).not.toBeNull();
     expect(within(card).getByText(/Streak freezes: 0 of 2/)).toBeInTheDocument();
   });
 

@@ -80,7 +80,8 @@ describe('catalog list', () => {
     stubCatalog();
     open('/catalog');
     await screen.findByText('Frequent English words, part 1');
-    const names = () => [...document.querySelectorAll('.deck-card__name')].map((n) => n.textContent);
+    const names = () =>
+      [...document.querySelectorAll('.deck-card__name')].map((n) => n.textContent);
 
     await user.click(screen.getByRole('button', { name: 'A2' }));
     expect(names().length).toBeGreaterThan(0);

@@ -233,7 +233,8 @@ export function HomeScreen() {
             <WeekCard
               week={garden.week}
               now={now}
-              fullWeeks={garden.facts.fullWeeks}
+              flowers={garden.weekFlowers}
+              chestFlower={garden.chestFlower}
               freezes={garden.streak.freezes}
             />
           )}

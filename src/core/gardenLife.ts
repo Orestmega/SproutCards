@@ -1,9 +1,11 @@
 /**
- * What makes the garden alive: which flower a learned word becomes, whether the garden is fresh or
+ * What makes the garden alive: which flowers the user has earned, whether the garden is fresh or
  * thirsty, which decorations the user has earned and whether today's watering is ready. Everything is
  * worked out from stored progress and reviews (nothing extra is saved), so it can never be lost.
  */
 import type { AchievementId, AchievementState } from './achievements';
+import { hashText, seededRng, shuffle } from './random';
+import type { WeekState } from './weekly';
 
 export type Rarity = 'common' | 'rare' | 'golden' | 'weekly';
 
@@ -66,55 +68,111 @@ export interface RewardFacts {
 
 export type GoalKind = 'blooms' | 'streak' | 'golden' | 'challenges' | 'weeks';
 
+export interface Goal {
+  kind: GoalKind;
+  at: number;
+}
+
 export interface Reward {
   /** Stable id, e.g. `blooms-20`: a plot remembers which reward grows on it. */
   id: string;
   variety: VarietyId;
-  goal: { kind: GoalKind; at: number };
+  goal: Goal;
 }
 
+const upTo = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
+
 /** Learned words, days in a row, long-known words: each step of these earns one flower. */
-const STEPS: Record<GoalKind, number[]> = {
+const STEPS: Record<GoalKind, readonly number[]> = {
   blooms: [
     1, 3, 5, 8, 12, 16, 20, 25, 30, 40, 50, 60, 75, 90, 110, 130, 150, 175, 200, 250, 300, 400, 500,
   ],
   streak: [3, 7, 14, 21, 30, 45, 60, 100],
   golden: [1, 5, 10, 25, 50],
-  // every one finished is a flower (as the week card promises)
-  challenges: Array.from({ length: 52 }, (_, i) => i + 1),
-  weeks: Array.from({ length: 52 }, (_, i) => i + 1),
+  // every one finished is a flower (as the week card promises): enough for years
+  challenges: upTo(600),
+  weeks: upTo(200),
 };
 
-const COMMON = VARIETIES.filter((v) => v.rarity === 'common').map((v) => v.id);
-const RARE = VARIETIES.filter((v) => v.rarity === 'rare').map((v) => v.id);
-const WEEKLY = VARIETIES.filter((v) => v.rarity === 'weekly').map((v) => v.id);
+const GOALS = Object.keys(STEPS) as GoalKind[];
+
+const kindsOf = (rarity: Rarity): VarietyId[] =>
+  VARIETIES.filter((v) => v.rarity === rarity).map((v) => v.id);
+
+/** How rare the flower of a goal is: all that is told about it before it is earned. */
+export const GOAL_RARITY: Readonly<Record<GoalKind, Rarity>> = {
+  blooms: 'common',
+  streak: 'rare',
+  golden: 'golden',
+  challenges: 'rare',
+  weeks: 'weekly',
+};
 
 /**
- * Every flower that can be earned: one per step of a goal. Learned words give the common kinds in turn,
- * days in a row the rare ones, long-known words golden flowers. Each reward is one flower: it can grow on
- * one plot.
+ * The kinds each goal can give. The order is the one in which they came, always the same, until the
+ * flowers became random; now it only says what was given before that (`Luck.settled`).
  */
-export const REWARDS: readonly Reward[] = (Object.keys(STEPS) as GoalKind[]).flatMap((kind) =>
-  STEPS[kind].map((at, i): Reward => {
-    // learned words give the common kinds in turn, days in a row and weekly challenges the rare ones
-    // (from opposite ends, so both bring something new), long-known words golden flowers
-    const pool =
-      kind === 'blooms'
-        ? COMMON
-        : kind === 'streak'
-          ? RARE
-          : kind === 'challenges'
-            ? [...RARE].reverse()
-            : kind === 'weeks'
-              ? WEEKLY
-              : ['golden' as const];
-    return { id: `${kind}-${at}`, variety: pool[i % pool.length] as VarietyId, goal: { kind, at } };
-  }),
-);
+const POOLS: Readonly<Record<GoalKind, readonly VarietyId[]>> = {
+  blooms: kindsOf('common'),
+  streak: kindsOf('rare'),
+  golden: kindsOf('golden'),
+  challenges: kindsOf('rare').reverse(),
+  weeks: kindsOf('weekly'),
+};
 
-/** The flower of the week that the chest of the `n`-th full week gives (1 = the first full week). */
-export function weekFlower(n: number): VarietyId {
-  return WEEKLY[(Math.max(1, n) - 1) % WEEKLY.length] as VarietyId;
+/**
+ * What decides which flowers a user gets. The kind of a flower is a surprise: nobody is told it before
+ * the flower is earned. Nothing extra is saved for that: the kinds are drawn from the user's own `seed`
+ * (the account), so the same flower comes out on every device and an earned one never changes.
+ */
+export interface Luck {
+  seed: string;
+  /**
+   * What had been reached before the flowers became random (see `luck.ts`): those flowers keep the kind
+   * they had, because a flower that already grows must not turn into another one.
+   */
+  settled: RewardFacts;
+}
+
+/** One goal's kinds, step by step: every kind of its pool once in a random order, then again. */
+function drawKinds(kind: GoalKind, { seed, settled }: Luck): VarietyId[] {
+  const pool = POOLS[kind];
+  const steps = STEPS[kind];
+  const kinds = steps
+    .filter((at) => at <= factOf(kind, settled))
+    .map((_, i) => pool[i % pool.length] as VarietyId);
+  for (let round = 0; kinds.length < steps.length; round++) {
+    // Days in a row and weekly challenges both give the rare kinds. In the first round one takes the
+    // other's order from the end, so together they bring something new for as long as possible.
+    const mirrored = kind === 'challenges' && round === 0;
+    const source = mirrored ? 'streak' : kind;
+    const order = shuffle(POOLS[source], seededRng(hashText(`${seed}:${source}:${round}`)));
+    if (mirrored) order.reverse();
+    // a round begun with settled flowers goes on with the kinds it has not given yet
+    const given = new Set(kinds.slice(kinds.length - (kinds.length % pool.length)));
+    const rest = order.filter((id) => !given.has(id));
+    // the same kind never comes twice in a row
+    if (rest.length > 1 && rest[0] === kinds[kinds.length - 1])
+      rest.push(rest.shift() as VarietyId);
+    kinds.push(...rest);
+  }
+  return kinds.slice(0, steps.length);
+}
+
+/**
+ * Every flower a user can earn: one per step of a goal, each one flower that can grow on one plot. The
+ * screens get only the earned ones (`earnedRewards`) and, for the rest, the goal and how rare it is
+ * (`nextGoals`), so a surprise cannot slip out.
+ */
+export function flowerRewards(luck: Luck): Reward[] {
+  return GOALS.flatMap((kind) => {
+    const kinds = drawKinds(kind, luck);
+    return STEPS[kind].map((at, i): Reward => ({
+      id: `${kind}-${at}`,
+      variety: kinds[i] as VarietyId,
+      goal: { kind, at },
+    }));
+  });
 }
 
 function factOf(kind: GoalKind, facts: RewardFacts): number {
@@ -125,34 +183,61 @@ function factOf(kind: GoalKind, facts: RewardFacts): number {
   return facts.goldenWords;
 }
 
-export function isEarned(reward: Reward, facts: RewardFacts): boolean {
-  return factOf(reward.goal.kind, facts) >= reward.goal.at;
+/** The flowers earned so far, in the order of `rewards`. */
+export function earnedRewards(rewards: readonly Reward[], facts: RewardFacts): Reward[] {
+  return rewards.filter((r) => factOf(r.goal.kind, facts) >= r.goal.at);
 }
 
-/** The flowers earned so far, in the order of `REWARDS`. */
-export function earnedRewards(facts: RewardFacts): Reward[] {
-  return REWARDS.filter((r) => isEarned(r, facts));
+/** The flower that a step of a goal gave (`undefined` past the last step). */
+export function flowerOf(
+  rewards: readonly Reward[],
+  kind: GoalKind,
+  at: number,
+): VarietyId | undefined {
+  return rewards.find((r) => r.goal.kind === kind && r.goal.at === at)?.variety;
 }
 
-/** The next flower of each goal (what to aim for), the closest first; empty when all are earned. */
-export function nextRewards(facts: RewardFacts): { reward: Reward; left: number }[] {
-  return (Object.keys(STEPS) as GoalKind[])
-    .flatMap((kind) => {
-      const reward = REWARDS.find((r) => r.goal.kind === kind && !isEarned(r, facts));
-      return reward ? [{ reward, left: reward.goal.at - factOf(kind, facts) }] : [];
-    })
-    .sort((x, y) => x.left / x.reward.goal.at - y.left / y.reward.goal.at);
+/**
+ * The flower that each item of this week has brought, `null` for one not finished yet. `finished`: weekly
+ * goals and challenges finished over all weeks. The flowers go in the order the items were finished, so
+ * a flower stays with its item when the others are finished later.
+ */
+export function weekFlowers(
+  week: WeekState,
+  finished: number,
+  rewards: readonly Reward[],
+): (VarietyId | null)[] {
+  const done = week.items
+    .filter((item) => item.done)
+    .sort((a, b) => (a.doneAt ?? 0) - (b.doneAt ?? 0));
+  const before = finished - done.length;
+  return week.items.map((item) => {
+    const place = done.indexOf(item);
+    return place < 0 ? null : (flowerOf(rewards, 'challenges', before + place + 1) ?? null);
+  });
+}
+
+/** A flower to aim for: what it takes and how rare it is, but not its kind. */
+export interface NextGoal {
+  goal: Goal;
+  rarity: Rarity;
+  left: number;
+}
+
+/** The next flower of each goal, the closest first; empty when all are earned. */
+export function nextGoals(facts: RewardFacts): NextGoal[] {
+  return GOALS.flatMap((kind): NextGoal[] => {
+    const have = factOf(kind, facts);
+    const at = STEPS[kind].find((step) => step > have);
+    if (at === undefined) return [];
+    return [{ goal: { kind, at }, rarity: GOAL_RARITY[kind], left: at - have }];
+  }).sort((x, y) => x.left / x.goal.at - y.left / y.goal.at);
 }
 
 /** The kinds found so far (at least one flower of the kind earned), in the order of `VARIETIES`. */
 export function foundKinds(earned: readonly Reward[]): VarietyId[] {
   const kinds = new Set(earned.map((r) => r.variety));
   return VARIETIES.map((v) => v.id).filter((id) => kinds.has(id));
-}
-
-/** The first reward of a kind: how to find a kind not found yet. */
-export function firstRewardOf(variety: VarietyId): Reward | undefined {
-  return REWARDS.find((r) => r.variety === variety);
 }
 
 export function rarityOf(id: VarietyId): Rarity {

@@ -2,24 +2,24 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { dayPart } from '../../core/cheer';
 import {
-  firstRewardOf,
   gardenHealth,
   gardenPlotsOf,
   GOLDEN_REPS,
-  nextRewards,
+  nextGoals,
   PLOT_COUNT,
   shownDecorations,
   toggleDecoration,
   VARIETIES,
   wateringState,
 } from '../../core/gardenLife';
-import type { Reward, RewardFacts, VarietyId } from '../../core/gardenLife';
+import type { Goal, Reward, RewardFacts, VarietyId } from '../../core/gardenLife';
 import { useI18n } from '../../i18n';
 import { useApp } from '../AppProviders';
 import { Button, ButtonLink } from '../components/Button';
 import { DecorationIcon } from '../components/Decoration';
 import { CheckField } from '../components/Fields';
 import { GardenScene } from '../components/GardenScene';
+import { MysteryFlower } from '../components/MysteryFlower';
 import { PageHeader } from '../components/Layout';
 import { EmptyState, Notice } from '../components/Notice';
 import { Plant } from '../components/Plant';
@@ -50,7 +50,7 @@ export function GardenScreen() {
   }, [raining]);
 
   if (!garden) return null;
-  const { plants, answersToday, decorations, earned, found, facts } = garden;
+  const { words, answersToday, decorations, earned, found, facts } = garden;
   // the look of the garden follows the watering (studying alone does not water it)
   const health = gardenHealth(wateredDay, garden.times.length > 0, now);
   const part = dayPart(new Date(now).getHours());
@@ -60,7 +60,7 @@ export function GardenScreen() {
   // the plots hold earned flowers: each one can grow on one plot, so the garden shows what was earned
   const plots = gardenPlotsOf(settings.gardenPlots, earned);
   const planted = plots.filter((p): p is Reward => p !== null);
-  const goals = nextRewards(facts).slice(0, 2);
+  const goals = nextGoals(facts).slice(0, 2);
 
   function savePlots(list: (string | null)[]) {
     setSaveFailed(false);
@@ -109,20 +109,22 @@ export function GardenScreen() {
         {t('garden.plotsHint')}
       </p>
       {goals.length > 0 && (
-        <ul className="next-flowers">
-          {goals.map(({ reward }) => (
-            <li className="next-flower" key={reward.id}>
-              <Plant stage="bloom" variety={reward.variety} size={36} />
-              <span>
-                {t('garden.nextFlower', { flower: t(`flower.${reward.variety}`) })}{' '}
-                <strong>{goalText(reward, facts, tp)}</strong>
-              </span>
-            </li>
-          ))}
-        </ul>
+        <div className="next-flowers">
+          <ul className="next-flowers__list">
+            {goals.map(({ goal, rarity }) => (
+              <li className={`next-flower next-flower--${rarity}`} key={goal.kind}>
+                <MysteryFlower rarity={rarity} size={44} />
+                <span>
+                  {t(`garden.next.${rarity}`)} <strong>{goalText(goal, facts, tp)}</strong>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="muted">{t('garden.nextHint')}</p>
+        </div>
       )}
 
-      {plants.length === 0 ? (
+      {words === 0 ? (
         <EmptyState title={t('garden.empty.title')} text={t('garden.empty.text')}>
           <ButtonLink to="/catalog">{t('decks.catalog')}</ButtonLink>
         </EmptyState>
@@ -178,7 +180,6 @@ export function GardenScreen() {
           {VARIETIES.map((v) => {
             const count = earned.filter((r) => r.variety === v.id).length;
             const has = count > 0;
-            const first = firstRewardOf(v.id);
             return (
               <li key={v.id}>
                 <div className={has ? 'ach ach--done flower' : 'ach flower flower--locked'}>
@@ -190,9 +191,7 @@ export function GardenScreen() {
                   <span className="muted">
                     {has
                       ? tp('garden.earnedCount', count)
-                      : first
-                        ? goalText(first, facts, tp)
-                        : ''}
+                      : t(`garden.how.${v.rarity}`, { reps: GOLDEN_REPS })}
                   </span>
                 </div>
               </li>
@@ -257,11 +256,7 @@ export function GardenScreen() {
           index={planting}
           current={plots[planting] ?? null}
           available={earned.filter((r) => !planted.some((p) => p.id === r.id))}
-          goal={
-            goals[0]
-              ? { reward: goals[0].reward, text: goalText(goals[0].reward, facts, tp) }
-              : null
-          }
+          goal={goals[0] ? goalText(goals[0].goal, facts, tp) : null}
           onPlant={(reward) => plantAt(planting, reward)}
           onClose={() => setPlanting(null)}
         />
@@ -272,9 +267,8 @@ export function GardenScreen() {
 
 type TP = ReturnType<typeof useI18n>['tp'];
 
-/** What is still needed for a reward, e.g. "learn 3 more words". */
-function goalText(reward: Reward, facts: RewardFacts, tp: TP): string {
-  const { kind, at } = reward.goal;
+/** What is still needed for a flower, e.g. "learn 3 more words". */
+function goalText({ kind, at }: Goal, facts: RewardFacts, tp: TP): string {
   if (kind === 'streak') return tp('garden.unlock.streak', at, { now: facts.bestStreak });
   if (kind === 'challenges') {
     return tp('garden.unlock.challenges', Math.max(0, at - facts.challenges));
@@ -319,8 +313,8 @@ function PlotDialog({
   current: Reward | null;
   /** Earned flowers that grow on no plot yet. */
   available: readonly Reward[];
-  /** The closest next flower, to show what to aim for. */
-  goal: { reward: Reward; text: string } | null;
+  /** What earns the next flower (which one it will be is a surprise). */
+  goal: string | null;
   onPlant: (reward: Reward | null) => void;
   onClose: () => void;
 }) {
@@ -389,7 +383,7 @@ function PlotDialog({
       )}
       {goal && (
         <p className="muted">
-          {t('garden.plot.more', { flower: t(`flower.${goal.reward.variety}`) })} {goal.text}
+          {t('garden.plot.more')} {goal}
         </p>
       )}
       <div className="dialog__actions">

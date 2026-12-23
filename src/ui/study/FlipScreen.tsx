@@ -31,6 +31,7 @@ import { StarButton } from '../components/StarButton';
 import { MascotBubble } from '../components/Mascot';
 import { useCue } from '../cues';
 import { speak } from '../speech';
+import { useNewFlowers } from '../garden';
 import { useStudyChrome } from './StudyLayout';
 import { SwipeCard } from './SwipeCard';
 import { SummaryView } from './SummaryView';
@@ -75,6 +76,7 @@ function FlipSession({ data, onRestart }: { data: StudyData; onRestart: () => vo
   const [burst, setBurst] = useState({ n: 0, known: true });
   const [saveState, setSaveState] = useState<SaveState>('saving');
   const [grown, setGrown] = useState<GrowthGain | null>(null);
+  const flowers = useNewFlowers(saveState === 'saved');
   const [confirmLeave, setConfirmLeave] = useState(false);
   const saved = useRef(false);
   const finished = isFlipFinished(state);
@@ -241,6 +243,7 @@ function FlipSession({ data, onRestart }: { data: StudyData; onRestart: () => vo
         ]}
         weak={weak}
         saveState={saveState}
+        flowers={flowers}
         grown={grown}
         onRetrySave={() => {
           saved.current = true;

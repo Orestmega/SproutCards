@@ -3,6 +3,7 @@ import type { CSSProperties, ReactNode } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Link } from 'react-router-dom';
 import type { GrowthGain } from '../../core/garden';
+import type { Reward } from '../../core/gardenLife';
 import { todayCount } from '../../core/habit';
 import { startOfDayPlus } from '../../core/scheduler';
 import type { Card } from '../../core/types';
@@ -11,6 +12,7 @@ import { useApp } from '../AppProviders';
 import { Button, ButtonLink } from '../components/Button';
 import { Confetti } from '../components/Confetti';
 import { CountUp } from '../components/CountUp';
+import { NewFlowers } from '../components/NewFlowers';
 import { MascotBubble } from '../components/Mascot';
 import type { MascotMood } from '../components/Mascot';
 import { Notice } from '../components/Notice';
@@ -95,6 +97,7 @@ export function SummaryView({
   retryMissedLabel,
   extra,
   grown,
+  flowers = [],
   score,
 }: {
   deckId: string;
@@ -117,6 +120,8 @@ export function SummaryView({
   extra?: ReactNode;
   /** What this session grew in the garden (words that reached a higher stage). */
   grown?: GrowthGain | null;
+  /** The flowers it earned (see `useNewFlowers`): unveiled here. */
+  flowers?: readonly Reward[];
 }) {
   const { t } = useI18n();
   const cue = useCue();
@@ -152,6 +157,8 @@ export function SummaryView({
       </div>
 
       <GoalStrip />
+
+      <NewFlowers flowers={flowers} />
 
       {grown && grown.sprout + grown.leaf + grown.bloom > 0 && (
         <section className="goal-strip grown" aria-labelledby="grown-title">

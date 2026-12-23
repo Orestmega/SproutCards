@@ -123,8 +123,9 @@ describe('garden screen', () => {
     const { repo } = await seed();
     open('/garden');
     const plots = await screen.findByRole('group', { name: 'Plots of your garden' });
-    // one learned word earned one daisy: it stands on the first plot, the rest is empty
-    expect(within(plots).getByRole('button', { name: 'Plot 1: Daisy' })).toBeInTheDocument();
+    // one learned word earned one flower (which one is luck): it stands on the first plot, the rest is empty
+    const planted = within(plots).getByRole('button', { name: /^Plot 1: / });
+    const flower = planted.getAttribute('aria-label')?.replace('Plot 1: ', '') ?? '';
     expect(screen.getByText(/Planted 1 of 1 earned flowers/)).toBeInTheDocument();
 
     // nothing else to plant on another plot
@@ -137,7 +138,7 @@ describe('garden screen', () => {
     await user.click(within(empty).getByRole('button', { name: 'Cancel' }));
 
     // take it off plot 1, then plant it on plot 3
-    await user.click(within(plots).getByRole('button', { name: 'Plot 1: Daisy' }));
+    await user.click(planted);
     const first = await screen.findByRole('dialog', { name: 'Plot 1' });
     await user.click(within(first).getByRole('button', { name: 'Take off the plot' }));
     await waitFor(async () => expect((await repo.getSettings()).gardenPlots?.[0]).toBeNull());
@@ -145,23 +146,31 @@ describe('garden screen', () => {
       await within(plots).findByRole('button', { name: 'Empty plot 3: plant a flower' }),
     );
     const third = await screen.findByRole('dialog', { name: 'Plot 3' });
-    expect(within(third).getByRole('radio', { name: /Daisy/ })).toHaveAttribute(
+    expect(within(third).getByRole('radio', { name: new RegExp(flower) })).toHaveAttribute(
       'aria-checked',
       'true',
     );
     await user.click(within(third).getByRole('button', { name: 'Plant' }));
     await waitFor(async () => expect((await repo.getSettings()).gardenPlots?.[2]).toBe('blooms-1'));
-    expect(await within(plots).findByRole('button', { name: 'Plot 3: Daisy' })).toBeInTheDocument();
+    expect(
+      await within(plots).findByRole('button', { name: `Plot 3: ${flower}` }),
+    ).toBeInTheDocument();
   });
 
-  it('every step of a goal earns a flower, and the next one is shown', async () => {
+  it('every step of a goal earns a flower; what earns the next ones is shown, but not which', async () => {
     await seed();
     open('/garden');
     const heading = await screen.findByRole('heading', { name: 'Flower collection' });
     const collection = heading.closest('section') as HTMLElement;
-    expect(within(collection).getByText('1 of 27')).toBeInTheDocument(); // the daisy
+    expect(within(collection).getByText('1 of 27')).toBeInTheDocument();
     expect(within(collection).getByText('Earned: 1')).toBeInTheDocument();
-    expect(screen.getAllByText(/Next: Tulip/)[0]).toHaveTextContent('learn 1 more word');
+    const next = document.querySelector('.next-flowers') as HTMLElement;
+    expect(within(next).getByText('A common flower:')).toHaveTextContent('learn 1 more word');
+    expect(within(next).getByText('Which flower will grow is a surprise.')).toBeInTheDocument();
+    expect(next.querySelectorAll('.mystery')).toHaveLength(2);
+    expect(next.querySelector('[data-variety]')).toBeNull();
+    // a kind not found yet says what kind of goal gives it, not which one
+    expect(within(collection).getAllByText('Hides in the chest of the week')).toHaveLength(4);
   });
 
   it('an empty garden points to the catalog', async () => {
