@@ -1,13 +1,15 @@
 import { useId, useSyncExternalStore } from 'react';
-import type { ReactNode } from 'react';
 import type { DecorationId } from '../../core/gardenLife';
 import { butterflyRoute } from './butterflyRoute';
 import type { RouteStop } from './butterflyRoute';
+import { dots } from './svgPath';
 
 /*
  * The garden decorations (the owner's design, design/feedback/decor-demo.html and decos.js). Each one is
  * drawn in its own box (w × h) and stands on the box's bottom edge. Only small, cheap motion: the apple
  * tree sways, a bird hops on the birdhouse roof, bees fly round the hive, the pond shines, the reeds bend.
+ * The style is the one of the flowers: flat colours, a thin darker outline, small details inside. Many
+ * small marks of one colour are one path, so a richer picture has fewer elements.
  */
 
 /** The size of each drawing's box. */
@@ -66,6 +68,31 @@ function Grad({
   );
 }
 
+const n2 = (n: number) => Number(n.toFixed(2));
+
+/** Ellipses [x, y, rx, ry] as one path; with three numbers they are circles. */
+function ovals(list: readonly (readonly number[])[]): string {
+  return list
+    .map(([x = 0, y = 0, rx = 0, ry = rx]) => {
+      const half = `a${n2(rx)} ${n2(ry)} 0 1 0`;
+      return `M${n2(x - rx)} ${n2(y)}${half} ${n2(2 * rx)} 0${half} ${n2(-2 * rx)} 0Z`;
+    })
+    .join('');
+}
+
+/** Tufts of three grass blades standing at [x, y], `h` high, as one path. */
+function tufts(list: readonly (readonly number[])[]): string {
+  return list
+    .map(([x = 0, y = 0, h = 4]) =>
+      [
+        `M${n2(x - 1.6)} ${y}L${n2(x - 2.5)} ${n2(y - h * 0.62)}L${n2(x - 0.4)} ${y}Z`,
+        `M${n2(x - 0.7)} ${y}L${n2(x + 0.2)} ${n2(y - h)}L${n2(x + 0.8)} ${y}Z`,
+        `M${n2(x + 0.4)} ${y}L${n2(x + 2.4)} ${n2(y - h * 0.7)}L${n2(x + 1.6)} ${y}Z`,
+      ].join(''),
+    )
+    .join('');
+}
+
 const APPLES = [
   [20, 26],
   [30, 17],
@@ -74,11 +101,30 @@ const APPLES = [
   [25, 35],
   [47, 20],
   [14, 32],
-];
+] as const;
 
-function circles(list: number[][]): ReactNode {
-  return list.map(([cx, cy, r], i) => <circle key={i} cx={cx} cy={cy} r={r} />);
-}
+/** The crown of the tree: the dark puffs behind, the middle green ones, the light ones on the top left. */
+const CROWN = ovals([
+  [32, 24, 15],
+  [17, 29, 10.5],
+  [47, 29, 10.5],
+  [23, 16, 10],
+  [41, 15, 10],
+  [32, 35, 10],
+]);
+const CROWN_MIDDLE = ovals([
+  [28, 19, 11],
+  [15, 26, 7],
+  [43, 24, 8],
+  [21, 13, 7],
+  [37, 11, 7],
+]);
+const CROWN_LIGHT = ovals([
+  [24, 14, 5],
+  [35, 8.5, 3.6],
+  [13, 23, 3.4],
+  [40, 20, 3.6],
+]);
 
 function Tree({ u }: { u: string }) {
   return (
@@ -93,58 +139,86 @@ function Tree({ u }: { u: string }) {
         stroke="#5a3a1c"
         strokeWidth="0.9"
       />
-      <path
-        d="M28.6 62 q-3 .2 -5 -1.4 M36 62 q3 .2 5 -1.4"
-        stroke="#6e4626"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        fill="none"
-      />
-      <path
-        d="M31 45 Q25 40 21 33 M34 42 Q39 37 42 31"
-        stroke="#6e4626"
-        strokeWidth="2"
-        strokeLinecap="round"
-        fill="none"
-      />
+      <g fill="none" strokeLinecap="round">
+        <path d="M28.6 62 q-3 .2 -5 -1.4 M36 62 q3 .2 5 -1.4" stroke="#6e4626" strokeWidth="1.6" />
+        <path d="M31 45 Q25 40 21 33 M34 42 Q39 37 42 31" stroke="#6e4626" strokeWidth="2" />
+        {/* the bark: light on the left, lines and a knot on the right */}
+        <path d="M30.1 60.4C30.8 54.6 31 50.4 30.7 46.4" stroke="#c99a68" strokeWidth="0.9" />
+        <path
+          d="M32 60.6V55.4M32.4 52.6V47.4M33.9 57.4V51.8M34.2 48.6V45.6"
+          stroke="#5a3a1c"
+          strokeWidth="0.6"
+          opacity="0.75"
+        />
+      </g>
       <g className="decor__sway">
-        <g fill="#3f8a2a">
-          {circles([
-            [32, 24, 15],
-            [17, 29, 10.5],
-            [47, 29, 10.5],
-            [23, 16, 10],
-            [41, 15, 10],
-            [32, 35, 10],
-          ])}
+        {/* one outline round the whole crown: the puffs cover its inner parts */}
+        <path d={CROWN + CROWN_MIDDLE} fill="#3f8a2a" stroke="#2c6b20" strokeWidth="1.8" />
+        <path d={CROWN} fill="#3f8a2a" />
+        <path d={CROWN_MIDDLE} fill="#58a83c" />
+        <path d={CROWN_LIGHT} fill="#8fd068" opacity="0.85" />
+        {/* leaves in the shade, in the middle and in the light */}
+        <g fill="none" strokeWidth="0.8" strokeLinecap="round">
+          <path
+            d="M50.2 34q2.9-.5 4.2-3.2M53 27.4q2-.8 2.5-3M45.6 37.2q2.7.5 4.8-1.1M37.4 42q2.7-.4 3.8-2.8M28 42.4q-2.3-1-2.9-3.3M31.6 43.8q1.6.4 3.1-.3M12.4 36.6q-2.6-1-3.2-3.5M19 37.6q-2.3.4-3.9-1M47.2 19q2.2-.6 2.8-2.7M47.2 11.8q1.2-1 .9-2.6"
+            stroke="#2c6b20"
+            opacity="0.8"
+          />
+          <path
+            d="M31 27q3-.2 4.5-2.6M24.4 28.4q-2.6-.6-3.4-2.9M34 21.4q2.2-.4 3-2.3M27.6 23.4q1.9.6 3.5-.5M17.2 31.4q2.3-.4 3-2.5M11.2 30.6q-1.6-1.1-1.7-2.9M45.8 30q2.6-.5 3.5-2.9M39.6 29.4q-1.7-.8-2.1-2.5M27.4 10.4q1.4-.8 1.6-2.3M41 14.6q1.8-.7 1.9-2.5M17.2 18.2q-1.8-.7-2.2-2.5"
+            stroke="#3b8427"
+          />
+          <path
+            d="M22 12.2q1.8-.2 2.6-1.8M24.6 15.8q2-.3 2.7-2.1M20.8 15.6q1.5.6 2.8-.2M34.4 9.8q1.8-.2 2.4-1.8M33.4 7.2q1.2 0 1.8-1.1M12 24.4q1.8-.1 2.5-1.7M11.6 21.8q1.1 0 1.7-1M39.4 21.6q1.8-.2 2.4-1.8M38.6 18.8q1.1 0 1.7-1"
+            stroke="#5fae42"
+          />
         </g>
-        <g fill="#58a83c">
-          {circles([
-            [28, 19, 11],
-            [15, 26, 7],
-            [43, 24, 8],
-            [21, 13, 7],
-            [37, 11, 7],
-          ])}
+        <path
+          d={ovals(APPLES.map(([x, y]) => [x, y, 2.5]))}
+          fill="#e8384f"
+          stroke="#a8243a"
+          strokeWidth="0.5"
+        />
+        <g strokeLinecap="round">
+          <path
+            d={APPLES.map(([x, y]) => `M${x} ${n2(y - 2)}v-1.7`).join('')}
+            stroke="#5a3a1c"
+            strokeWidth="0.6"
+          />
+          <path
+            d={dots(APPLES.map(([x, y]) => [n2(x - 0.8), n2(y - 0.9)]))}
+            stroke="#ffd5da"
+            strokeWidth="1.3"
+          />
         </g>
-        <g fill="#8fd068" opacity="0.85">
-          {circles([
-            [24, 14, 5],
-            [35, 8.5, 3.6],
-            [13, 23, 3.4],
-            [40, 20, 3.6],
-          ])}
-        </g>
-        {APPLES.map(([x = 0, y = 0]) => (
-          <g key={`${x}-${y}`}>
-            <circle cx={x} cy={y} r="2.5" fill="#e8384f" stroke="#a8243a" strokeWidth="0.5" />
-            <circle cx={x - 0.8} cy={y - 0.9} r="0.7" fill="#fff" opacity="0.8" />
-            <path d={`M${x} ${y - 2.4} v-1.2`} stroke="#5a3a1c" strokeWidth="0.6" />
-          </g>
-        ))}
+        {/* a little leaf on every stalk */}
+        <path
+          d={APPLES.map(([x, y]) => `M${x} ${n2(y - 3)}q1.3-2 3.4-1.2q-1 2-3.4 1.2Z`).join('')}
+          fill="#a5dc7f"
+          stroke="#2c6b20"
+          strokeWidth="0.4"
+          strokeLinejoin="round"
+        />
       </g>
       <circle cx="45" cy="60.6" r="2" fill="#e8384f" stroke="#a8243a" strokeWidth="0.5" />
-      <circle cx="20" cy="61" r="1.8" fill="#d8344a" />
+      <circle cx="20" cy="61" r="1.8" fill="#d8344a" stroke="#a8243a" strokeWidth="0.5" />
+      <path
+        d={dots([
+          [44.4, 59.9],
+          [19.4, 60.4],
+        ])}
+        stroke="#ffb9c1"
+        strokeWidth="0.9"
+        strokeLinecap="round"
+      />
+      <path
+        d={tufts([
+          [25.4, 63, 4.4],
+          [38.6, 63, 4],
+        ])}
+        fill="#4f9a38"
+      />
+      <path d={tufts([[29, 63.4, 3]])} fill="#7cc25a" />
     </>
   );
 }
@@ -159,7 +233,16 @@ function Birdhouse({ u }: { u: string }) {
         <Grad id={`${u}pole`} from="#b07b4c" to="#6b4424" />
       </defs>
       <ellipse cx="20" cy="62.6" rx="10" ry="2" fill="#1e3a12" opacity="0.22" />
-      <rect x="18.2" y="38" width="3.6" height="24.6" rx="0.8" fill={`url(#${u}pole)`} />
+      <rect
+        x="18.2"
+        y="38"
+        width="3.6"
+        height="24.6"
+        rx="0.8"
+        fill={`url(#${u}pole)`}
+        stroke="#5a3a1c"
+        strokeWidth="0.6"
+      />
       <path d="M19.2 41 V61" stroke="#e0b27f" strokeWidth="0.5" opacity="0.5" />
       <path
         d="M20 50 L13.4 41.6 M20 50 L26.6 41.6"
@@ -248,6 +331,7 @@ function Birdhouse({ u }: { u: string }) {
   );
 }
 
+/** The stones round the pond: the big ones, and small ones in the gaps between them. */
 const POND_STONES = [
   [9, 16, 3.6],
   [14, 24, 3.2],
@@ -260,10 +344,36 @@ const POND_STONES = [
   [60, 6.4, 3],
   [36, 6.2, 3.2],
   [18, 8.6, 3],
-];
+] as const;
+const POND_PEBBLES = [
+  [10.4, 20.4, 2.3],
+  [20, 26.2, 2.4],
+  [35, 28.3, 2.5],
+  [53.2, 28.4, 2.5],
+  [70.4, 26.6, 2.4],
+  [84, 21.4, 2.3],
+  [85, 12.8, 2.1],
+  [70.4, 7.4, 2.3],
+  [48.2, 5.7, 2.3],
+  [26.8, 6.9, 2.3],
+  [12.2, 11.8, 2.2],
+] as const;
 
 const POND_WATER =
   'M12 17.6 C11 10.6 28 8 48 8.4 C69 8.8 86 11 84.6 17.8 C83 24 63 26.2 46 26 C27 25.8 13 24 12 17.6Z';
+
+/** A lily pad: a flat round leaf with a notch towards `turn` degrees, and its veins. */
+function lilyPad(x: number, y: number, rx: number, ry: number, turn: number) {
+  const at = (angle: number, k = 1) => {
+    const a = ((turn + angle) * Math.PI) / 180;
+    return `${n2(x + Math.cos(a) * rx * k)} ${n2(y + Math.sin(a) * ry * k)}`;
+  };
+  return {
+    leaf: `M${x} ${y}L${at(20)}A${rx} ${ry} 0 1 1 ${at(-20)}Z`,
+    veins: [70, 125, 180, 235, 290].map((angle) => `M${x} ${y}L${at(angle, 0.76)}`).join(''),
+  };
+}
+const PADS = [lilyPad(63.4, 17.4, 4.6, 2.5, -40), lilyPad(71.6, 21.4, 3.5, 1.9, 200)];
 
 function Pond({ u }: { u: string }) {
   return (
@@ -278,22 +388,55 @@ function Pond({ u }: { u: string }) {
       <path
         d="M8 18 C6 9 26 5 48 5.5 C72 6 92 9 89 18 C87 26 64 29 46 28.6 C24 28.4 10 26 8 18Z"
         fill="#8f938b"
+        stroke="#6d7169"
+        strokeWidth="0.8"
       />
       <path d={POND_WATER} fill="#3f8fc4" />
-      <path d={POND_WATER} fill={`url(#${u}water)`} opacity="0.6" />
+      <path d={POND_WATER} fill={`url(#${u}water)`} style={{ opacity: 'var(--g-mirror, 0.6)' }} />
+      <g fill="none" strokeLinecap="round">
+        {/* the shade under the far shore, the light on the water behind it, still ripples */}
+        <path
+          d="M12.6 16.4C14.4 10.8 30 8.8 48 9.2C67 9.6 82.6 11.4 84 16.8"
+          stroke="#235f8c"
+          strokeWidth="1.3"
+          opacity="0.4"
+        />
+        <path d="M20 13.6C30 11.2 50 10.8 70 12.2" stroke="#fff" strokeWidth="1" opacity="0.4" />
+        <path
+          d="M21 18.4h6.6M24.4 20.5h3.6M41 22.8h9M46 24.5h4.6M72 15h5M38 17.4h4"
+          stroke="#fff"
+          strokeWidth="0.6"
+          opacity="0.4"
+        />
+      </g>
+      {/* every stone: a dark underside, the stone, its light top */}
       <path
-        d="M16 13 C26 9.6 50 9 70 10.4"
-        stroke="#fff"
-        strokeWidth="1"
-        opacity="0.35"
-        fill="none"
+        d={ovals(
+          [...POND_PEBBLES, ...POND_STONES].map(([x, y, r]) => [x, y + r * 0.2, r, r * 0.62]),
+        )}
+        fill="#7d8279"
+        stroke="#6d7169"
+        strokeWidth="0.5"
       />
-      {POND_STONES.map(([x = 0, y = 0, r = 0]) => (
-        <g key={`${x}-${y}`}>
-          <ellipse cx={x} cy={y} rx={r} ry={r * 0.62} fill="#a9ada4" />
-          <ellipse cx={x - 0.6} cy={y - 0.6} rx={r * 0.55} ry={r * 0.3} fill="#cdd1c8" />
-        </g>
-      ))}
+      <path
+        d={ovals(POND_PEBBLES.map(([x, y, r]) => [x, y - r * 0.06, r * 0.92, r * 0.54]))}
+        fill="#9da198"
+      />
+      <path
+        d={ovals(POND_STONES.map(([x, y, r]) => [x, y - r * 0.06, r * 0.95, r * 0.56]))}
+        fill="#a9ada4"
+      />
+      <path
+        d={ovals(
+          [...POND_PEBBLES, ...POND_STONES].map(([x, y, r]) => [
+            x - r * 0.17,
+            y - r * 0.24,
+            r * 0.55,
+            r * 0.27,
+          ]),
+        )}
+        fill="#cfd3ca"
+      />
       <g className="decor__shine">
         <path
           d="M30 15 h9 M52 20 h7"
@@ -303,22 +446,80 @@ function Pond({ u }: { u: string }) {
           opacity="0.7"
         />
       </g>
-      <path d="M60 16.5 a4 2.2 0 1 0 4 -1.6 l-3 1.4z" fill="#58a83c" />
-      <path d="M68 20.5 a3.2 1.8 0 1 0 3 -1.3 l-2.4 1.1z" fill="#4f9a38" />
-      <circle cx="63.4" cy="15.6" r="1.4" fill="#ff8fa8" />
-      <circle cx="63.4" cy="15.6" r="0.5" fill="#ffe27a" />
-      <g className="decor__reed">
-        {[
-          [86, 0],
-          [89, -1.5],
-          [91.5, 0.8],
-        ].map(([x = 0, o = 0]) => (
-          <g key={x}>
-            <path d={`M${x} 20 V${4 + o}`} stroke="#4f7a32" strokeWidth="0.9" />
-            <rect x={x - 0.9} y={5 + o} width="1.8" height="5" rx="0.9" fill="#7a4f24" />
-          </g>
-        ))}
+      <path
+        d={PADS.map((pad) => pad.leaf).join('')}
+        fill="#58a83c"
+        stroke="#2f7a22"
+        strokeWidth="0.5"
+        strokeLinejoin="round"
+      />
+      <path
+        d={PADS.map((pad) => pad.veins).join('')}
+        stroke="#8fd068"
+        strokeWidth="0.4"
+        strokeLinecap="round"
+      />
+      {/* the water lily: petals from the back to the front */}
+      <g stroke="#cf5a7c" strokeWidth="0.35" strokeLinejoin="round">
+        <path
+          d="M62.4 16.6C60.2 16.7 58.9 15.5 58.7 14C60.5 13.9 61.9 15 62.4 16.6ZM62.4 16.6C64.6 16.7 65.9 15.5 66.1 14C64.3 13.9 62.9 15 62.4 16.6Z"
+          fill="#ffc9d6"
+        />
+        <path
+          d="M62.4 16.6C60.3 15.8 59.9 13.8 60.5 12.4C62 13.2 62.7 14.9 62.4 16.6ZM62.4 16.6C64.5 15.8 64.9 13.8 64.3 12.4C62.8 13.2 62.1 14.9 62.4 16.6Z"
+          fill="#ffabbf"
+        />
+        <path
+          d="M62.4 16.6C61.2 14.9 61.3 13 62.4 11.7C63.5 13 63.6 14.9 62.4 16.6Z"
+          fill="#ff8fa8"
+        />
       </g>
+      <g className="decor__reed">
+        {/* long leaves behind the reeds */}
+        <path
+          d="M11.4 21.6C10.4 14.6 12.6 8.8 17 5.4C15 10.4 14 15.6 13.4 21.6ZM9 21.8C8.2 16.4 5.8 11.6 2 8.4C3 13.4 5.2 18 7.4 21.8Z"
+          fill="#5fa543"
+          stroke="#3b7d28"
+          strokeWidth="0.4"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M12.6 21.6V2.6M9.8 21.6V1M7 21.6V3.6"
+          stroke="#4f7a32"
+          strokeWidth="0.9"
+          strokeLinecap="round"
+        />
+        <g fill="#7a4f24" stroke="#573511" strokeWidth="0.4">
+          <rect x="11.6" y="5" width="2" height="5.2" rx="1" />
+          <rect x="8.8" y="3.4" width="2" height="5.2" rx="1" />
+          <rect x="6" y="6" width="2" height="5" rx="1" />
+        </g>
+        <path
+          d="M12.2 6.2V8.6M9.4 4.6V7M6.6 7.2V9.4"
+          stroke="#b58449"
+          strokeWidth="0.45"
+          strokeLinecap="round"
+        />
+        <path d="M10.4 22C10.2 18 11.2 14.6 14 12.4C13 15.8 12.6 18.8 12.4 22Z" fill="#7cc25a" />
+      </g>
+      {/* grass between the stones and at the feet of the reeds */}
+      <path
+        d={tufts([
+          [9.6, 23, 4.4],
+          [31, 30, 3.6],
+          [82.6, 25.6, 4.4],
+          [90, 20.4, 4],
+        ])}
+        fill="#4f9a38"
+      />
+      <path
+        d={tufts([
+          [6.4, 22, 3.4],
+          [57.4, 30.4, 3.2],
+          [86, 24.2, 3.4],
+        ])}
+        fill="#7cc25a"
+      />
     </>
   );
 }
@@ -340,7 +541,20 @@ function Beehive({ u, still }: { u: string; still: boolean }) {
         <Grad id={`${u}stand`} from="#a5744a" to="#6e4626" />
       </defs>
       <ellipse cx="20" cy="46.6" rx="13" ry="1.6" fill="#1e3a12" opacity="0.2" />
-      <path d="M8.5 46.6 V38.4 H31.5 V46.6Z" fill={`url(#${u}stand)`} />
+      <path
+        d="M8.5 46.6 V38.4 H31.5 V46.6Z"
+        fill={`url(#${u}stand)`}
+        stroke="#5a3a1c"
+        strokeWidth="0.7"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M14.2 41V46.2M20 41.2V46.2M25.8 41V46.2"
+        stroke="#5a3a1c"
+        strokeWidth="0.5"
+        strokeLinecap="round"
+        opacity="0.7"
+      />
       <ellipse
         cx="20"
         cy="38.4"
@@ -364,6 +578,21 @@ function Beehive({ u, still }: { u: string; still: boolean }) {
         fill="none"
       />
       <path
+        d="M24.6 14.8Q28.2 20.5 28.9 36.2"
+        stroke="#b97f0c"
+        strokeWidth="1.6"
+        opacity="0.35"
+        fill="none"
+        strokeLinecap="round"
+      />
+      <path
+        d="M14 34.6V36.4M19 35.4V36.6M25.6 34.8V36.4M13.4 28.4V30.8M18 29.4V31.8M23.4 29.4V31.8M27.4 28.4V30.6M15.6 22.4V24.8M20.6 23.2V25.4M25 22.6V24.8M18 16.8V18.8M22.6 16.8V18.8"
+        stroke="#c58f12"
+        strokeWidth="0.55"
+        strokeLinecap="round"
+        opacity="0.75"
+      />
+      <path
         d="M13.6 30 Q13 20 17 14"
         stroke="#fff6d0"
         strokeWidth="1.6"
@@ -371,7 +600,39 @@ function Beehive({ u, still }: { u: string; still: boolean }) {
         fill="none"
         strokeLinecap="round"
       />
-      <path d="M16.6 38 a3.4 3 0 0 1 6.8 0z" fill="#4a2e1a" />
+      <path
+        d="M16.6 38 a3.4 3 0 0 1 6.8 0z"
+        fill="#4a2e1a"
+        stroke="#a87410"
+        strokeWidth="0.6"
+        strokeLinejoin="round"
+      />
+      <path
+        d={tufts([
+          [7.6, 47.4, 4.6],
+          [32.4, 47.4, 4.2],
+        ])}
+        fill="#4f9a38"
+      />
+      <g strokeLinecap="round">
+        <path d="M4.6 47.4V44M35.8 47.4V44.6" stroke="#4f9a38" strokeWidth="0.6" />
+        <path
+          d={dots([
+            [4.6, 43.4],
+            [35.8, 44],
+          ])}
+          stroke="#fff"
+          strokeWidth="2.4"
+        />
+        <path
+          d={dots([
+            [4.6, 43.4],
+            [35.8, 44],
+          ])}
+          stroke="#ffd34d"
+          strokeWidth="1"
+        />
+      </g>
       {!still &&
         BEE_PATHS.map(([path, dur, begin]) => (
           <g key={path} className="decor__bee">
@@ -422,12 +683,14 @@ function Rainbow({ u }: { u: string }) {
           <stop offset="0.72" stopColor="#fff" />
           <stop offset="1" stopColor="#fff" stopOpacity="0" />
         </linearGradient>
-        <mask id={`${u}mask`}>
+        <mask id={`${u}mask`} maskUnits="userSpaceOnUse" x="0" y="0" width="96" height="52">
           <rect width="96" height="52" fill={`url(#${u}fade)`} />
         </mask>
       </defs>
       <g mask={`url(#${u}mask)`} fill="none" opacity="0.8">
-        <path d="M5 52 A43 43 0 0 1 91 52" stroke="#fff" strokeWidth="22" opacity="0.18" />
+        {/* a soft pale edge round the bands; it stays inside the box (43 + 5 = 48, half of its width) */}
+        <path d="M5 52 A43 43 0 0 1 91 52" stroke="#fff" strokeWidth="10" opacity="0.1" />
+        <path d="M5 52 A43 43 0 0 1 91 52" stroke="#fff" strokeWidth="6" opacity="0.14" />
         {RAINBOW.map((color, i) => {
           const r = 42 - i * 3.4;
           return (
@@ -440,15 +703,20 @@ function Rainbow({ u }: { u: string }) {
           );
         })}
       </g>
-      {[
-        [10, 48],
-        [86, 48],
-      ].map(([x = 0, y = 0]) => (
-        <g key={x} fill="#fff" opacity="0.92">
-          <circle cx={x - 5} cy={y} r="4" />
-          <circle cx={x} cy={y - 3} r="5" />
-          <circle cx={x + 5} cy={y} r="4" />
-          <rect x={x - 9} y={y} width="18" height="4" rx="2" />
+      {[10, 86].map((x) => (
+        <g key={x} opacity="0.94">
+          <path
+            d={`${ovals([
+              [x - 5, 48, 4],
+              [x, 45, 5],
+              [x + 5, 48, 4],
+            ])}M${x - 7} 48a2 2 0 0 0 0 4h14a2 2 0 0 0 0-4Z`}
+            style={{ fill: 'var(--g-cloud, #fff)' }}
+          />
+          <path
+            d={`M${x - 8.6} 49.4Q${x} 51.6 ${x + 8.6} 49.4A2 2 0 0 1 ${x + 7} 52H${x - 7}A2 2 0 0 1 ${x - 8.6} 49.4Z`}
+            style={{ fill: 'var(--g-cloudB, #dcecf7)' }}
+          />
         </g>
       ))}
     </>
@@ -470,6 +738,14 @@ function Wing({ c1, c2, spots = true }: { c1: string; c2: string; spots?: boolea
         fill={c2}
         stroke="#5c3a52"
         strokeWidth="0.55"
+      />
+      <path
+        d="M-1.2 -1C-3.6 -3.6 -6 -5.6 -8.6 -6.2M-1.6 -.3C-4.4 -1 -6.8 -1.2 -9.4 -.6M-1.2 1.6C-2.8 3.2 -4 4.8 -4.7 6.4"
+        fill="none"
+        stroke="#5c3a52"
+        strokeWidth="0.35"
+        strokeLinecap="round"
+        opacity="0.4"
       />
       <circle cx="-7" cy="-3.4" r="1.2" fill="#fff" opacity="0.8" />
       {spots && <circle cx="-3.6" cy="4.4" r="0.8" fill="#fff" opacity="0.7" />}

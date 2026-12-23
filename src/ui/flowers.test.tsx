@@ -107,6 +107,7 @@ describe('flowers are a surprise', () => {
     const chest = card.querySelector('.chest') as HTMLElement;
     expect(chest).toHaveTextContent('Which flower is inside is a surprise.');
     expect(chest.querySelector('[data-variety]')).toBeNull();
+    expect(chest.querySelector('.chest__fl')).toBeNull(); // nor drawn inside the chest
     for (const flower of Object.values(NAMES)) expect(chest).not.toHaveTextContent(flower);
   });
 
