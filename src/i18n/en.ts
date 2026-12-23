@@ -104,7 +104,7 @@ export const en = {
 
   'backup.title': 'Backup and import',
   'backup.intro':
-    'Your decks live only on this device. A backup file lets you keep a copy or move decks to another device.',
+    'A file with all your decks: keep a copy of your own, or move them to another device or account.',
   'backup.exportTitle': 'Export everything',
   'backup.exportText': 'Saves all decks, cards and learning progress to one file.',
   'backup.exportButton': 'Download backup',
@@ -547,7 +547,7 @@ export const en = {
   'profile.rankNext_one': '{count} more learned word to “{rank}”',
   'profile.rankNext_other': '{count} more learned words to “{rank}”',
   'profile.rankTop': 'The highest rank. Your garden is a wonder!',
-  'profile.rankHint': 'Ranks grow with learned words: the flowers in your garden.',
+  'profile.rankHint': 'Ranks grow with the number of words you learn.',
   'profile.learned': 'Words learned',
   'profile.days': 'Days with study',
   'profile.languages': 'Languages I learn',
@@ -716,7 +716,7 @@ export const en = {
     'What is stored for an account: your email address, a password (stored by Supabase as a hash, never by the app), and your decks, cards, progress, answers and settings.',
   'privacy.not': 'No trackers, no advertising, no analytics. Nothing is sold or shared.',
   'privacy.delete':
-    'You can delete the account at any time on the account screen: the account and everything stored with it on the server are deleted. Your decks stay on your device.',
+    'You can delete the account at any time in your profile: the account and everything stored with it on the server are deleted. Your decks stay on your device.',
   'privacy.project': 'SproutCards is a non-commercial personal project.',
   'account.nav.synced': 'Synced',
   'account.nav.syncing': 'Syncing…',

@@ -1,9 +1,9 @@
 /**
- * The user's local profile: a gardener rank earned with learned words, and a few facts worked out from
- * what is stored (since when, on how many days, which languages). No account: it all stays on the device.
+ * The user's profile: a gardener rank earned with learned words, and a few facts worked out from what is
+ * stored (since when, on how many days, which languages).
  */
 
-/** Ids are translation keys (`rank.<id>`); `at` is the number of flowers (learned words) needed. */
+/** Ids are translation keys (`rank.<id>`); `at` is the number of learned words needed. */
 export const RANKS = [
   { id: 'seedling', at: 0 },
   { id: 'gardener', at: 5 },
