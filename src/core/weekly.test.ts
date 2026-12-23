@@ -70,6 +70,21 @@ describe('weekState', () => {
   });
 });
 
+describe('doneAt', () => {
+  it('is the moment the target was reached, and null before that', () => {
+    // a daily goal of 1: the weekly goal is 5 answers
+    const five = [5, 1, 4, 2, 3].map((h) => log(at(0, h)));
+    expect(weekState(five, [], NOW, 1).items[0]).toMatchObject({ done: true, doneAt: at(0, 5) });
+    expect(weekState(five.slice(0, 4), [], NOW, 1).items[0]).toMatchObject({
+      done: false,
+      doneAt: null,
+    });
+    // more answers later do not move it
+    const more = [...five, log(at(0, 9)), log(at(1, 9))];
+    expect(weekState(more, [], at(1, 10), 1).items[0]?.doneAt).toBe(at(0, 5));
+  });
+});
+
 describe('finishedChallenges', () => {
   it('counts what was finished in every week so far', () => {
     expect(finishedChallenges([], [], NOW, 1)).toBe(0);

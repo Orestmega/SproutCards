@@ -87,7 +87,8 @@ export function StatsScreen() {
         <WeekCard
           week={garden.week}
           now={opened}
-          fullWeeks={garden.facts.fullWeeks}
+          flowers={garden.weekFlowers}
+          chestFlower={garden.chestFlower}
           freezes={garden.streak.freezes}
         />
         {achievementsBlock}
@@ -127,7 +128,8 @@ export function StatsScreen() {
       <WeekCard
         week={garden.week}
         now={opened}
-        fullWeeks={garden.facts.fullWeeks}
+        flowers={garden.weekFlowers}
+        chestFlower={garden.chestFlower}
         freezes={garden.streak.freezes}
       />
 

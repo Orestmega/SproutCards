@@ -29,6 +29,7 @@ import { ChoiceList, instructionKey, TypingForm } from './parts';
 import { useCue } from '../cues';
 import { clearSnapshot, readSnapshot, writeSnapshot } from '../resume';
 import { speak } from '../speech';
+import { useNewFlowers } from '../garden';
 import { useStudyChrome } from './StudyLayout';
 import { SummaryView } from './SummaryView';
 import type { SaveState } from './SummaryView';
@@ -98,6 +99,7 @@ function LearnSession({ data, onRestart }: { data: StudyData; onRestart: () => v
   const [picked, setPicked] = useState<string | null>(null);
   const [saveState, setSaveState] = useState<SaveState>('saving');
   const [grown, setGrown] = useState<GrowthGain | null>(null);
+  const flowers = useNewFlowers(saveState === 'saved');
   const [confirmLeave, setConfirmLeave] = useState(false);
   const [combo, setCombo] = useState(0); // correct answers in a row, for Sprout's cheers
   /** "Learn the whole deck": how many words of the deck are learned after this session. */
@@ -309,6 +311,7 @@ function LearnSession({ data, onRestart }: { data: StudyData; onRestart: () => v
         ]}
         weak={Object.values(state.cards).filter((c) => weakIds.has(c.id))}
         saveState={saveState}
+        flowers={flowers}
         grown={grown}
         onRetrySave={() => {
           saved.current = true;

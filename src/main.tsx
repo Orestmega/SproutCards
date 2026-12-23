@@ -32,8 +32,14 @@ if (import.meta.env.DEV && demo !== null) {
   demoAccount = await setupDemo(getDb(), demo !== 'out');
 }
 
-createRoot(root).render(
-  <StrictMode>
-    <App account={demoAccount} />
-  </StrictMode>,
-);
+// Every flower and the garden in all its states, for checking the drawings: `?gallery`. Removed from builds.
+const params = new URLSearchParams(location.search);
+if (import.meta.env.DEV && params.has('gallery')) {
+  (await import('./dev/gallery')).showGallery(root, params);
+} else {
+  createRoot(root).render(
+    <StrictMode>
+      <App account={demoAccount} />
+    </StrictMode>,
+  );
+}

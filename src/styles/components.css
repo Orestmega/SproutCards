@@ -2421,7 +2421,6 @@ textarea.input {
   --ws: 0;
   --wl: 0;
   --wc: 0;
-  filter: saturate(calc(1 - var(--wc) * 0.62)) brightness(calc(1 - var(--wc) * 0.07));
   transition:
     --wh 2.4s cubic-bezier(0.45, 0, 0.3, 1) var(--d),
     --ws 3.2s cubic-bezier(0.45, 0, 0.3, 1) calc(var(--d) + 0.5s),
@@ -2450,6 +2449,19 @@ textarea.input {
     --ws 1.5s var(--ease-spring) var(--d2),
     --wl 1.7s var(--ease-spring) var(--d2),
     --wc 1.6s ease-out var(--d2);
+}
+
+/* The colour fades with the flower, not with the ground it stands on. A fresh garden has no filters at all:
+   they are slow to draw (while the rain falls they are still needed: the colour comes back gradually). */
+.garden--thirsty .plant__sway,
+.garden--wilted .plant__sway,
+.garden--raining .plant__sway {
+  filter: saturate(calc(1 - var(--wc) * 0.62)) brightness(calc(1 - var(--wc) * 0.07));
+}
+
+/* the light of special flowers goes out as they wilt */
+.garden .plant__glow {
+  opacity: calc(1 - var(--wc));
 }
 
 .garden .plant__sway {
@@ -2484,22 +2496,25 @@ textarea.input {
 }
 
 .plant__head {
-  transform-origin: 16px 12.5px;
-  transform: rotate(calc(var(--wh, 0) * 58deg * var(--dir, 1) * var(--k, 1)))
+  /* where the head is joined to its stem (per kind, set in Plant.tsx) */
+  transform-origin: var(--px, 16px) var(--py, 12.5px);
+  transform: rotate(calc(var(--wh, 0) * var(--bow, 58deg) * var(--dir, 1) * var(--k, 1)))
     scale(calc(1 - var(--wh, 0) * 0.1));
 }
 
 .plant__leaf-r {
-  transform-origin: 16px 24px;
+  transform-origin: var(--lx, 16px) var(--ly, 24px);
   transform: rotate(calc(var(--wl, 0) * 30deg)) scale(calc(1 - var(--wl, 0) * 0.1));
 }
 
 .plant__leaf-l {
-  transform-origin: 16px 25px;
+  transform-origin: var(--lx, 16px) var(--ly, 25px);
   transform: rotate(calc(var(--wl, 0) * -30deg)) scale(calc(1 - var(--wl, 0) * 0.1));
 }
 
-.garden .plant__leaves {
+.garden--thirsty .plant__leaves,
+.garden--wilted .plant__leaves,
+.garden--raining .plant__leaves {
   filter: hue-rotate(calc(var(--wc) * -38deg)) saturate(calc(1 - var(--wc) * 0.2));
 }
 
@@ -3019,12 +3034,31 @@ textarea.input {
 .next-flower {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-3);
   padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-text);
+  font-weight: 700;
+}
+
+.next-flower--rare {
+  background: var(--chip-violet);
+  color: var(--chip-violet-ink);
+}
+
+.next-flower--golden {
   background: var(--chip-yellow);
   color: var(--chip-yellow-ink);
-  font-weight: 700;
+}
+
+.next-flower--weekly {
+  background: var(--chip-blue);
+  color: var(--chip-blue-ink);
+}
+
+.mystery {
+  flex: none;
 }
 
 .next-flower strong {
@@ -3400,13 +3434,185 @@ textarea.input {
   font-weight: 900;
 }
 
-.next-flowers {
+.next-flowers,
+.next-flowers__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.next-flowers__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- New flowers at the end of a session: a closed bud opens ---------- */
+.new-flowers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-1);
+  text-align: center;
+}
+
+.new-flowers__title {
+  font-size: var(--font-size-lg);
+  font-weight: 900;
+}
+
+.new-flowers__list {
   list-style: none;
   margin: 0;
   padding: 0;
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4);
+}
+
+.new-flower {
+  /* the bud starts to shake this long after the screen appears; the next ones follow */
+  --start: calc(500ms + var(--i, 0) * 700ms);
+  width: 136px;
+  display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.new-flower__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 112px;
+}
+
+.new-flower__stage > * {
+  grid-area: 1 / 1;
+  display: inline-flex;
+}
+
+/* a soft light bursts behind the flower as the bud opens, then stays as a glow */
+.new-flower__stage::before {
+  content: '';
+  grid-area: 1 / 1;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3b0 0%, rgb(255 226 122 / 55%) 35%, transparent 68%);
+  opacity: 0.55;
+  animation: flower-light 900ms calc(var(--start) + 620ms) ease-out both;
+}
+
+.new-flower__bud {
+  transform-origin: 50% 92%;
+  opacity: 0;
+  animation:
+    bud-shake 620ms var(--start) ease-in-out both,
+    bud-open 260ms calc(var(--start) + 620ms) ease-in both;
+}
+
+.new-flower__plant {
+  transform-origin: 50% 92%;
+  animation: flower-out 640ms calc(var(--start) + 760ms) var(--ease-spring) both;
+}
+
+.new-flower__name {
+  font-weight: 900;
+  animation: flower-name 300ms calc(var(--start) + 1100ms) ease-out both;
+}
+
+.new-flower__name ~ * {
+  animation: flower-name 300ms calc(var(--start) + 1200ms) ease-out both;
+}
+
+.new-flowers__chest {
+  margin: var(--space-3) 0 0;
+  text-align: center;
+  font-weight: 800;
+}
+
+@keyframes bud-shake {
+  0%,
+  100% {
+    opacity: 1;
+    transform: rotate(0);
+  }
+  20%,
+  60% {
+    opacity: 1;
+    transform: rotate(-9deg) scale(1.03);
+  }
+  40%,
+  80% {
+    opacity: 1;
+    transform: rotate(9deg) scale(1.05);
+  }
+}
+
+@keyframes bud-open {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.35, 0.8);
+  }
+}
+
+@keyframes flower-out {
+  from {
+    opacity: 0;
+    transform: scale(0.25);
+  }
+  40% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes flower-light {
+  from {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+  to {
+    opacity: 0.55;
+    transform: none;
+  }
+}
+
+@keyframes flower-name {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* without motion the flower is simply there */
+@media (prefers-reduced-motion: reduce) {
+  .new-flower *,
+  .new-flower__stage::before {
+    animation: none !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -3495,18 +3701,9 @@ textarea.input {
   font-variant-numeric: tabular-nums;
 }
 
-.weekly__item--done .progress__fill {
-  background: var(--color-sun);
-}
-
 .weekly__gives {
   font-size: var(--font-size-sm, 0.875rem);
   color: var(--color-text-muted);
-}
-
-.weekly__item--done .weekly__gives {
-  color: var(--color-text);
-  font-weight: 700;
 }
 
 /* finished since the last visit: a short golden glow */
@@ -3790,32 +3987,26 @@ textarea.input {
   gap: 2px;
 }
 
-/* the flower of the week, on the right: faded until the chest is open, then it pops */
+/* on the right: a closed bud while the chest is closed (which flower it is, is a surprise), then the
+   flower itself pops out */
 .chest__flower {
   flex: none;
-  opacity: 0.4;
-  filter: grayscale(0.7);
-  transition:
-    opacity 0.4s,
-    filter 0.4s;
-}
-
-.chest--open .chest__flower {
-  opacity: 1;
-  filter: none;
+  display: inline-flex;
 }
 
 .chest__flower--pop {
-  transition-delay: 1.35s;
+  transform-origin: 50% 90%;
   animation: chest-slot-pop 0.5s 1.35s cubic-bezier(0.3, 1.55, 0.5, 1) both;
 }
 
 @keyframes chest-slot-pop {
   from {
-    transform: scale(0.6);
+    opacity: 0;
+    transform: scale(0.3);
   }
   to {
-    transform: scale(1);
+    opacity: 1;
+    transform: none;
   }
 }
 
@@ -3837,12 +4028,30 @@ textarea.input {
   }
 }
 
-/* a finished weekly item: one line with a tick */
+/* a finished weekly item: one line with a tick and the flower it brought */
 .weekly__item--done {
-  flex-direction: row;
-  align-items: baseline;
-  gap: var(--space-2);
+  flex-flow: row wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
   color: var(--color-text-muted);
+}
+
+.weekly__what {
+  flex: 1 1 9rem;
+  min-width: 0;
+}
+
+.weekly__flower {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px var(--space-3) 2px var(--space-1);
+  border-radius: var(--radius-pill);
+  background: var(--chip-violet);
+  color: var(--chip-violet-ink);
+  font-size: var(--font-size-sm);
+  font-weight: 800;
 }
 
 .weekly__tick {

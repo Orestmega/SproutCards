@@ -89,11 +89,12 @@ describe('profile', () => {
     expect(await screen.findByRole('heading', { name: 'Olena K' })).toBeInTheDocument();
 
     const pictures = screen.getByRole('radiogroup', { name: 'Picture' });
-    // Sprout and the daisy (open from the start; the tulip needs 2 learned words)
+    // Sprout and the one flower earned so far (which one is luck)
     expect(within(pictures).getAllByRole('radio')).toHaveLength(2);
-    const flower = 'daisy';
     const [, flowerChoice] = within(pictures).getAllByRole('radio') as [HTMLElement, HTMLElement];
     await user.click(flowerChoice);
+    const flower = flowerChoice.querySelector('[data-variety]')?.getAttribute('data-variety');
+    expect(flower).toBeTruthy();
     await waitFor(async () => expect((await repo.getSettings()).avatar).toBe(flower));
     // the screen draws again after saving: look the choice up anew
     await waitFor(() =>

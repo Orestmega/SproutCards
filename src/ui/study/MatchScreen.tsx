@@ -16,6 +16,7 @@ import { Burst } from '../components/Burst';
 import { ButtonLink } from '../components/Button';
 import { EmptyState } from '../components/Notice';
 import { useCue } from '../cues';
+import { useNewFlowers } from '../garden';
 import { useStudyChrome } from './StudyLayout';
 import { SummaryView } from './SummaryView';
 import type { SaveState } from './SummaryView';
@@ -79,6 +80,7 @@ function MatchGame({
   // the wrong pair that has already been shown for its moment (so the marking goes away by itself)
   const [shown, setShown] = useState<readonly [string, string] | null>(null);
   const [saveState, setSaveState] = useState<SaveState>('saving');
+  const flowers = useNewFlowers(saveState === 'saved');
   const [previousBest] = useState(() => readBest(bestKey));
   const saved = useRef(false);
   const finished = isMatchFinished(state);
@@ -179,6 +181,7 @@ function MatchGame({
         ]}
         weak={[]}
         saveState={saveState}
+        flowers={flowers}
         onRetrySave={() => {
           saved.current = true;
           void save();

@@ -18,7 +18,20 @@ export function randomInt(min: number, max: number, rng: Rng = Math.random): num
   return min + Math.floor(rng() * (max - min + 1));
 }
 
-/** Small seeded generator (mulberry32) for reproducible tests. */
+/**
+ * A number (32 bits, FNV-1a) that is always the same for the same text: a seed for `seededRng`.
+ * Never change it, `seededRng` or `shuffle`: together they decide which flowers people already have
+ * (see `flowerRewards`); a test keeps their results.
+ */
+export function hashText(text: string): number {
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) {
+    hash = Math.imul(hash ^ text.charCodeAt(i), 0x01000193) >>> 0;
+  }
+  return hash;
+}
+
+/** Small seeded generator (mulberry32): the same seed gives the same sequence. */
 export function seededRng(seed: number): Rng {
   let a = seed >>> 0;
   return () => {

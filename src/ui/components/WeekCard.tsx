@@ -1,10 +1,10 @@
 import { useEffect, useId, useState } from 'react';
 import { MAX_FREEZES } from '../../core/freeze';
-import { weekFlower } from '../../core/gardenLife';
 import type { WeekItem, WeekState } from '../../core/weekly';
 import { useI18n } from '../../i18n';
 import { useCue } from '../cues';
 import type { VarietyId } from '../../core/gardenLife';
+import { MysteryFlower } from './MysteryFlower';
 import { Plant, PlantArt } from './Plant';
 import { ProgressBar } from './ProgressBar';
 
@@ -34,29 +34,30 @@ function writeSeen(keys: string[]) {
 
 /**
  * This week's goal and two challenges: how far each is and what it gives (a rare flower; the weekly goal
- * also a streak freeze). An item finished since the last visit glows gold once. All three finished open
- * the chest with a flower of the week.
+ * also a streak freeze). Which flower is a surprise: a finished item shows the one it brought. An item
+ * finished since the last visit glows gold once. All three finished open the chest with a flower of the
+ * week, which nobody is told before either.
  */
 export function WeekCard({
   week,
   now,
-  fullWeeks,
+  flowers,
+  chestFlower,
   freezes,
 }: {
   week: WeekState;
   now: number;
-  /** Full weeks so far, this one included when it is full. */
-  fullWeeks: number;
+  /** The flower each item has brought (`null`: not finished yet). */
+  flowers: readonly (VarietyId | null)[];
+  /** The flower in the chest, once all three are finished. */
+  chestFlower: VarietyId | null;
   /** Streak freezes left. */
   freezes: number;
 }) {
   const { t, tp } = useI18n();
   const cue = useCue();
   const daysLeft = Math.max(1, Math.ceil((week.end - now) / DAY_MS));
-  const done = week.items.filter((i) => i.done).length;
-  const full = done === week.items.length;
-  // the flower of this week's chest: the one already given, or the one it will give
-  const chestFlower = weekFlower(full ? fullWeeks : fullWeeks + 1);
+  const full = week.items.every((i) => i.done);
   // items finished since this device last showed the card glow once
   const [fresh] = useState(() => {
     const seen = new Set(readSeen());
@@ -82,8 +83,9 @@ export function WeekCard({
         <span className="muted">{tp('week.daysLeft', daysLeft)}</span>
       </div>
       <ul className="weekly__list">
-        {week.items.map((item) => {
+        {week.items.map((item, i) => {
           const { kind, target } = item.challenge;
+          const flower = flowers[i];
           const name = item.goal ? t('week.goal') : t('week.challenge');
           const what = tp(`week.kind.${kind}`, target);
           const shown = Math.min(item.value, target);
@@ -94,16 +96,22 @@ export function WeekCard({
             fresh.has(key) && 'weekly__item--new',
           ];
           if (item.done) {
-            // finished: one line with a tick (it already brought its flower)
+            // finished: one line with a tick and the flower it brought
             return (
               <li className={classes.filter(Boolean).join(' ')} key={key}>
                 <span className="weekly__tick" aria-hidden="true">
                   ✓
                 </span>
-                <span>
+                <span className="weekly__what">
                   <span className="weekly__name">{name}</span> {what}
+                  <span className="visually-hidden">. {t('week.got')}</span>
                 </span>
-                <span className="visually-hidden">{t('week.got')}</span>
+                {flower && (
+                  <span className="weekly__flower">
+                    <Plant stage="bloom" variety={flower} size={34} />
+                    {t(`flower.${flower}`)}
+                  </span>
+                )}
               </li>
             );
           }
@@ -114,23 +122,12 @@ export function WeekCard({
                   <span className="weekly__name">{name}</span> {what}
                 </span>
                 <span className="weekly__count">
-                  {item.done ? (
-                    <>
-                      <span aria-hidden="true">✓</span>
-                      <span className="visually-hidden">{t('stats.achievementDone')}</span>
-                    </>
-                  ) : (
-                    `${shown} / ${target}`
-                  )}
+                  {shown} / {target}
                 </span>
               </div>
               <ProgressBar value={shown / target} label={`${what}: ${shown} / ${target}`} />
               <span className="weekly__gives">
-                {item.done
-                  ? t('week.got')
-                  : item.goal
-                    ? t('week.gives.goal')
-                    : t('week.gives.challenge')}
+                {t(item.goal ? 'week.gives.goal' : 'week.gives.challenge')}
               </span>
             </li>
           );
@@ -142,16 +139,20 @@ export function WeekCard({
         <div className="chest__text">
           <span className="weekly__name">{t('week.chest.title')}</span>
           <span className="muted">
-            {t(full ? 'week.chest.open' : 'week.chest.closed', {
-              flower: t(`flower.${chestFlower}`),
-            })}
+            {chestFlower
+              ? t('week.chest.open', { flower: t(`flower.${chestFlower}`) })
+              : t('week.chest.closed')}
           </span>
         </div>
         <span
           className={opening ? 'chest__flower chest__flower--pop' : 'chest__flower'}
           aria-hidden="true"
         >
-          <Plant stage="bloom" variety={chestFlower} size={40} />
+          {chestFlower ? (
+            <Plant stage="bloom" variety={chestFlower} size={48} />
+          ) : (
+            <MysteryFlower rarity="weekly" size={44} />
+          )}
         </span>
       </div>
 
@@ -174,7 +175,8 @@ export function ChestIcon({
 }: {
   open: boolean;
   opening: boolean;
-  flower: VarietyId;
+  /** Drawn only once the chest is open: before that it is a surprise. */
+  flower: VarietyId | null;
 }) {
   // gradients need ids that are unique on the page
   const id = useId().replace(/[^a-zA-Z0-9]/g, '');
@@ -240,15 +242,17 @@ export function ChestIcon({
           </g>
         </g>
         {/* the flower of the week rises out of the chest */}
-        <g transform="translate(16 -3)">
-          <g className="chest__fl">
-            <g className="chest__bob">
-              <svg width="32" height="32" viewBox="0 0 32 32" overflow="visible">
-                <PlantArt stage="bloom" variety={flower} noSoil />
-              </svg>
+        {flower && (
+          <g transform="translate(16 -3)">
+            <g className="chest__fl">
+              <g className="chest__bob">
+                <svg width="32" height="32" viewBox="0 0 32 32" overflow="visible">
+                  <PlantArt stage="bloom" variety={flower} noSoil />
+                </svg>
+              </g>
             </g>
           </g>
-        </g>
+        )}
         {/* the body */}
         <path
           d="M9 30h46v24a4 4 0 0 1-4 4H13a4 4 0 0 1-4-4z"

@@ -34,6 +34,8 @@ export interface WeekItem {
   goal: boolean;
   value: number;
   done: boolean;
+  /** The moment it was finished (ms), `null` while it is not. */
+  doneAt: number | null;
 }
 
 export interface WeekState {
@@ -73,26 +75,40 @@ export function weekChallenges(start: number): Challenge[] {
   return [first, CHALLENGE_POOL[i] as Challenge];
 }
 
-function measure(
+/** The first answer of each day, each mode…: when something new appeared, by `key`. */
+function firstTimes(logs: readonly WeekLog[], key: (log: WeekLog) => string): number[] {
+  const first = new Map<string, number>();
+  for (const log of logs) {
+    const k = key(log);
+    first.set(k, Math.min(first.get(k) ?? Infinity, log.at));
+  }
+  return [...first.values()];
+}
+
+/** The moments that counted for a challenge within the week, in order: one each, so `length` is how far it got. */
+function moments(
   kind: ChallengeKind,
   logs: readonly WeekLog[],
   firstSeen: readonly number[],
   start: number,
   end: number,
-): number {
+): number[] {
   const inWeek = logs.filter((l) => l.at >= start && l.at < end);
-  switch (kind) {
-    case 'answers':
-      return inWeek.length;
-    case 'correct':
-      return inWeek.filter((l) => l.result === 'correct').length;
-    case 'days':
-      return new Set(inWeek.map((l) => new Date(l.at).toDateString())).size;
-    case 'modes':
-      return new Set(inWeek.map((l) => l.mode)).size;
-    case 'newWords':
-      return firstSeen.filter((t) => t >= start && t < end).length;
-  }
+  const times = (() => {
+    switch (kind) {
+      case 'answers':
+        return inWeek.map((l) => l.at);
+      case 'correct':
+        return inWeek.filter((l) => l.result === 'correct').map((l) => l.at);
+      case 'days':
+        return firstTimes(inWeek, (l) => new Date(l.at).toDateString());
+      case 'modes':
+        return firstTimes(inWeek, (l) => l.mode);
+      case 'newWords':
+        return firstSeen.filter((t) => t >= start && t < end);
+    }
+  })();
+  return times.sort((a, b) => a - b);
 }
 
 /**
@@ -109,8 +125,9 @@ export function weekState(
   const end = nextWeek(start);
   const goal: Challenge = { kind: 'answers', target: dailyGoal * 5 };
   const items = [goal, ...weekChallenges(start)].map((challenge, i): WeekItem => {
-    const value = measure(challenge.kind, logs, firstSeen, start, end);
-    return { challenge, goal: i === 0, value, done: value >= challenge.target };
+    const times = moments(challenge.kind, logs, firstSeen, start, end);
+    const doneAt = times[challenge.target - 1] ?? null;
+    return { challenge, goal: i === 0, value: times.length, done: doneAt !== null, doneAt };
   });
   return { start, end, items };
 }

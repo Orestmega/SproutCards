@@ -15,6 +15,7 @@ import { useApp } from '../AppProviders';
 import { Button } from '../components/Button';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { SpeakButton } from '../components/SpeakButton';
+import { useNewFlowers } from '../garden';
 import { ChoiceList, instructionKey, TypingForm } from './parts';
 import { MatchingView, TrueFalseView } from './quizParts';
 import { QuizSetup } from './QuizSetup';
@@ -139,6 +140,7 @@ function QuizRun({
   const [picked, setPicked] = useState<string | null>(null);
   const [result, setResult] = useState<QuizResult | null>(null);
   const [saveState, setSaveState] = useState<SaveState>('saving');
+  const flowers = useNewFlowers(saveState === 'saved');
   const [confirmLeave, setConfirmLeave] = useState(false);
   const saved = useRef(false);
 
@@ -219,6 +221,7 @@ function QuizRun({
         ]}
         weak={[]} // the detailed list below already shows every missed question
         saveState={saveState}
+        flowers={flowers}
         onRetrySave={() => {
           saved.current = true;
           void save(result);
