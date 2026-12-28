@@ -1,9 +1,14 @@
 # SproutCards
 
+[![CI](https://github.com/Orestmega/SproutCards/actions/workflows/ci.yml/badge.svg)](https://github.com/Orestmega/SproutCards/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Flashcards for learning any language, as an installable web app (PWA) with a garden that grows as you learn.
 It works offline, and an account keeps your decks and progress the same on your phone and computer.
 
 **Try it:** <https://orestmega.github.io/SproutCards/> (you need to create an account with an email).
+
+**Author:** [Orestmega](https://github.com/Orestmega)
 
 The first language pair is English ↔ Ukrainian, but nothing in the code is tied to it: a deck just names two
 language codes (`en`, `uk`, `de`, `pt-BR`…). The interface is available in Ukrainian and English.
@@ -166,7 +171,7 @@ in the hosted app, and months of real use. Lighthouse numbers taken before accou
 The same code is packaged with [Capacitor](https://capacitorjs.com) (`android/`, `ios/`):
 
 - **Android:** run the "Build Android app" GitHub Actions workflow by hand and download the `.apk`. It is a
-  debug build for the owner and friends, not a store release. Sign-in there is by email only.
+  debug build for me and my friends, not a store release. Sign-in there is by email only.
 - **iPhone:** the project exists but needs a Mac with Xcode and a paid Apple Developer account; it has never
   been built. Use the PWA meanwhile.
 
@@ -197,3 +202,8 @@ Details: [docs/NATIVE_APPS.md](docs/NATIVE_APPS.md) (Ukrainian). Not verified on
 The site is published to GitHub Pages on every push to `main` (`.github/workflows/deploy-pages.yml`); the
 database changes in `supabase/migrations/` are applied by hand
 ([docs/SUPABASE_SETUP.md](docs/SUPABASE_SETUP.md)).
+
+## Author
+
+[Orestmega](https://github.com/Orestmega): idea, development and maintenance. Found a bug or have an idea? Open an
+[issue](https://github.com/Orestmega/SproutCards/issues).
