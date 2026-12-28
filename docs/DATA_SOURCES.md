@@ -69,8 +69,7 @@ from the app itself: no request to Google Fonts or anyone else. Credited on the 
   Sentences are included unchanged (only trimmed of surrounding spaces). Short example sentences were
   selected by a content filter (see `scripts/tatoeba.ts`), not edited.
 - Tatoeba says it is "not generally opposed" to commercial use of its content, but this app is a
-  **non-commercial personal project**, and the owner's decision about any future commercial use is
-  recorded in `JOURNAL.md` ("Черга рішень власника").
+  **non-commercial personal project**; terms for any future commercial use have not been confirmed.
 - The **application code** is MIT (see `LICENSE`). The data in `public/catalog/` keeps the licences above.
 
 ## How the licence was checked

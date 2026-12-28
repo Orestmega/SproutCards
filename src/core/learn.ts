@@ -1,6 +1,6 @@
 // Learn engine: a pure state machine. No React, no browser, no clock, no hidden randomness.
 //
-// How a session works (see PLAN.md, "Алгоритм навчання"):
+// How a session works:
 //  - every card has a level; each level is an exercise: 0 = choose the translation, 1 = type the
 //    translation, 2 = type the word from its translation (configurable in `LearnConfig.levels`);
 //  - a correct answer raises the level, a wrong one lowers it (not below 0) and brings the card back

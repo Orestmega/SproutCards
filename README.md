@@ -139,13 +139,12 @@ public      icons and the deck catalog (static JSON files)
 - **Community search** uses a Postgres full-text index; pages are keyset-based (after the last row), not
   `OFFSET`.
 
-Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Owner's documents ([JOURNAL.md](JOURNAL.md),
-[docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md), [docs/SUPABASE_SETUP.md](docs/SUPABASE_SETUP.md)) are in
-Ukrainian.
+Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md)
+and [docs/SUPABASE_SETUP.md](docs/SUPABASE_SETUP.md) are in Ukrainian.
 
 ## What was verified, and what was not
 
-The latest result of each check that [JOURNAL.md](JOURNAL.md) records, with its date:
+The latest result of each check, with its date:
 
 - 2026-12-23: `npm run lint`, `npm run typecheck`, `npm run test` (1123 tests: logic, storage, sync, screens, whole
   study sessions, every catalog deck) and `npm run build`. GitHub Actions repeats them on every push to `main`.
